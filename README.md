@@ -1,2 +1,71 @@
 # SweetHome3D-Packs
- Free Furniture + Textures packs
+
+Free Furniture and Textures Packs for Sweet Home 3D
+
+## Description
+
+This repository provides a collection of free 3D models (furniture) and textures for [Sweet Home 3D](https://www.sweethome3d.com/), an open-source interior design application. These packs enhance your home design projects with a variety of models sourced from community contributions and public repositories.
+
+## Available Packs
+
+### Furniture Packs
+
+The following furniture packs are available:
+
+- **Contributions.sh3f** (29 MB – 511 models – Free Art License)  
+  Community-contributed models.
+
+- **LucaPresidente.sh3f** (3.7 MB – 64 models – Free Art License)  
+  Models created by Luca Presidente.
+
+- **Trees.sh3f** (6.7 MB – 10 tree models – Free Art License)  
+  Tree models for outdoor landscaping.
+
+- **Scopia.sh3f** (69.5 MB – 500 models – CC-BY License)  
+  Models from Scopia.
+
+- **KatorLegaz.sh3f** (8.9 MB – 90 models – CC-BY License)  
+  Models by Kator Legaz.
+
+- **BlendSwap-CC-0.sh3f** (23.8 MB – 175 models – Public Domain)  
+  Public domain models from BlendSwap.
+
+- **BlendSwap-CC-BY.sh3f** (23.9 MB – 135 models – CC-BY License)  
+  CC-BY licensed models from BlendSwap.
+
+- **Reallusion.sh3f** (10.7 MB – 25 human models – CC-BY License)  
+  Human models from Reallusion.
+
+### Texture Packs
+
+The following texture packs are available:
+
+- **Contributions.sh3t** (1.1 MB – 13 textures)  
+  Community-contributed textures.
+
+- **eTeksScopia.sh3t** (18.8 MB – 12 textures)  
+  Textures from eTeks Scopia.
+
+## Installation
+
+1. Download the desired files from the releases or source.
+2. Extract the contents.
+3. In Sweet Home 3D, go to **Tools** > **Import Furniture Library** or **Import Textures** to add the models/textures to your library.
+4. The extracted files include `.sh3f` (furniture) and `.sh3t` (textures) files.
+
+## License
+
+Each pack is distributed under its original license. See [LICENSE.md](LICENSE.md) for detailed information on licenses and usage terms.
+
+## Contributing
+
+Contributions are welcome! If you have models or textures to add, please submit a pull request or contact the maintainers.
+
+## Links
+
+- [Sweet Home 3D Official Website](https://www.sweethome3d.com/)
+- [Sweet Home 3D Forum](https://www.sweethome3d.com/support/forum)
+
+---
+
+*This repository is not affiliated with Sweet Home 3D.*

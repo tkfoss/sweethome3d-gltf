@@ -15,11 +15,11 @@ This repository provides a collection of free 3D models (furniture) and textures
 
 For convenience, all packs are available as consolidated ZIP archives:
 
-- **Furniture-Pack.zip**: Contains all furniture models (SH3F files) from various sources.  
+- **Furniture-Pack.zip**: Contains all furniture models (SH3F files).  
   Includes contributions from BlendSwap, Luca Presidente, Scopia, Kator Legaz, Reallusion, Trees, and community contributions.  
   Total: ~165 MB, 1000+ models.
 
-- **Textures-Pack.zip**: Contains all texture libraries (SH3T files) localized in 20 languages.  
+- **Textures-Pack.zip**: Contains all texture libraries (SH3T files).  
   Includes Contributions and eTeks Scopia textures.  
   Total: ~20 MB, 25 textures.
 
@@ -62,9 +62,6 @@ The following individual texture packs are available:
 
 - **eTeksScopia.sh3t** (18.8 MB – 12 textures)  
   Textures from eTeks Scopia.
-
-These texture packs are localized in 20 languages supported by Sweet Home 3D: Bulgarian, Chinese (Simplified), Chinese (Traditional), Czech, Dutch, English, Finnish, French, German, Greek, Hungarian, Italian, Japanese, Polish, Portuguese (Brazilian), Portuguese (Portugal), Russian, Spanish, Swedish, and Turkish.  
-This release brings 5 new textures and translation updates.
 
 ## Installation
 

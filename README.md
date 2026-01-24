@@ -1,5 +1,8 @@
 # SweetHome3D-Packs
 
+[![License](https://img.shields.io/badge/License-Custom-blue.svg)](LICENSE.md)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-YoannDev90/SweetHome3D-green.svg)](https://github.com/YoannDev90/SweetHome3D)
+
 Free Furniture and Textures Packs for Sweet Home 3D
 
 ## Description
@@ -76,7 +79,11 @@ Each pack is distributed under its original license. See [LICENSE.md](LICENSE.md
 
 ## Contributing
 
-Contributions are welcome! If you have models or textures to add, please submit a pull request or contact the maintainers.
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute models, textures, or report issues.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for a history of changes and releases.
 
 ## Links
 

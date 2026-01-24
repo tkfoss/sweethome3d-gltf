@@ -1,7 +1,7 @@
 # SweetHome3D-Packs
 
-[![License](https://img.shields.io/badge/License-Custom-blue.svg)](LICENSE.md)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-YoannDev90/SweetHome3D-green.svg)](https://github.com/YoannDev90/SweetHome3D)
+[![License](https://img.shields.io/badge/License-Custom-blue.svg?style=for-the-badge)](LICENSE.md)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-YoannDev90_/_SweetHome3D-green.svg?style=for-the-badge)](https://github.com/YoannDev90/SweetHome3D-Packs)
 
 Free Furniture and Textures Packs for Sweet Home 3D
 

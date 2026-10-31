@@ -43,6 +43,13 @@ LICENSE.md                       original licenses / attribution terms
 
 Textures: `tileSizeCm` is the real-world size one image tile covers.
 
+## Rebuilding
+
+`tools/build.sh <dir-with-.sh3f/.sh3t> [workdir]` re-runs the whole pipeline (needs Blender 4.2+ and python3).
+`tools/parse.py` reads the catalogs, `tools/convert.py` converts OBJ to normalized GLB in Blender,
+and `tools/finalize.py` writes `models/`, `textures/`, `catalog.json` and `MODELS.md`.
+`tools/render.py` renders preview PNGs.
+
 ## Known gaps
 
 - About 40 texture references in the source models pointed to files missing from the original packs

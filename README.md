@@ -1,92 +1,54 @@
-# SweetHome3D-Packs
+# SweetHome3D models as glTF (in-house POC asset library)
 
-[![License](https://img.shields.io/badge/License-Custom-blue.svg?style=for-the-badge)](LICENSE.md)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-YoannDev90_/_SweetHome3D-green.svg?style=for-the-badge)](https://github.com/YoannDev90/SweetHome3D-Packs)
+1510 furniture/prop models and 392 tileable surface textures, converted from the
+free Sweet Home 3D catalogs (originally YoannDev90/SweetHome3D-Packs, v1.9.3).
+They're **placeholders for game/digital-twin POCs**. Replace them with our own assets later.
 
-Free Furniture and Textures Packs for Sweet Home 3D
+## Layout
 
-## Description
+```
+models/<category>/<name>.glb     one self-contained GLB per model (textures embedded)
+textures/<category>/<name>.jpg   standalone tileable textures (floor, wall, sky, ...)
+catalog.json                     full metadata for every model + texture (source of truth)
+MODELS.md                        compact one-line-per-item list, grouped by category (grep this)
+LICENSE.md                       original licenses / attribution terms
+```
 
-This repository provides a collection of free 3D models (furniture) and textures for [Sweet Home 3D](https://www.sweethome3d.com/), an open-source interior design application. These packs enhance your home design projects with a variety of models sourced from community contributions and public repositories.
+## How to pick a model (for agents)
 
-## Available Packs
+1. `grep -i "sofa" MODELS.md`: each line is `name | file | W x D x H cm | triangles | license | tags`.
+2. For more fields (door/window, light source, shelf elevations), look the `file` up in `catalog.json`.
+3. Prefer low `triangles` for scenes with many instances.
 
-### Consolidated Packs
+## Model conventions (all GLBs are normalized)
 
-For convenience, all packs are available as consolidated ZIP archives:
+- Units: **meters**. Up: **+Y**. Front of the object faces **+Z**.
+- Origin: bounding box center on X/Z, **bottom at Y=0**, so you can drop it straight on the floor.
+- Already scaled to real-world size (`sizeCm`: width=X, height=Y, depth=Z). No extra scaling is needed.
+- Separate parts (e.g. door sash, lamp shade) stay as separate meshes/nodes.
 
-- **Furniture-Pack.zip**: Contains all furniture models (SH3F files).  
-  Includes contributions from BlendSwap, Luca Presidente, Scopia, Kator Legaz, Reallusion, Trees, and community contributions.  
-  Total: ~165 MB, 1000+ models.
+## Useful `catalog.json` fields (Sweet Home 3D semantics, values in cm)
 
-- **Textures-Pack.zip**: Contains all texture libraries (SH3T files).  
-  Includes Contributions and eTeks Scopia textures.  
-  Total: ~20 MB, 25 textures.
+| field | meaning |
+|---|---|
+| `id`, `name`, `category`, `tags` | identification / search |
+| `sizeCm` | real-world dimensions |
+| `elevation` | default height above floor (e.g. wall cabinets, ceiling lamps) |
+| `movable` | false for fixed things (trees, fixtures) |
+| `doorOrWindow`, `doorOrWindowWallThickness`, `doorOrWindowWallDistance`, `doorOrWindowSash*`, `doorOrWindowCutOutShape` | wall opening info |
+| `lightSourceX/Y/Z`, `lightSourceColor`, `lightSourceDiameter` | light emitter position(s) in cm, measured from the box's left (X), back (Y in plan, so glTF Z) and bottom (Z in plan, so glTF Y). Colors are `#RRGGBB`. Several lights are space-separated strings. |
+| `dropOnTopElevation`, `shelfElevations` | where items can be placed on top / inside |
+| `triangles`, `fileKB` | weight of the asset |
+| `creator`, `license`, `pack` | attribution |
 
-### Individual Packs
+Textures: `tileSizeCm` is the real-world size one image tile covers.
 
-#### Furniture Packs
+## Known gaps
 
-The following individual furniture packs are available:
-
-- **Contributions.sh3f** (29 MB – 511 models – Free Art License)  
-  Community-contributed models.
-
-- **LucaPresidente.sh3f** (3.7 MB – 64 models – Free Art License)  
-  Models created by Luca Presidente.
-
-- **Trees.sh3f** (6.7 MB – 10 tree models – Free Art License)  
-  Tree models for outdoor landscaping.
-
-- **Scopia.sh3f** (69.5 MB – 500 models – CC-BY License)  
-  Models from Scopia.
-
-- **KatorLegaz.sh3f** (8.9 MB – 90 models – CC-BY License)  
-  Models by Kator Legaz.
-
-- **BlendSwap-CC-0.sh3f** (23.8 MB – 175 models – Public Domain)  
-  Public domain models from BlendSwap.
-
-- **BlendSwap-CC-BY.sh3f** (23.9 MB – 135 models – CC-BY License)  
-  CC-BY licensed models from BlendSwap.
-
-- **Reallusion.sh3f** (10.7 MB – 25 human models – CC-BY License)  
-  Human models from Reallusion.
-
-#### Texture Packs
-
-The following individual texture packs are available:
-
-- **Contributions.sh3t** (1.1 MB – 13 textures)  
-  Community-contributed textures.
-
-- **eTeksScopia.sh3t** (18.8 MB – 12 textures)  
-  Textures from eTeks Scopia.
-
-## Installation
-
-1. Download the desired files from the releases or source.
-2. Extract the contents.
-3. In Sweet Home 3D, go to **Tools** > **Import Furniture Library** or **Import Textures** to add the models/textures to your library.
-4. The extracted files include `.sh3f` (furniture) and `.sh3t` (textures) files.
+- About 40 texture references in the source models pointed to files missing from the original packs
+  (absolute Windows paths, unused bump/normal maps). Those surfaces render with their base color only, as they did in Sweet Home 3D.
 
 ## License
 
-Each pack is distributed under its original license. See [LICENSE.md](LICENSE.md) for detailed information on licenses and usage terms.
-
-## Contributing
-
-Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute models, textures, or report issues.
-
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md) for a history of changes and releases.
-
-## Links
-
-- [Sweet Home 3D Official Website](https://www.sweethome3d.com/)
-- [Sweet Home 3D Forum](https://www.sweethome3d.com/support/forum)
-
----
-
-*This repository is not affiliated with Sweet Home 3D.*
+Models keep their original licenses (CC-0, CC-BY, Free Art). See `license`/`creator` per model
+in `catalog.json`, and `LICENSE.md`. In-house use only. Credit CC-BY creators if anything ships.

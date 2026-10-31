@@ -1,0 +1,1973 @@
+# Model list
+
+Generated from `catalog.json` (full metadata there). 1510 models, 392 textures.
+Columns: name | file | W x D x H cm | triangles | license | tags
+
+## Bathroom (101)
+
+- Angled grab bar | `models/bathroom/angled-grab-bar.glb` | 76.9 x 11 x 36.4 | 972 | Free Art / CC-BY | PWD, Handicapped, Disabled
+- Basin | `models/bathroom/basin.glb` | 76.8 x 65.8 x 27 | 1228 | CC-BY | Washing, Clothes
+- Bath | `models/bathroom/bath.glb` | 180.1 x 70.1 x 65.1 | 61308 | CC-BY | Blend Swap
+- Bath L shape | `models/bathroom/bath-l-shape.glb` | 170 x 85 x 186 | 194 | Free Art / CC-BY | OKH
+- Bathmat | `models/bathroom/bathmat.glb` | 73.3 x 47 x 1.4 | 44 | CC-BY | Rug, Carpet
+- Bathtub jet system | `models/bathroom/bathtub-jet-system.glb` | 160 x 70 x 58 | 2020 | Free Art / CC-BY | OKH
+- Bidet | `models/bathroom/bidet.glb` | 39.9 x 53.6 x 51.3 | 12034 | CC-0 | Blend Swap
+- Bidet | `models/bathroom/bidet-2.glb` | 36 x 55.7 x 54.3 | 13584 | Free Art | 
+- Bottle | `models/bathroom/bottle.glb` | 6.5 x 6.5 x 16.7 | 608 | Free Art | 
+- Bottle | `models/bathroom/bottle-2.glb` | 5.4 x 5.4 x 12 | 1246 | CC-BY | 
+- Bottle | `models/bathroom/bottle-3.glb` | 5.7 x 5.7 x 13.7 | 2376 | CC-BY | 
+- Brush | `models/bathroom/brush.glb` | 19.2 x 5.5 x 3.5 | 17536 | CC-BY | 
+- Cabinet | `models/bathroom/cabinet.glb` | 119 x 50.9 x 131.1 | 8336 | Free Art | 
+- Cabinet | `models/bathroom/cabinet-2.glb` | 80 x 42 x 82 | 376 | Free Art | 
+- Clothes basket | `models/bathroom/clothes-basket.glb` | 53.9 x 53.8 x 67.4 | 2936 | CC-BY | Wash, Laundry
+- Clothes line | `models/bathroom/clothes-line.glb` | 500 x 15 x 140 | 5022 | Free Art / CC-BY | OKH, Laundry, Washing
+- Comb | `models/bathroom/comb.glb` | 12.5 x 3.6 x 0.4 | 5298 | CC-0 | Blend Swap
+- Comb | `models/bathroom/comb-2.glb` | 6.6 x 6.1 x 0.8 | 2320 | CC-BY | 
+- Corner bathtub | `models/bathroom/corner-bathtub.glb` | 160 x 160 x 80.3 | 19267 | CC-BY | Round
+- Corner shower curtain | `models/bathroom/corner-shower-curtain.glb` | 73.6 x 93.4 x 197.9 | 15724 | Free Art | 
+- Corner washbasin | `models/bathroom/corner-washbasin.glb` | 50 x 50 x 81 | 334 | Free Art / CC-BY | OKH
+- Cosmetics pot | `models/bathroom/cosmetics-pot.glb` | 7.7 x 7.8 x 7.1 | 5040 | CC-0 | Blend Swap, Makeup
+- Cupboard mirror | `models/bathroom/cupboard-mirror.glb` | 60 x 15 x 78 | 812 | Free Art / CC-BY | OKH
+- Double vanity | `models/bathroom/double-vanity.glb` | 185.2 x 68.1 x 225.4 | 30906 | CC-BY | Washbasin
+- Ergonomic washbasin | `models/bathroom/ergonomic-washbasin.glb` | 60 x 46 x 53.8 | 1984 | CC-BY | PWD, Disabled, Handicapped
+- Faucet | `models/bathroom/faucet.glb` | 5.1 x 14.4 x 12 | 590 | Free Art | Water
+- Flacon | `models/bathroom/flacon.glb` | 3.7 x 2.1 x 13 | 10648 | CC-0 | Blend Swap, Bottle, Makeup
+- Folding grab bar | `models/bathroom/folding-grab-bar.glb` | 7 x 62.4 x 17.7 | 422 | CC-BY | PWD, Disabled, Handicapped, Adjustable
+- Folding wall seat | `models/bathroom/folding-wall-seat.glb` | 40 x 45 x 14.7 | 760 | CC-BY | PWD, Disabled, Handicapped, Adjustable
+- Hair dryer | `models/bathroom/hair-dryer.glb` | 15.796 x 15.285 x 7.16 | 508 | Free Art / CC-BY | Appliance
+- Hand washbasin | `models/bathroom/hand-washbasin.glb` | 49.1 x 30 x 27 | 1906 | CC-BY | 
+- Hanged toilet | `models/bathroom/hanged-toilet.glb` | 38 x 56.5 x 82 | 916 | Free Art / CC-BY | OKH
+- Island bath | `models/bathroom/island-bath.glb` | 169.6 x 93.7 x 108.1 | 23390 | CC-BY | 
+- Japanese toilet unit | `models/bathroom/japanese-toilet-unit.glb` | 52.7 x 83.6 x 98 | 3073 | CC-BY | Adjustable
+- L shaped grab bar | `models/bathroom/l-shaped-grab-bar.glb` | 59.2 x 11.5 x 127.6 | 1400 | Free Art / CC-BY | PWD, Handicapped, Disabled
+- Lip stick | `models/bathroom/lip-stick.glb` | 2.04 x 2.04 x 9.54 | 8506 | CC-BY | Blend Swap, Makeup
+- Medicine bottle | `models/bathroom/medicine-bottle.glb` | 4.3 x 4.3 x 8.7 | 1792 | CC-BY | Pharmacy
+- Medicine bottle | `models/bathroom/medicine-bottle-2.glb` | 5.7 x 5.7 x 13.9 | 1408 | CC-BY | Pharmacy
+- Medicine box | `models/bathroom/medicine-box.glb` | 10.9 x 4.3 x 6.6 | 448 | CC-BY | Pharmacy
+- Mirror | `models/bathroom/mirror.glb` | 70 x 12.5 x 60 | 628 | Free Art | 
+- Mirror cabinet | `models/bathroom/mirror-cabinet.glb` | 80 x 22 x 72 | 1012 | Free Art | 
+- Mixer tap for bath | `models/bathroom/mixer-tap-for-bath.glb` | 29 x 16.6 x 6.7 | 1542 | CC-BY | Faucet, Water
+- Mixer tap for bath and shower | `models/bathroom/mixer-tap-for-bath-and-shower.glb` | 29 x 34.7 x 106.5 | 3094 | CC-BY | Faucet, Water
+- Mixer tap for shower | `models/bathroom/mixer-tap-for-shower.glb` | 29 x 34.7 x 99.1 | 2340 | CC-BY | 
+- Perfume | `models/bathroom/perfume.glb` | 8.7 x 4.6 x 8.3 | 4374 | Free Art | 
+- Potty | `models/bathroom/potty.glb` | 30.3 x 30.3 x 18.4 | 8944 | CC-0 | Blend Swap, Baby
+- Radiator | `models/bathroom/radiator.glb` | 48.4 x 18.8 x 110.75 | 9740 | CC-BY | Blend Swap, Heating, Towel
+- Radiator | `models/bathroom/radiator-2.glb` | 60 x 10 x 154 | 31303 | CC-BY | Blend Swap, Heating, Towel
+- Radiator | `models/bathroom/radiator-3.glb` | 50.2 x 6 x 164.4 | 1198 | Free Art | Heating, Towel
+- Razor | `models/bathroom/razor.glb` | 12.5 x 5 x 2 | 482 | Free Art | 
+- Scale | `models/bathroom/scale.glb` | 28.2 x 32.1 x 2.8 | 1530 | Free Art / CC-BY | Electronics
+- Shampoo | `models/bathroom/shampoo.glb` | 7.4 x 3.4 x 16.7 | 1184 | Free Art | 
+- Shower armchair | `models/bathroom/shower-armchair.glb` | 43.6 x 43.2 x 85.2 | 2440 | CC-BY | PWD, Disabled, Handicapped, Seat
+- Shower cabin | `models/bathroom/shower-cabin.glb` | 90 x 90 x 199 | 1406 | Free Art / CC-BY | OKH
+- Shower cabin | `models/bathroom/shower-cabin-2.glb` | 70 x 70 x 200 | 3678 | Free Art | 
+- Shower cabin | `models/bathroom/shower-cabin-3.glb` | 100.5 x 170.4 x 213.5 | 8624 | CC-BY | PWD, Disabled, Handicapped, Adjustable, Seat
+- Shower chair | `models/bathroom/shower-chair.glb` | 46.1 x 44.5 x 84.7 | 2064 | CC-BY | PWD, Disabled, Handicapped, Seat
+- Shower cubicle | `models/bathroom/shower-cubicle.glb` | 90 x 90 x 6.5 | 568 | Free Art | 
+- Shower curtain | `models/bathroom/shower-curtain.glb` | 90.3 x 29.4 x 190 | 1104 | CC-BY | 
+- Shower door | `models/bathroom/shower-door.glb` | 90.5 x 22.5 x 229.9 | 2140 | CC-0 | Blend Swap
+- Shower door | `models/bathroom/shower-door-2.glb` | 90 x 8 x 180 | 520 | Free Art | 
+- Shower head and faucet | `models/bathroom/shower-head-and-faucet.glb` | 20.8 x 53.8 x 114.3 | 3684 | CC-0 | Blend Swap
+- Shower head and faucet | `models/bathroom/shower-head-and-faucet-2.glb` | 24.5 x 22.55 x 88.8 | 17120 | CC-BY | 
+- Shower stall | `models/bathroom/shower-stall.glb` | 93.0577 x 111.886 x 200.016 | 21998 | CC-0 | Blend Swap, Cabin
+- Small lavatory | `models/bathroom/small-lavatory.glb` | 50 x 42.4 x 34.4 | 11366 | CC-BY | Washbasin
+- Soap | `models/bathroom/soap.glb` | 7 x 5.8 x 16.7 | 626 | Free Art / CC-BY | 
+- Soap | `models/bathroom/soap-2.glb` | 11 x 5.3 x 20.1 | 9568 | CC-BY | 
+- Soap bottle | `models/bathroom/soap-bottle.glb` | 8 x 4.2 x 15.3 | 1000 | Free Art | 
+- Sponge | `models/bathroom/sponge.glb` | 9.5 x 9.3 x 10.1 | 3836 | CC-BY | 
+- Stone washbasin | `models/bathroom/stone-washbasin.glb` | 53.7 x 45.5 x 36.8 | 3218 | CC-BY | 
+- Tissue box | `models/bathroom/tissue-box.glb` | 22.5 x 11.5 x 13.6 | 336 | Free Art | Makeup
+- Toilet brush | `models/bathroom/toilet-brush.glb` | 9.6 x 12.9 x 38.6 | 27328 | CC-0 | Blend Swap
+- Toilet paper dispenser | `models/bathroom/toilet-paper-dispenser.glb` | 15.6 x 10.4 x 18.45 | 31324 | CC-0 | Blend Swap
+- Toilet paper dispenser | `models/bathroom/toilet-paper-dispenser-2.glb` | 16 x 13.5 x 19.5 | 3192 | Free Art | 
+- Toilet paper dispenser | `models/bathroom/toilet-paper-dispenser-3.glb` | 21.3 x 17.3 x 15 | 6336 | CC-BY | 
+- Toilet unit | `models/bathroom/toilet-unit.glb` | 35.3 x 69.2 x 77.2 | 20190 | CC-0 | Blend Swap
+- Toilet unit | `models/bathroom/toilet-unit-2.glb` | 41.25 x 54.4 x 76.6 | 30470 | CC-BY | Blend Swap
+- Toilet unit | `models/bathroom/toilet-unit-3.glb` | 44.8 x 85 x 76.5 | 18640 | CC-BY | Blend Swap
+- Toilet unit | `models/bathroom/toilet-unit-4.glb` | 36 x 55.7 x 45.25 | 15312 | Free Art | 
+- Tooth brushes and paste | `models/bathroom/tooth-brushes-and-paste.glb` | 7.2 x 8.7 x 18.2 | 1248 | Free Art / CC-BY | 
+- Towel | `models/bathroom/towel.glb` | 21.8 x 13.7 x 66.85 | 7524 | CC-0 | Blend Swap
+- Towel | `models/bathroom/towel-2.glb` | 17.9 x 11.6 x 3.39 | 8576 | CC-BY | Blanket
+- Towel and medicine cabinet | `models/bathroom/towel-and-medicine-cabinet.glb` | 62.2 x 61.4 x 144.8 | 880 | Free Art | Pharmacy
+- Towel rack | `models/bathroom/towel-rack.glb` | 59.6 x 8.1 x 47.8 | 2984 | CC-0 | Blend Swap
+- Towel rack | `models/bathroom/towel-rack-2.glb` | 45 x 20.7 x 29.8 | 694 | Free Art / CC-BY | OKH
+- Towel rack | `models/bathroom/towel-rack-3.glb` | 50 x 9.5 x 10.9 | 6028 | CC-BY | 
+- Towel rack | `models/bathroom/towel-rack-4.glb` | 60 x 16.8 x 41.8 | 21016 | CC-BY | 
+- Tube | `models/bathroom/tube.glb` | 2 x 2 x 6.8 | 144 | Free Art | Makeup
+- Turkish toilet | `models/bathroom/turkish-toilet.glb` | 45 x 70.5 x 68.6 | 1362 | CC-BY | 
+- Urinal | `models/bathroom/urinal.glb` | 36.1 x 30 x 88.1 | 14932 | CC-0 | Blend Swap
+- Urinal | `models/bathroom/urinal-2.glb` | 34 x 27.1 x 61.8 | 1520 | CC-BY | 
+- Vanity | `models/bathroom/vanity.glb` | 90.4 x 70.8 x 93.3 | 12001 | CC-0 | Blend Swap
+- Vanity | `models/bathroom/vanity-2.glb` | 107.1 x 38.5 x 207.8 | 19136 | CC-BY | Washbasin
+- Washbasin | `models/bathroom/washbasin.glb` | 56.4 x 45.7 x 93.1 | 49034 | CC-0 | Blend Swap
+- Washbasin | `models/bathroom/washbasin-2.glb` | 59.7 x 43.1 x 86.7 | 24624 | CC-BY | Blend Swap
+- Washbasin | `models/bathroom/washbasin-3.glb` | 71.9 x 40.3 x 48.4 | 17190 | CC-BY | 
+- Washbasin | `models/bathroom/washbasin-4.glb` | 61.5 x 61.5 x 50 | 10194 | CC-BY | 
+- Washbasin | `models/bathroom/washbasin-5.glb` | 73.2 x 77.9 x 172.7 | 14518 | CC-BY | 
+- Washbasin with cabinet | `models/bathroom/washbasin-with-cabinet.glb` | 60 x 59.2 x 91.9 | 17505 | Free Art | 
+- Washbasin with cabinet | `models/bathroom/washbasin-with-cabinet-2.glb` | 122 x 55 x 78 | 716 | Free Art / CC-BY | OKH, Washbasin
+- Washbasin with cabinet | `models/bathroom/washbasin-with-cabinet-3.glb` | 81 x 42.5 x 101.3 | 6636 | Free Art | 
+
+## Bedroom (118)
+
+- Air mattress | `models/bedroom/air-mattress.glb` | 69.4 x 181.9 x 15.8 | 1808 | CC-BY | Bed, Swimming, Pool, Inflatable
+- Alarm clock | `models/bedroom/alarm-clock.glb` | 9 x 4.6 x 5 | 1006 | Free Art | Electronics, Decoration
+- Angle wardrobe cherry | `models/bedroom/angle-wardrobe-cherry.glb` | 86.7 x 86 x 240 | 360 | Free Art | Closet
+- Baby bed | `models/bedroom/baby-bed.glb` | 59.7 x 82.5 x 76.2 | 51826 | CC-0 | Blend Swap, Crib
+- Bed | `models/bedroom/bed.glb` | 140.7 x 208 x 95.5 | 45176 | CC-0 | Blend Swap
+- Bed | `models/bedroom/bed-2.glb` | 144.7 x 213.7 x 107.7 | 26728 | CC-0 | Blend Swap
+- Bed | `models/bedroom/bed-3.glb` | 198 x 226.36 x 76.5 | 42850 | CC-0 | Blend Swap
+- Bed | `models/bedroom/bed-4.glb` | 202.2 x 228.2 x 114.2 | 35670 | CC-0 | Blend Swap
+- Bed | `models/bedroom/bed-5.glb` | 188.9 x 216.5 x 78.8 | 61972 | CC-BY | Blend Swap
+- Bed | `models/bedroom/bed-6.glb` | 188.8 x 225.6 x 88.8 | 3629 | Free Art | 
+- Bed | `models/bedroom/bed-7.glb` | 167.2 x 220.1 x 78.5 | 756 | Free Art | 
+- Bed | `models/bedroom/bed-8.glb` | 170.5 x 216.5 x 110.8 | 6300 | CC-BY | Double
+- Bed cherry | `models/bedroom/bed-cherry.glb` | 184 x 197 x 65 | 1032 | Free Art | 
+- Bedside table | `models/bedroom/bedside-table.glb` | 48.55 x 48.1 x 45.4 | 288 | CC-0 | Blend Swap, Nightstand
+- Bedside table | `models/bedroom/bedside-table-2.glb` | 50 x 41.4 x 48 | 520 | CC-BY | Blend Swap, Nightstand
+- Bedside table | `models/bedroom/bedside-table-3.glb` | 39.8678 x 29 x 54 | 144 | Free Art | Nightstand
+- Bedside table cherry | `models/bedroom/bedside-table-cherry.glb` | 150 x 45 x 65 | 56 | Free Art | Nightstand
+- Biplane | `models/bedroom/biplane.glb` | 13.8 x 12.4 x 5.7 | 44158 | CC-0 | Blend Swap, Toy, Decoration
+- Blocks | `models/bedroom/blocks.glb` | 60 x 50 x 34.6 | 2160 | Free Art | Toy, Game, Baby, Kid
+- Blue bedside table | `models/bedroom/blue-bedside-table.glb` | 50 x 42.5 x 48 | 903 | Free Art | Nightstand
+- Blue child bed | `models/bedroom/blue-child-bed.glb` | 80 x 180 x 56 | 1396 | Free Art | Kid, Children
+- Blue corner wardrobe | `models/bedroom/blue-corner-wardrobe.glb` | 105 x 105 x 240 | 608 | Free Art | Closet
+- Blue loft bed | `models/bedroom/blue-loft-bed.glb` | 82.9 x 180 x 146 | 1148 | Free Art | Kid, Children
+- Blue wardrobe | `models/bedroom/blue-wardrobe.glb` | 100 x 57 x 240 | 2345 | Free Art | Closet
+- Bootie | `models/bedroom/bootie.glb` | 20.99 x 26.8 x 17.45 | 3776 | CC-0 | Blend Swap, Shoes, Clothes
+- Briefcase | `models/bedroom/briefcase.glb` | 40 x 10.4 x 33.3 | 19412 | CC-0 | Blend Swap
+- Bunk bed | `models/bedroom/bunk-bed.glb` | 113.1 x 205 x 160 | 50492 | CC-BY | Blend Swap, Kid, Children
+- Cap | `models/bedroom/cap.glb` | 23.7 x 32.7 x 15.2 | 1281 | CC-BY | SCPTS, SNPS, Clothes
+- Captain's bed | `models/bedroom/captain-s-bed.glb` | 131.8 x 208 x 119.3 | 18346 | Free Art | 
+- Captain's bed | `models/bedroom/captain-s-bed-2.glb` | 98.2 x 209.2 x 86.6 | 13786 | CC-BY | 
+- Car model | `models/bedroom/car-model.glb` | 12.6 x 26.9 x 12.7 | 19608 | CC-BY | Blend Swap, Toy, Decoration
+- Card game | `models/bedroom/card-game.glb` | 21.1 x 11.3 x 0.38 | 3600 | CC-0 | Blend Swap
+- Changing table | `models/bedroom/changing-table.glb` | 122.7 x 48.1 x 97.5 | 1954 | CC-BY | Baby, Chest
+- Chessboard | `models/bedroom/chessboard.glb` | 30 x 30 x 8 | 125810 | CC-BY | Blend Swap, Game, Decoration
+- Chest | `models/bedroom/chest.glb` | 143.5 x 53.6 x 82 | 7868 | CC-BY | Blend Swap
+- Chest | `models/bedroom/chest-2.glb` | 95.1 x 41.9 x 93 | 148 | Free Art | 
+- Child bed | `models/bedroom/child-bed.glb` | 105.7 x 197.8 x 65.6 | 21580 | CC-BY | Blend Swap, Kid, Children
+- Child bed | `models/bedroom/child-bed-2.glb` | 105 x 210 x 110 | 382 | Free Art | 
+- Child bed | `models/bedroom/child-bed-3.glb` | 91.8 x 205.3 x 87.4 | 34544 | CC-BY | Kid, Children
+- Clock | `models/bedroom/clock.glb` | 7 x 4.3 x 7 | 19502 | CC-BY | Blend Swap, Appliance, Decoration, Alarm
+- Clothes heap | `models/bedroom/clothes-heap.glb` | 122.2 x 103.8 x 37.7 | 15320 | CC-BY | SCPTS, SNPS, Laundry
+- Clothes rack | `models/bedroom/clothes-rack.glb` | 111.9 x 35.8 x 125.1 | 3152 | CC-BY | Adjustable
+- Convertible sofa BZ | `models/bedroom/convertible-sofa-bz.glb` | 143.2 x 102.3 x 87.3 | 424 | CC-BY | Bed
+- Corner bookcase | `models/bedroom/corner-bookcase.glb` | 52.5 x 52.5 x 240 | 116 | Free Art | Shelves, Bookshelf
+- Corner shelf maple | `models/bedroom/corner-shelf-maple.glb` | 40 x 40 x 3 | 40 | Free Art | 
+- Crib | `models/bedroom/crib.glb` | 66 x 124 x 80 | 2512 | Free Art | Baby, Bed
+- Crib | `models/bedroom/crib-2.glb` | 72.8 x 124.3 x 110.9 | 20156 | CC-BY | Baby, Bed
+- Cube shelf maple | `models/bedroom/cube-shelf-maple.glb` | 40 x 25 x 40 | 28 | Free Art | 
+- Cupboard | `models/bedroom/cupboard.glb` | 100.5 x 39 x 150 | 7140 | CC-0 | Blend Swap, Wardrobe
+- Day bed | `models/bedroom/day-bed.glb` | 208 x 97 x 70 | 4716 | CC-BY | 
+- Daybed | `models/bedroom/daybed.glb` | 215.7 x 95 x 117.1 | 48186 | Free Art | Bed
+- Doll | `models/bedroom/doll.glb` | 14.4 x 12.1 x 16 | 11324 | CC-BY | Toy, Baby
+- Doll house | `models/bedroom/doll-house.glb` | 69 x 32.4 x 86.8 | 3994 | CC-BY | Toy, Kid, Children
+- Dress | `models/bedroom/dress.glb` | 75.9 x 82.7 x 2.7 | 2312 | CC-BY | SCPTS, SNPS, Clothes
+- Dresser cherry | `models/bedroom/dresser-cherry.glb` | 160 x 60 x 70 | 460 | Free Art | 
+- Dressing table | `models/bedroom/dressing-table.glb` | 85.7 x 46.5 x 135.9 | 2235 | CC-BY | 
+- Flip flops | `models/bedroom/flip-flops.glb` | 19.9 x 19.3 x 4.6 | 2040 | CC-BY | SCPTS, SNPS, Clothes, Shoes
+- Folded clothes | `models/bedroom/folded-clothes.glb` | 26.3 x 40.4 x 12.2 | 1797 | CC-BY | Shirt, Jeans, Trousers, Laundry
+- Futon | `models/bedroom/futon.glb` | 162 x 207 x 32.1 | 19636 | Free Art | Bed
+- Futon | `models/bedroom/futon-2.glb` | 142 x 211.3 x 18.2 | 5008 | CC-BY | Bed, Japanese
+- Glove | `models/bedroom/glove.glb` | 14.8 x 26.6 x 6 | 462 | CC-BY | SCPTS, SNPS, Clothes, Motorbike
+- Handbag | `models/bedroom/handbag.glb` | 26.1 x 12.4 x 19.4 | 14546 | CC-0 | Blend Swap
+- Hanging clothes | `models/bedroom/hanging-clothes.glb` | 32.5 x 59 x 142.5 | 3602 | CC-BY | Hanger
+- Hanging clothes | `models/bedroom/hanging-clothes-2.glb` | 62.1 x 54.4 x 116.2 | 7262 | CC-BY | Hanger
+- Hanging suits | `models/bedroom/hanging-suits.glb` | 80 x 60 x 94 | 2052 | Free Art / CC-BY | OKH, Clothes, Hanger
+- Hat | `models/bedroom/hat.glb` | 36.1 x 42.4 x 15 | 704 | CC-BY | SCPTS, SNPS, Clothes
+- Helmet | `models/bedroom/helmet.glb` | 26 x 37.85 x 30.1 | 1424 | CC-BY | SCPTS, SNPS, Motorbike, Motorcycle
+- Hospital bed | `models/bedroom/hospital-bed.glb` | 100 x 209.6 x 89.7 | 7192 | CC-BY | PWD, Handicaped, Disabled, Adjustable
+- Hospital table on wheels | `models/bedroom/hospital-table-on-wheels.glb` | 76.6 x 45.5 x 74.5 | 2642 | CC-BY | PWD, Disabled, Handicapped, Adjustable
+- Hotel safe | `models/bedroom/hotel-safe.glb` | 44 x 39.6 x 20 | 1040 | CC-BY | SCPTS, SNPS, Security, Jewelry, Adjustable
+- Iron bed | `models/bedroom/iron-bed.glb` | 131.7 x 215 x 116 | 23610 | CC-BY | Double
+- Jacket | `models/bedroom/jacket.glb` | 51.3 x 73.15 x 3.2 | 1014 | CC-BY | SCPTS, SNPS, Clothes
+- Ladder | `models/bedroom/ladder.glb` | 44 x 46.1 x 128.5 | 648 | Free Art | Bed
+- Letter cubes | `models/bedroom/letter-cubes.glb` | 40.1 x 12.7 x 18 | 6740 | Free Art | Toy, Game, Decoration, Baby, Kid
+- Loft bed | `models/bedroom/loft-bed.glb` | 200.5 x 216.8 x 200.4 | 5490 | Free Art | Double
+- Mezzanine bed | `models/bedroom/mezzanine-bed.glb` | 296.4 x 184.9 x 210 | 11392 | Free Art | 
+- Mezzanine bed | `models/bedroom/mezzanine-bed-2.glb` | 121.8 x 259 x 192.6 | 2822 | CC-BY | 
+- Mocassin | `models/bedroom/mocassin.glb` | 22.2 x 28.1 x 10.5 | 2248 | CC-BY | Clothes, Shoes
+- Opened convertible sofa BZ | `models/bedroom/opened-convertible-sofa-bz.glb` | 158.3 x 190.1 x 47.8 | 3552 | CC-BY | Bed
+- Opened sofa bed | `models/bedroom/opened-sofa-bed.glb` | 182 x 132 x 39.9 | 504 | Free Art | Couch, Convertible
+- P40 | `models/bedroom/p40.glb` | 18 x 15.2 x 5.1 | 4552 | Free Art | Toy, Decoration
+- Pillow | `models/bedroom/pillow.glb` | 40.5 x 40.5 x 13.9 | 836 | CC-BY | SCPTS, SNPS, Cushion
+- Puzzle | `models/bedroom/puzzle.glb` | 15.5 x 15.6 x 1.3 | 9336 | CC-0 | Blend Swap, Toy, Game, Decoration
+- Ring | `models/bedroom/ring.glb` | 2.2 x 2.4 x 0.38 | 1080 | CC-BY | SCPTS, SNPS, Jewelry
+- Rocking horse | `models/bedroom/rocking-horse.glb` | 67.65 x 29.1 x 49.8 | 13956 | CC-0 | Blend Swap, Toy, Game, Decoration
+- Rubik's cube | `models/bedroom/rubik-s-cube.glb` | 5.6 x 5.6 x 5.6 | 6440 | CC-BY | Blend Swap, Toy, Game, Decoration
+- Shelf cherry | `models/bedroom/shelf-cherry.glb` | 102 x 20 x 34 | 56 | Free Art | Shelves
+- Shelf maple | `models/bedroom/shelf-maple.glb` | 60 x 20 x 5 | 12 | Free Art | 
+- Shelves | `models/bedroom/shelves.glb` | 70 x 30.1 x 188.8 | 1114 | Free Art | Shelf, Bookcase
+- Shelves | `models/bedroom/shelves-2.glb` | 101 x 42.4 x 190.7 | 1724 | CC-BY | Shelf, Bookcase
+- Short | `models/bedroom/short.glb` | 37.8 x 51.9 x 1.9 | 1304 | CC-BY | SCPTS, SNPS, Clothes
+- Skirt | `models/bedroom/skirt.glb` | 40.7 x 40.6 x 3.6 | 636 | CC-BY | SCPTS, SNPS, Clothes
+- Skirt | `models/bedroom/skirt-2.glb` | 40.2 x 32.3 x 1.75 | 266 | CC-BY | SCPTS, SNPS, Clothes
+- Sleeping bag | `models/bedroom/sleeping-bag.glb` | 88.2 x 200 x 10.1 | 3308 | CC-BY | Outdoor, Camping, Bed
+- Slippers | `models/bedroom/slippers.glb` | 23.7 x 28.1 x 6.1 | 6240 | CC-0 | Blend Swap, Shoes, Clothes
+- Small chest | `models/bedroom/small-chest.glb` | 82 x 46.4 x 83 | 14952 | Free Art | 
+- Smiley tower | `models/bedroom/smiley-tower.glb` | 13.4 x 13.4 x 20.9 | 2812 | Free Art | Toy, Game, Decoration, Baby, Kid
+- Sneakers | `models/bedroom/sneakers.glb` | 23.7 x 30.1 x 11.8 | 4044 | CC-BY | Clothes, Shoes
+- Socket | `models/bedroom/socket.glb` | 21.9 x 30.6 x 0.7 | 332 | CC-BY | SCPTS, SNPS, Clothes
+- Sofa bed | `models/bedroom/sofa-bed.glb` | 182 x 93.3 x 93.1 | 810 | Free Art | Couch, Convertible, Seat
+- Suit | `models/bedroom/suit.glb` | 44 x 11.8 x 60 | 5444 | CC-BY | Blend Swap, Clothes
+- Teddy bear | `models/bedroom/teddy-bear.glb` | 33.1 x 21.8 x 32.2 | 27552 | CC-0 | Blend Swap, Toy, Baby
+- Toy train | `models/bedroom/toy-train.glb` | 30.1 x 12.4 x 9.6 | 39784 | CC-BY | Blend Swap, Toy
+- Train | `models/bedroom/train.glb` | 119 x 97 x 10.2 | 14667 | Free Art | Toy, Game, Baby, Kid
+- Trousers | `models/bedroom/trousers.glb` | 40.8 x 98.6 x 2 | 1632 | CC-BY | SCPTS, SNPS, Clothes
+- Trundle bed | `models/bedroom/trundle-bed.glb` | 264.8 x 210 x 105.7 | 8826 | Free Art | Kid, Children
+- Wardrobe | `models/bedroom/wardrobe.glb` | 200 x 66 x 236.4 | 660 | CC-0 | Blend Swap, Closet
+- Wardrobe | `models/bedroom/wardrobe-2.glb` | 92.1 x 68 x 200 | 1564 | CC-BY | Blend Swap, Closet
+- Wardrobe | `models/bedroom/wardrobe-3.glb` | 173.5 x 60 x 208 | 1164 | CC-BY | Blend Swap
+- Wardrobe | `models/bedroom/wardrobe-4.glb` | 109 x 52.8 x 200.5 | 468 | Free Art | Closet
+- Wardrobe | `models/bedroom/wardrobe-5.glb` | 179.5 x 67.5 x 221.4 | 860 | Free Art | Closet
+- Wardrobe | `models/bedroom/wardrobe-6.glb` | 217.4 x 53 x 200 | 2184 | CC-BY | Closet
+- Wardrobe cherry | `models/bedroom/wardrobe-cherry.glb` | 100 x 50 x 240 | 836 | Free Art | Closet
+- Watch | `models/bedroom/watch.glb` | 4.3 x 8.7 x 4.9 | 1206 | CC-BY | SCPTS, SNPS, Jewelry
+- Watch | `models/bedroom/watch-2.glb` | 4.3 x 24.3 x 0.6 | 878 | CC-BY | SCPTS, SNPS, Jewelry
+- Woman shoes | `models/bedroom/woman-shoes.glb` | 18.9 x 24.9 x 16.5 | 1456 | CC-BY | Clothes
+- Wood toy | `models/bedroom/wood-toy.glb` | 7.7 x 6 x 11.7 | 3482 | CC-0 | Blend Swap, Decoration, Kid
+- Xylophone | `models/bedroom/xylophone.glb` | 48.3 x 28.9 x 6 | 25160 | CC-BY | Blend Swap, Toy, Music, Game
+
+## Characters (40)
+
+- Boy | `models/characters/boy.glb` | 56.9 x 31 x 161.8 | 17000 | CC-BY | Human, Child, People
+- Bulldog | `models/characters/bulldog.glb` | 38.8 x 64.5 x 47.4 | 17760 | CC-BY | Blend Swap, Animal
+- Cat | `models/characters/cat.glb` | 22.9 x 34 x 45.6 | 1278 | CC-BY | Animal
+- Chicken | `models/characters/chicken.glb` | 24.2 x 32.8 x 45.6 | 2724 | CC-0 | Blend Swap, Animal
+- Dog | `models/characters/dog.glb` | 35.7 x 83 x 75 | 1382 | CC-BY | Animal
+- Female | `models/characters/female.glb` | 47.5 x 37.1 x 170 | 35228 | CC-BY | Human, Woman, People
+- Female | `models/characters/female-2.glb` | 46.6 x 45.5 x 165.5 | 7176 | CC-BY | Human, Woman, People
+- Female | `models/characters/female-3.glb` | 53 x 45.2 x 168.2 | 6233 | CC-BY | Human, Woman, People
+- Female | `models/characters/female-4.glb` | 52 x 49.3 x 162.5 | 7049 | CC-BY | Human, Woman, People
+- Girl | `models/characters/girl.glb` | 41 x 31.5 x 156.1 | 18424 | CC-BY | Human, Child, People
+- Holding female | `models/characters/holding-female.glb` | 43.5 x 51.7 x 166.5 | 7061 | CC-BY | Human, Woman, People
+- Holding female | `models/characters/holding-female-2.glb` | 67.6 x 56.8 x 165.5 | 7061 | CC-BY | Human, Woman, People
+- Holding female | `models/characters/holding-female-3.glb` | 57.9 x 45.4 x 166.2 | 7354 | CC-BY | Human, Woman, People
+- Holding male | `models/characters/holding-male.glb` | 62.7 x 59.3 x 184.7 | 5189 | CC-BY | Human, People
+- Horse | `models/characters/horse.glb` | 58.3 x 261.6 x 200 | 1872 | CC-0 | Blend Swap, Animal, Stable
+- Horse | `models/characters/horse-2.glb` | 58.7 x 229.2 x 193 | 10184 | CC-BY | Blend Swap, Animal, Stable
+- Lying down boy | `models/characters/lying-down-boy.glb` | 54.4 x 165.9 x 53.8 | 18402 | CC-BY | Human, Child, People
+- Lying down female | `models/characters/lying-down-female.glb` | 89.4 x 163.5 x 59.9 | 7401 | CC-BY | Human, Woman, People
+- Lying down male | `models/characters/lying-down-male.glb` | 72.3 x 188.8 x 31 | 4568 | CC-BY | Human, People
+- Lying down male | `models/characters/lying-down-male-2.glb` | 67.1 x 194.4 x 56.7 | 5163 | CC-BY | Human, People
+- Male | `models/characters/male.glb` | 55.9 x 41.3 x 185 | 32630 | CC-BY | Human, People
+- Male | `models/characters/male-2.glb` | 61 x 40.4 x 186.2 | 4568 | CC-BY | Human, People
+- Male | `models/characters/male-3.glb` | 80.6 x 42.9 x 182.5 | 5004 | CC-BY | Human, People
+- Male | `models/characters/male-4.glb` | 55.7 x 39.1 x 184 | 4891 | CC-BY | Human, People
+- Mannequin baby | `models/characters/mannequin-baby.glb` | 34.5 x 15.6 x 62.8 | 9838 | CC-BY | SCPTS, SNPS, Human, People, Baby, Adjustable
+- Mannequin boy | `models/characters/mannequin-boy.glb` | 53.9 x 27.3 x 159.6 | 23852 | CC-BY | SCPTS, SNPS, Human, People, Child, Kid, Adjustable
+- Mannequin female | `models/characters/mannequin-female.glb` | 58.5 x 26.8 x 175 | 18153 | CC-BY | Human, Woman, People, Adjustable
+- Mannequin girl | `models/characters/mannequin-girl.glb` | 49.1 x 22.9 x 146.8 | 19911 | CC-BY | SCPTS, SNPS, Human, People, Child, Kid, Adjustable
+- Mannequin male | `models/characters/mannequin-male.glb` | 71.3 x 34.2 x 188.4 | 16407 | CC-BY | Human, People, Adjustable
+- Rabbit | `models/characters/rabbit.glb` | 17.9 x 41.3 x 42.9 | 4768 | CC-BY | Animal
+- Siamese cat | `models/characters/siamese-cat.glb` | 13.3 x 81.3 x 42.1 | 1896 | CC-BY | Blend Swap, Animal
+- Sitting boy | `models/characters/sitting-boy.glb` | 48.9 x 67 x 130.6 | 16852 | CC-BY | Human, Child, People
+- Sitting female | `models/characters/sitting-female.glb` | 56.2 x 81.7 x 75.8 | 7183 | CC-BY | Human, Woman, People
+- Sitting female | `models/characters/sitting-female-2.glb` | 81.3 x 133.6 x 78.5 | 7183 | CC-BY | Human, Woman, People
+- Sitting female | `models/characters/sitting-female-3.glb` | 49.4 x 97.2 x 126.7 | 7484 | CC-BY | Human, Woman, People
+- Sitting girl | `models/characters/sitting-girl.glb` | 70.6 x 74.5 x 77.5 | 18418 | CC-BY | Human, Child, People
+- Sitting girl | `models/characters/sitting-girl-2.glb` | 39.1 x 68 x 129.9 | 18418 | CC-BY | Human, Child, People
+- Sitting male | `models/characters/sitting-male.glb` | 67.6 x 88.4 x 92.7 | 5117 | CC-BY | Human, People
+- Sitting male | `models/characters/sitting-male-2.glb` | 76.6 x 101 x 132.4 | 5161 | CC-BY | Human, People
+- Sitting male | `models/characters/sitting-male-3.glb` | 62.6 x 95.1 x 144.5 | 5736 | CC-BY | Human, People
+
+## Doors and windows (89)
+
+- Accordion fold doors | `models/doors-and-windows/accordion-fold-doors.glb` | 284 x 126.5 x 220 | 600 | Free Art |  | doorOrWindow
+- Craftsman door | `models/doors-and-windows/craftsman-door.glb` | 100.9 x 18.7 x 209.6 | 3859 | Free Art |  | doorOrWindow
+- Deep window | `models/doors-and-windows/deep-window.glb` | 105 x 60 x 150 | 467 | Free Art / CC-BY | OKH | doorOrWindow
+- Door | `models/doors-and-windows/door.glb` | 91.44 x 18.23 x 213.7 | 24104 | Free Art |  | doorOrWindow
+- Door | `models/doors-and-windows/door-2.glb` | 87 x 13.7 x 210 | 1593 | CC-BY | Adjustable | doorOrWindow
+- Door | `models/doors-and-windows/door-3.glb` | 96 x 17.5 x 210 | 3072 | CC-BY | Adjustable | doorOrWindow
+- Door window | `models/doors-and-windows/door-window.glb` | 80 x 23 x 210 | 192 | Free Art / CC-BY | OKH | doorOrWindow
+- Double arched window | `models/doors-and-windows/double-arched-window.glb` | 108.5 x 31.3 x 226 | 1560 | CC-BY | Haussmann, Adjustable | doorOrWindow
+- Double arched window | `models/doors-and-windows/double-arched-window-2.glb` | 108.5 x 31.3 x 229 | 2072 | CC-BY | Haussmann, Adjustable | doorOrWindow
+- Double door | `models/doors-and-windows/double-door.glb` | 170 x 15.4 x 208 | 652 | Free Art | Adjustable | doorOrWindow
+- Double door | `models/doors-and-windows/double-door-2.glb` | 176 x 17.5 x 210 | 3472 | CC-BY | Adjustable | doorOrWindow
+- Double door window | `models/doors-and-windows/double-door-window.glb` | 160 x 23 x 210 | 286 | Free Art / CC-BY | OKH | doorOrWindow
+- Double door window small panes | `models/doors-and-windows/double-door-window-small-panes.glb` | 160 x 23 x 210 | 774 | Free Art / CC-BY | OKH | doorOrWindow
+- Double door with panes | `models/doors-and-windows/double-door-with-panes.glb` | 132.7 x 17.5 x 210 | 3430 | CC-BY | Adjustable | doorOrWindow
+- Double door with panes | `models/doors-and-windows/double-door-with-panes-2.glb` | 176 x 17.5 x 210 | 3936 | CC-BY | Adjustable | doorOrWindow
+- Double door with small part | `models/doors-and-windows/double-door-with-small-part.glb` | 132.7 x 17.5 x 210 | 3310 | CC-BY | Adjustable | doorOrWindow
+- Double French window | `models/doors-and-windows/double-french-window.glb` | 150 x 25 x 221 | 6490 | Free Art | Adjustable, Roller, Shutter, Crank | doorOrWindow
+- Double French window 3 panes | `models/doors-and-windows/double-french-window-3-panes.glb` | 108.5 x 31.3 x 218 | 1452 | CC-BY | Haussmann, Adjustable | doorOrWindow
+- Double French window small panes | `models/doors-and-windows/double-french-window-small-panes.glb` | 108.5 x 31.3 x 218 | 1612 | CC-BY | Haussmann, Adjustable | doorOrWindow
+- Double small window 2x3 panes with sill | `models/doors-and-windows/double-small-window-2x3-panes-with-sill.glb` | 123 x 25 x 110 | 586 | Free Art / CC-BY | OKH | doorOrWindow
+- Double small window 3x3 panes | `models/doors-and-windows/double-small-window-3x3-panes.glb` | 135 x 16 x 90 | 660 | Free Art / CC-BY | OKH | doorOrWindow
+- Double small window with sill | `models/doors-and-windows/double-small-window-with-sill.glb` | 123 x 25 x 110 | 290 | Free Art / CC-BY | OKH | doorOrWindow
+- Double window | `models/doors-and-windows/double-window.glb` | 150 x 25 x 126 | 6476 | Free Art | Adjustable, Roller, Shutter, Crank | doorOrWindow
+- Double window 3 panes | `models/doors-and-windows/double-window-3-panes.glb` | 108.5 x 31.3 x 200 | 1452 | CC-BY | Haussmann, Adjustable | doorOrWindow
+- Double window 4 panes | `models/doors-and-windows/double-window-4-panes.glb` | 108.5 x 31.3 x 200 | 1492 | CC-BY | Adjustable | doorOrWindow
+- Double window with large pane | `models/doors-and-windows/double-window-with-large-pane.glb` | 110 x 31.3 x 130 | 1232 | CC-BY | Adjustable | doorOrWindow
+- Double-hung window | `models/doors-and-windows/double-hung-window.glb` | 55.3 x 16.6 x 128 | 616 | CC-BY | Adjustable | doorOrWindow
+- Double-hung window | `models/doors-and-windows/double-hung-window-2.glb` | 62.6 x 16.6 x 128 | 1096 | CC-BY | Adjustable | doorOrWindow
+- Double-hung window | `models/doors-and-windows/double-hung-window-3.glb` | 62.6 x 16.6 x 128 | 856 | CC-BY | Adjustable | doorOrWindow
+- Elevator | `models/doors-and-windows/elevator.glb` | 185.6 x 189.6 x 245.4 | 1310 | CC-BY | Lift | doorOrWindow
+- Elevator door | `models/doors-and-windows/elevator-door.glb` | 185.6 x 21.5 x 244.9 | 222 | CC-BY | Lift | doorOrWindow
+- Emergency glass double door | `models/doors-and-windows/emergency-glass-double-door.glb` | 219.1 x 28.4 x 210 | 1692 | Free Art | Entrance, Shop | doorOrWindow
+- Exterior door | `models/doors-and-windows/exterior-door.glb` | 104.9 x 18 x 208 | 3689 | CC-BY | Front, Entrance, Adjustable | doorOrWindow
+- Exterior door | `models/doors-and-windows/exterior-door-2.glb` | 98.6 x 17.8 x 205 | 2778 | CC-BY | Front, Entrance, Adjustable | doorOrWindow
+- Exterior door | `models/doors-and-windows/exterior-door-3.glb` | 104.2 x 16.3 x 205 | 2202 | CC-BY | Front, Entrance, Adjustable | doorOrWindow
+- Exterior door | `models/doors-and-windows/exterior-door-4.glb` | 99 x 18.5 x 205 | 3566 | CC-BY | Front, Entrance, Adjustable | doorOrWindow
+- Exterior door | `models/doors-and-windows/exterior-door-5.glb` | 102 x 18 x 205 | 3024 | CC-BY | Front, Entrance, Adjustable | doorOrWindow
+- Fancy front door | `models/doors-and-windows/fancy-front-door.glb` | 99.8 x 24 x 200 | 5708 | Free Art | Entrance | doorOrWindow
+- Fancy window | `models/doors-and-windows/fancy-window.glb` | 60.9 x 5.6 x 128 | 432 | Free Art |  | doorOrWindow
+- Five panes window | `models/doors-and-windows/five-panes-window.glb` | 213.2 x 11.6 x 174 | 2354 | Free Art |  | doorOrWindow
+- Five panes window | `models/doors-and-windows/five-panes-window-2.glb` | 213.2 x 12 x 133.2 | 384 | Free Art |  | doorOrWindow
+- Fixed small window | `models/doors-and-windows/fixed-small-window.glb` | 60 x 16 x 60 | 188 | Free Art / CC-BY | OKH | doorOrWindow
+- Flat roof skylight bubble | `models/doors-and-windows/flat-roof-skylight-bubble.glb` | 100 x 100 x 45 | 216 | Free Art / CC-BY | OKH
+- French window | `models/doors-and-windows/french-window.glb` | 100 x 25 x 221 | 5998 | Free Art | Adjustable, Roller, Shutter, Crank | doorOrWindow
+- Front door | `models/doors-and-windows/front-door.glb` | 112.8 x 40 x 205 | 3840 | Free Art | Entrance | doorOrWindow
+- Front door | `models/doors-and-windows/front-door-2.glb` | 112 x 20 x 216 | 674 | Free Art | Adjustable | doorOrWindow
+- Garage door | `models/doors-and-windows/garage-door.glb` | 420 x 25 x 210 | 226 | Free Art |  | doorOrWindow
+- Garage door | `models/doors-and-windows/garage-door-2.glb` | 210 x 15 x 220 | 264 | Free Art |  | doorOrWindow
+- Garage door | `models/doors-and-windows/garage-door-3.glb` | 391 x 26 x 221.3 | 804 | CC-BY |  | doorOrWindow
+- Garage door | `models/doors-and-windows/garage-door-4.glb` | 441.2 x 32 x 216.7 | 2104 | CC-BY | Adjustable | doorOrWindow
+- Glass blocks | `models/doors-and-windows/glass-blocks.glb` | 21 x 8.8 x 168 | 5920 | Free Art |  | doorOrWindow
+- Glass door | `models/doors-and-windows/glass-door.glb` | 77.1 x 11.2 x 205.7 | 12946 | Free Art |  | doorOrWindow
+- Glass door | `models/doors-and-windows/glass-door-2.glb` | 96 x 17 x 209.7 | 9822 | Free Art | Adjustable | doorOrWindow
+- Glass door | `models/doors-and-windows/glass-door-3.glb` | 91 x 20 x 210.5 | 376 | Free Art / CC-BY | OKH, Adjustable | doorOrWindow
+- Glass door | `models/doors-and-windows/glass-door-4.glb` | 104.4 x 17.5 x 210 | 3192 | CC-BY | Adjustable | doorOrWindow
+- Glass door | `models/doors-and-windows/glass-door-5.glb` | 84.5 x 14.1 x 204 | 700 | CC-BY | Adjustable, Kitchen | doorOrWindow
+- Neoclassic window | `models/doors-and-windows/neoclassic-window.glb` | 200 x 60 x 220 | 512 | Free Art / CC-BY | OKH | doorOrWindow
+- Opened patio door | `models/doors-and-windows/opened-patio-door.glb` | 168.3 x 82.7 x 203 | 2592 | Free Art |  | doorOrWindow
+- Opened quadruple glass doors | `models/doors-and-windows/opened-quadruple-glass-doors.glb` | 336 x 86.66 x 203 | 5136 | Free Art | 4, Four | doorOrWindow
+- Patio door | `models/doors-and-windows/patio-door.glb` | 99.4 x 18.4 x 200 | 2256 | Free Art |  | doorOrWindow
+- Patio glass door unit | `models/doors-and-windows/patio-glass-door-unit.glb` | 161 x 18.4 x 200 | 2592 | Free Art |  | doorOrWindow
+- Patio side door | `models/doors-and-windows/patio-side-door.glb` | 60.7 x 6.2 x 200 | 312 | Free Art |  | doorOrWindow
+- Picture window | `models/doors-and-windows/picture-window.glb` | 213.2 x 54.3 x 135.8 | 1397 | Free Art |  | doorOrWindow
+- Quadruple arched window | `models/doors-and-windows/quadruple-arched-window.glb` | 160.3 x 32.2 x 226 | 2232 | CC-BY | Haussmann, 4, Four, Adjustable | doorOrWindow
+- Quadruple French window | `models/doors-and-windows/quadruple-french-window.glb` | 250.3 x 32.2 x 218 | 1676 | CC-BY | 4, Four, Adjustable | doorOrWindow
+- Quadruple French window 3 panes | `models/doors-and-windows/quadruple-french-window-3-panes.glb` | 160.3 x 32.2 x 218 | 1836 | CC-BY | Haussmann, 4, Four, Adjustable | doorOrWindow
+- Quadruple French window small panes | `models/doors-and-windows/quadruple-french-window-small-panes.glb` | 160.3 x 32.2 x 218 | 2036 | CC-BY | Haussmann, 4, Four, Adjustable | doorOrWindow
+- Revolving door | `models/doors-and-windows/revolving-door.glb` | 384 x 300 x 230 | 872 | Free Art / CC-BY | OKH, Adjustable | doorOrWindow
+- Screen door | `models/doors-and-windows/screen-door.glb` | 87.6 x 9.7 x 200 | 484 | CC-BY | 
+- Shop window | `models/doors-and-windows/shop-window.glb` | 300 x 15 x 200 | 52 | Free Art / CC-BY | OKH | doorOrWindow
+- Simple shutter | `models/doors-and-windows/simple-shutter.glb` | 61 x 5 x 124 | 1208 | Free Art | 
+- Six door French style | `models/doors-and-windows/six-door-french-style.glb` | 595 x 101.3 x 210 | 744 | Free Art |  | doorOrWindow
+- Slider pocket door | `models/doors-and-windows/slider-pocket-door.glb` | 94.8 x 12.2 x 212.5 | 131 | Free Art / CC-BY | OKH, Sliding | doorOrWindow
+- Sliding doors | `models/doors-and-windows/sliding-doors.glb` | 298 x 9.7 x 210 | 1812 | Free Art | Adjustable, Japanese | doorOrWindow
+- Sliding French doors | `models/doors-and-windows/sliding-french-doors.glb` | 239.2 x 28.4 x 210 | 1404 | Free Art | Slide | doorOrWindow
+- Sliding window | `models/doors-and-windows/sliding-window.glb` | 188 x 25 x 218 | 484 | CC-BY | Slide, Adjustable | doorOrWindow
+- Small window | `models/doors-and-windows/small-window.glb` | 100 x 25 x 76 | 5706 | Free Art | Adjustable, Roller, Shutter, Crank | doorOrWindow
+- Traditional shutter | `models/doors-and-windows/traditional-shutter.glb` | 61 x 5 x 124 | 1416 | Free Art | 
+- Triple French window | `models/doors-and-windows/triple-french-window.glb` | 188 x 32.2 x 218 | 1492 | CC-BY | 3, Three, Adjustable | doorOrWindow
+- Triple window | `models/doors-and-windows/triple-window.glb` | 389.6 x 25.6 x 210 | 672 | Free Art | 3, Three | doorOrWindow
+- Turn window | `models/doors-and-windows/turn-window.glb` | 59 x 13.5 x 102 | 482 | CC-BY | Velux, Adjustable | doorOrWindow
+- Two parts shutter | `models/doors-and-windows/two-parts-shutter.glb` | 61 x 5 x 124 | 1982 | Free Art | 
+- Window | `models/doors-and-windows/window.glb` | 60.9 x 3.4 x 94.9 | 216 | Free Art |  | doorOrWindow
+- Window | `models/doors-and-windows/window-2.glb` | 100 x 25 x 126 | 5918 | Free Art | Adjustable, Roller, Shutter, Crank | doorOrWindow
+- Window 2x3 | `models/doors-and-windows/window-2x3.glb` | 56 x 35 x 110 | 298 | Free Art / CC-BY | OKH | doorOrWindow
+- Window frosted glass | `models/doors-and-windows/window-frosted-glass.glb` | 60.9 x 2.8 x 94.9 | 216 | Free Art |  | doorOrWindow
+- Window shutter | `models/doors-and-windows/window-shutter.glb` | 43.9 x 2.9 x 129 | 174 | Free Art / CC-BY | OKH
+- Window shutter | `models/doors-and-windows/window-shutter-2.glb` | 30.6 x 1.8 x 125 | 652 | CC-BY | 
+- Window stain glass | `models/doors-and-windows/window-stain-glass.glb` | 80 x 16 x 120 | 52 | Free Art / CC-BY | OKH | doorOrWindow
+
+## Exterior (195)
+
+- Acacia | `models/exterior/acacia.glb` | 770.8 x 645.7 x 649.4 | 103164 | CC-BY | Tree, Outdoor, Garden
+- Air conditioning - External unit | `models/exterior/air-conditioning-external-unit.glb` | 77.1 x 28.4 x 54.2 | 358 | CC-BY | Outdoor, Appliance, Cold, AC, Conditioner
+- Antenna TV | `models/exterior/antenna-tv.glb` | 200 x 80.3 x 266.6 | 15578 | Free Art | Outdoor
+- Arrow straight ahead | `models/exterior/arrow-straight-ahead.glb` | 70 x 400 x 0.3 | 24 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Arrow turn right | `models/exterior/arrow-turn-right.glb` | 100 x 400 x 0.3 | 32 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Arrow turn right and ahead | `models/exterior/arrow-turn-right-and-ahead.glb` | 127.5 x 400 x 0.3 | 96 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Awning | `models/exterior/awning.glb` | 310 x 169.4 x 61.6 | 780 | Free Art / CC-BY | OKH, Outdoor, Deck, Sun
+- Balustrade column | `models/exterior/balustrade-column.glb` | 30 x 24.4 x 92.5 | 230 | Free Art / CC-BY | OKH, Railing, Balcony, Outdoor
+- Balustrade corner | `models/exterior/balustrade-corner.glb` | 54.4 x 54.4 x 92.5 | 618 | Free Art / CC-BY | OKH, Railing, Balcony, Outdoor
+- Bamboo | `models/exterior/bamboo.glb` | 299.5 x 277.7 x 500 | 56684 | CC-BY | Tree, Outdoor, Garden
+- Barbecue | `models/exterior/barbecue.glb` | 39.2 x 48.4 x 50.9 | 3788 | Free Art / CC-BY | BBQ, Outdoor, Deck, Garden
+- Barnum | `models/exterior/barnum.glb` | 300.3 x 300.5 x 340.1 | 926 | CC-BY | Canopy, Outdoor, Deck, Garden
+- Basketball net | `models/exterior/basketball-net.glb` | 109 x 60.9 x 105.6 | 3776 | CC-BY | Outdoor, Garden, Game, Sport
+- Beach chair | `models/exterior/beach-chair.glb` | 69.6 x 193.5 x 108.1 | 10092 | CC-BY | Seat, Outdoor, Deck, Garden, Swimming, Pool
+- Bench | `models/exterior/bench.glb` | 170.1 x 45.9 x 50.8 | 2516 | CC-0 | Blend Swap, Outdoor
+- Bench | `models/exterior/bench-2.glb` | 142 x 55 x 68 | 1296 | Free Art | Outdoor, Deck, Garden
+- Bended coconut tree | `models/exterior/bended-coconut-tree.glb` | 729.4 x 750.9 x 1000 | 81006 | CC-BY | Outdoor, Garden
+- Birch | `models/exterior/birch.glb` | 394 x 375 x 750 | 6285 | Free Art / CC-BY | OKH, Tree, Outdoor, Garden
+- Black deck chair | `models/exterior/black-deck-chair.glb` | 51.5 x 66 x 110 | 47248 | Free Art | Outdoor, Deck, Seat, Garden
+- Black deck table | `models/exterior/black-deck-table.glb` | 155 x 156.6 x 72 | 34956 | Free Art | Outdoor, Deck, Garden
+- Black tupelo | `models/exterior/black-tupelo.glb` | 666 x 650 x 1000 | 135645 | Free Art | Tree, Outdoor, Garden
+- Blue pine under snow | `models/exterior/blue-pine-under-snow.glb` | 351.8 x 369.6 x 559.4 | 64880 | CC-BY | Tree, Outdoor, Garden
+- Border fence | `models/exterior/border-fence.glb` | 96.4 x 11.8 x 65 | 480 | Free Art | Outdoor
+- Bridge 1 lane | `models/exterior/bridge-1-lane.glb` | 1300 x 695 x 228 | 3032 | CC-BY | SCPTS, SNPS, Road
+- Bridge 2 lanes | `models/exterior/bridge-2-lanes.glb` | 1300 x 1045 x 228 | 3086 | CC-BY | SCPTS, SNPS, Road
+- Bridge pillar | `models/exterior/bridge-pillar.glb` | 70 x 450 x 450 | 12 | CC-BY | SCPTS, SNPS, Road, Freeway
+- Bump | `models/exterior/bump.glb` | 100 x 100 x 10.6 | 510 | Free Art / CC-BY | Outdoor, Garden
+- Bush | `models/exterior/bush.glb` | 151.6 x 143.5 x 131.2 | 40292 | CC-BY | Tree, Outdoor, Garden
+- Cafe chair | `models/exterior/cafe-chair.glb` | 49.5 x 51.7 x 85 | 4988 | CC-BY | Seat, Outdoor, Deck, Patio, Garden
+- Cafe table | `models/exterior/cafe-table.glb` | 74.2 x 74.2 x 70 | 5456 | CC-BY | Outdoor, Deck, Patio, Garden
+- Camping tent | `models/exterior/camping-tent.glb` | 248.1 x 236.2 x 141.4 | 2968 | CC-BY | Outdoor, Garden
+- Chair | `models/exterior/chair.glb` | 100 x 76.4 x 73.4 | 4976 | CC-BY | Seat, Deck, Patio, Outdoor, Garden
+- Child hut | `models/exterior/child-hut.glb` | 328 x 520.7 x 302.3 | 5468 | CC-0 | Blend Swap, Outdoor, Game, Toboggan, Slide, Kid
+- Child swing | `models/exterior/child-swing.glb` | 213.4 x 124.8 x 207 | 7186 | CC-0 | Blend Swap, Outdoor, Game, Kid
+- Child swing | `models/exterior/child-swing-2.glb` | 162.8 x 160.7 x 176.3 | 5972 | CC-BY | Outdoor, Garden, Game, Kid, Children
+- Children game | `models/exterior/children-game.glb` | 406.9 x 95.9 x 200 | 15996 | CC-BY | Outdoor, Kid, Toboggan, Slide
+- Cloth lines | `models/exterior/cloth-lines.glb` | 416.8 x 90.1 x 204.4 | 396 | Free Art | Outdoor, Garden, Washing
+- Coconut tree | `models/exterior/coconut-tree.glb` | 777.2 x 800 x 1100 | 81006 | CC-BY | Outdoor, Garden
+- Concrete bench | `models/exterior/concrete-bench.glb` | 142.3 x 60 x 72.9 | 6020 | CC-BY | Outdoor, Garden
+- Concrete pole | `models/exterior/concrete-pole.glb` | 339.9 x 240.6 x 1202 | 2128 | CC-BY | SCPTS, SNPS, Road
+- Concrete sidewalk | `models/exterior/concrete-sidewalk.glb` | 549 x 96.2 x 16.1 | 600 | CC-BY | Street, Outdoor
+- Copper beech | `models/exterior/copper-beech.glb` | 751.3 x 730 x 800 | 187308 | CC-BY | Tree, Outdoor, Garden
+- Crossroad 1x1 lane | `models/exterior/crossroad-1x1-lane.glb` | 695 x 695 x 18 | 1000 | CC-BY | SCPTS, SNPS, Street
+- Crossroad 1x2 lanes | `models/exterior/crossroad-1x2-lanes.glb` | 695 x 1045 x 18 | 1012 | CC-BY | SCPTS, SNPS, Street
+- Crossroad 2x2 lanes | `models/exterior/crossroad-2x2-lanes.glb` | 1045 x 1045 x 18 | 1028 | CC-BY | SCPTS, SNPS, Street
+- Curved road 1 lane 13m | `models/exterior/curved-road-1-lane-13m.glb` | 1375.9 x 852.6 x 18 | 820 | CC-BY | SCPTS, SNPS, Street
+- Curved road 1 lane 26m | `models/exterior/curved-road-1-lane-26m.glb` | 2660.4 x 1021.6 x 18 | 1640 | CC-BY | SCPTS, SNPS, Street
+- Curved road 1 lane 6.5m | `models/exterior/curved-road-1-lane-6-5m.glb` | 732.9 x 769.9 x 18 | 400 | CC-BY | SCPTS, SNPS, Street
+- Curved road 1 lane 90° | `models/exterior/curved-road-1-lane-90.glb` | 695 x 695 x 18 | 1048 | CC-BY | SCPTS, SNPS
+- Curved road 2 lanes 13m | `models/exterior/curved-road-2-lanes-13m.glb` | 1421.2 x 1196.6 x 18 | 946 | CC-BY | SCPTS, SNPS, Street
+- Curved road 2 lanes 26m | `models/exterior/curved-road-2-lanes-26m.glb` | 2705.7 x 1365.7 x 18 | 1892 | CC-BY | SCPTS, SNPS, Street
+- Curved road 2 lanes 6.5m | `models/exterior/curved-road-2-lanes-6-5m.glb` | 778 x 1111.9 x 18 | 490 | CC-BY | SCPTS, SNPS, Street
+- Curved road 2 lanes 90° | `models/exterior/curved-road-2-lanes-90.glb` | 1045 x 1045 x 18 | 962 | CC-BY | SCPTS, SNPS, Street
+- Cypress | `models/exterior/cypress.glb` | 132.2 x 134.2 x 560 | 25344 | CC-BY | Tree, Outdoor, Garden
+- Deck chair | `models/exterior/deck-chair.glb` | 71.4 x 125.5 x 82.2 | 1152 | CC-0 | Blend Swap, Seat, Outdoor, Garden, Swimming, Pool
+- Deck chair | `models/exterior/deck-chair-2.glb` | 67.35 x 208.5 x 55.3 | 584 | CC-BY | Blend Swap, Seat, Outdoor, Swimming, Pool
+- Deck chair | `models/exterior/deck-chair-3.glb` | 60 x 104.6 x 97.7 | 216 | Free Art | Outdoor, Garden, Swimming, Pool, Seat
+- Diving board | `models/exterior/diving-board.glb` | 42 x 183 x 28 | 280 | CC-BY | Outdoor, Garden, Swimming, Pool
+- Dog house | `models/exterior/dog-house.glb` | 104 x 133.8 x 73 | 1008 | Free Art | Animal, Outdoor
+- Dog house | `models/exterior/dog-house-2.glb` | 71.6 x 90 x 71.9 | 388 | CC-BY | Animal, Outdoor
+- Edge | `models/exterior/edge.glb` | 45 x 3 x 18 | 120 | Free Art | Outdoor, Garden
+- Electric wire | `models/exterior/electric-wire.glb` | 2287.1 x 3.46 x 34.8 | 72 | CC-BY | SCPTS, SNPS, Pole
+- Entry bell ring | `models/exterior/entry-bell-ring.glb` | 3.8 x 2.4 x 10 | 262 | CC-BY | 
+- Entry speech unit | `models/exterior/entry-speech-unit.glb` | 10.4 x 2 x 20.3 | 1674 | CC-BY | 
+- Fan palm tree | `models/exterior/fan-palm-tree.glb` | 246 x 257 x 300 | 16109 | Free Art | Tree, Outdoor, Garden
+- Fence | `models/exterior/fence.glb` | 73.3 x 7.6 x 104.5 | 5776 | Free Art | Outdoor
+- Fence | `models/exterior/fence-2.glb` | 73.9 x 7.4 x 100.8 | 812 | Free Art | Outdoor
+- Fence | `models/exterior/fence-3.glb` | 117 x 10 x 118.8 | 408 | Free Art | Outdoor
+- Fence grid | `models/exterior/fence-grid.glb` | 200 x 5 x 105 | 60 | Free Art / CC-BY | OKH, Outdoor
+- Fence grid gate | `models/exterior/fence-grid-gate.glb` | 85 x 5 x 110 | 412 | Free Art / CC-BY | OKH, Outdoor
+- Fence picket | `models/exterior/fence-picket.glb` | 85 x 6 x 125 | 120 | Free Art / CC-BY | OKH, Outdoor
+- Fence post | `models/exterior/fence-post.glb` | 12 x 12 x 100 | 124 | Free Art | Outdoor
+- Fence post | `models/exterior/fence-post-2.glb` | 12 x 12 x 95 | 54 | Free Art | Outdoor
+- Ficus | `models/exterior/ficus.glb` | 275 x 283.9 x 500 | 118876 | CC-BY | Tree, Outdoor, Garden
+- Fire hydrant | `models/exterior/fire-hydrant.glb` | 41.4 x 33.3 x 76.4 | 31040 | CC-BY | Outdoor
+- Flag hinged pole | `models/exterior/flag-hinged-pole.glb` | 230 x 140 x 820 | 662 | Free Art / CC-BY | OKH, Adjustable, Outdoor
+- Flower box | `models/exterior/flower-box.glb` | 55 x 16.75 x 19.4 | 60886 | CC-0 | Blend Swap, Outdoor, Flowers, Plant, Decoration
+- Folding chair | `models/exterior/folding-chair.glb` | 37.2 x 39.2 x 47.1 | 3480 | CC-0 | Blend Swap, Outdoor, Garden, Seat
+- Football goal | `models/exterior/football-goal.glb` | 732 x 180.9 x 244 | 1068 | CC-BY | Soccer, Outdoor, Garden, Sport
+- Football goal | `models/exterior/football-goal-2.glb` | 152.4 x 89 x 120 | 1272 | CC-BY | Outdoor, Garden, Soccer, Hockey, Sport
+- Fountain | `models/exterior/fountain.glb` | 184.9 x 184.9 x 150 | 10631 | CC-BY | Blend Swap, Outdoor, Decoration, Water
+- Fountain | `models/exterior/fountain-2.glb` | 51.4 x 51.4 x 46.5 | 5430 | Free Art | Outdoor, Garden, Decoration, Water
+- Garden faucet | `models/exterior/garden-faucet.glb` | 4.96 x 20 x 15.5 | 1634 | CC-BY | Water, Outdoor, Garden
+- Garden hut | `models/exterior/garden-hut.glb` | 171 x 182 x 198 | 1364 | CC-BY | Adjustable, Outdoor, Garden
+- Garden sofa | `models/exterior/garden-sofa.glb` | 221 x 75 x 180 | 1740 | Free Art | Couch, Seat, Outdoor, Deck, Garden
+- Garden umbrella | `models/exterior/garden-umbrella.glb` | 256.7 x 222 x 250 | 2100 | Free Art | Outdoor, Deck, Garden, Sun
+- Gate | `models/exterior/gate.glb` | 191 x 11.5 x 86 | 1284 | Free Art / CC-BY | OKH, Outdoor
+- Gate | `models/exterior/gate-2.glb` | 98.1 x 1 x 234.6 | 3142 | Free Art / CC-BY | OKH, Outdoor
+- Gate | `models/exterior/gate-3.glb` | 190.5 x 12.7 x 210 | 504 | Free Art | Outdoor
+- Gate | `models/exterior/gate-4.glb` | 122 x 6.5 x 110 | 288 | Free Art | Outdoor
+- Gravel heap | `models/exterior/gravel-heap.glb` | 98 x 89.4 x 14.8 | 8960 | CC-BY | SCPTS, SNPS
+- Greenhouse | `models/exterior/greenhouse.glb` | 310 x 310 x 290 | 5357 | Free Art / CC-BY | OKH, Outdoor, Garden, Plants
+- Grill | `models/exterior/grill.glb` | 92 x 49.5 x 89 | 19646 | Free Art | Barbecue, BBQ, Outdoor, Deck, Garden
+- Ground heap | `models/exterior/ground-heap.glb` | 92.3 x 93 x 19.8 | 2078 | CC-BY | SCPTS, SNPS
+- Hammock | `models/exterior/hammock.glb` | 350.5 x 164.3 x 158.5 | 21956 | CC-BY | Bed, Outdoor, Deck, Garden
+- Hanging umbrella | `models/exterior/hanging-umbrella.glb` | 240 x 297 x 272.1 | 1520 | Free Art | Outdoor, Deck, Garden, Sun, Adjustable
+- Hedge | `models/exterior/hedge.glb` | 150.9 x 104.6 x 106.3 | 16991 | CC-BY | Tree, Outdoor, Garden
+- Hedge | `models/exterior/hedge-2.glb` | 154.7 x 59.4 x 100 | 19456 | CC-BY | Tree, Outdoor, Garden
+- High hedge | `models/exterior/high-hedge.glb` | 150.7 x 104.1 x 179 | 30773 | CC-BY | Tree, Outdoor, Garden
+- Highway 2 lanes | `models/exterior/highway-2-lanes.glb` | 5200 x 1061.2 x 75.2 | 2094 | CC-BY | SCPTS, SNPS, Road, Freeway
+- Hose reel | `models/exterior/hose-reel.glb` | 34.2 x 26.7 x 46.1 | 42048 | CC-BY | Outdoor, Garden
+- Hydrangea | `models/exterior/hydrangea.glb` | 79.8 x 78.2 x 64.9 | 9696 | CC-BY | Plant, Flowers, Outdoor, Garden, Decoration
+- Jacuzzi | `models/exterior/jacuzzi.glb` | 228 x 228 x 94.8 | 4334 | CC-BY | Outdoor, Swimming, Pool, Spa
+- Japanese maple | `models/exterior/japanese-maple.glb` | 790.3 x 697.1 x 700 | 198396 | CC-BY | Tree, Outdoor, Garden
+- Lavender bush | `models/exterior/lavender-bush.glb` | 81.8 x 82.1 x 64.7 | 53932 | CC-BY | Plant, Flowers, Outdoor, Garden, Decoration
+- Letters box | `models/exterior/letters-box.glb` | 31 x 30 x 30 | 1484 | Free Art | Outdoor
+- Letters box | `models/exterior/letters-box-2.glb` | 31 x 12.2 x 40.5 | 622 | CC-BY | Outdoor, Mailbox
+- Little bank | `models/exterior/little-bank.glb` | 259.5 x 67 x 47.3 | 1280 | CC-BY | Outdoor, Garden
+- Lombardy poplar | `models/exterior/lombardy-poplar.glb` | 203 x 192 x 750 | 38699 | Free Art | Tree, Outdoor, Garden
+- Mailbox | `models/exterior/mailbox.glb` | 15.9 x 46.5 x 81.55 | 4621 | CC-0 | Blend Swap, Outdoor
+- Motorbike | `models/exterior/motorbike.glb` | 91.4 x 33 x 74.6 | 9124 | CC-0 | Blend Swap, Outdoor, Game, Child, Kid, Swing
+- Painted bench | `models/exterior/painted-bench.glb` | 142.6 x 51.8 x 80 | 360 | CC-BY | Outdoor, Garden
+- Palm tree | `models/exterior/palm-tree.glb` | 573.8 x 604 x 1200 | 43323 | CC-BY | Outdoor, Garden
+- Palm tree | `models/exterior/palm-tree-2.glb` | 347.4 x 310.4 x 1150 | 6906 | CC-BY | Outdoor, Garden
+- Palm tree | `models/exterior/palm-tree-3.glb` | 530 x 547 x 950 | 15329 | Free Art | Tree, Outdoor, Garden
+- Pansy | `models/exterior/pansy.glb` | 30.8 x 30.3 x 21.5 | 19640 | CC-BY | Plant, Flowers, Outdoor, Garden, Decoration
+- Park trashcan | `models/exterior/park-trashcan.glb` | 79 x 79 x 85.8 | 7332 | CC-BY | Outdoor
+- Parking slot | `models/exterior/parking-slot.glb` | 510 x 205 x 0.3 | 152 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Parking slot 45° | `models/exterior/parking-slot-45.glb` | 801.9 x 485.1 x 0.3 | 652 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Parking slot 60° | `models/exterior/parking-slot-60.glb` | 573.7 x 519.9 x 0.3 | 452 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Parking slot 75° | `models/exterior/parking-slot-75.glb` | 385.1 x 514.4 x 0.3 | 404 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Parking slot 90° | `models/exterior/parking-slot-90.glb` | 237.5 x 504.9 x 0.3 | 320 | CC-BY | SCPTS, SNPS, Outdoor, Road
+- Peach blossom | `models/exterior/peach-blossom.glb` | 503.9 x 746.4 x 500 | 129499 | CC-BY | Tree, Outdoor, Garden
+- Pedestrian crossing | `models/exterior/pedestrian-crossing.glb` | 400 x 750 x 0.3 | 96 | CC-BY | SCPTS, SNPS, Outdoor, Road, Street
+- Pedestrian railing | `models/exterior/pedestrian-railing.glb` | 208.1 x 4.8 x 103.9 | 7037 | CC-0 | Blend Swap, Fence, Outdoor
+- Pedestrian railing | `models/exterior/pedestrian-railing-2.glb` | 200 x 5 x 108.9 | 8083 | CC-0 | Blend Swap, Fence, Outdoor
+- Pergola | `models/exterior/pergola.glb` | 240 x 255.6 x 263 | 720 | Free Art / CC-BY | Carport, Outdoor, Garden
+- Picnic table | `models/exterior/picnic-table.glb` | 180.2 x 145.3 x 75 | 120 | Free Art | Outdoor, Deck, Garden
+- Pine | `models/exterior/pine.glb` | 374.5 x 378.9 x 545.7 | 108810 | CC-BY | Tree, Outdoor, Garden
+- Pine | `models/exterior/pine-2.glb` | 340 x 320 x 600 | 2642 | Free Art / CC-BY | OKH, Tree, Outdoor, Garden
+- Pine under snow | `models/exterior/pine-under-snow.glb` | 374.5 x 378.9 x 545.7 | 119610 | CC-BY | Tree, Outdoor, Garden
+- Plant box | `models/exterior/plant-box.glb` | 68.9 x 27.7 x 37.3 | 11559 | CC-0 | Blend Swap, Outdoor, Patio, Decoration
+- Pool ladder | `models/exterior/pool-ladder.glb` | 50 x 50 x 190 | 700 | Free Art / CC-BY | OKH, Outdoor, Swimming
+- Pool lounge | `models/exterior/pool-lounge.glb` | 88 x 200 x 88.5 | 8540 | CC-BY | Blend Swap, Swimming, Outdoor, Deck, Chair, Seat
+- Poplar | `models/exterior/poplar.glb` | 404.4 x 375.4 x 730 | 130850 | CC-BY | Tree, Outdoor, Garden
+- Porch column | `models/exterior/porch-column.glb` | 33.2 x 33.2 x 250 | 792 | CC-BY | Pillar
+- Porch column | `models/exterior/porch-column-2.glb` | 43.2 x 43.2 x 250 | 6704 | CC-BY | Pillar
+- Porch column | `models/exterior/porch-column-3.glb` | 33.3 x 33.3 x 250 | 1624 | CC-BY | Pillar
+- Quaking aspen | `models/exterior/quaking-aspen.glb` | 355 x 369 x 700 | 65252 | Free Art | Tree, Outdoor, Garden
+- Rail crossing | `models/exterior/rail-crossing.glb` | 596.5 x 92.8 x 262.1 | 970 | CC-BY | SCPTS, SNPS, Outdoor, Road, Adjustable
+- Railroad 10m | `models/exterior/railroad-10m.glb` | 1000 x 440 x 39.9 | 532 | CC-BY | SCPTS, SNPS, Train
+- Railroad 1m | `models/exterior/railroad-1m.glb` | 100 x 440 x 39.9 | 288 | CC-BY | SCPTS, SNPS, Train
+- Railroad curve 10m | `models/exterior/railroad-curve-10m.glb` | 1045.1 x 562.6 x 39.9 | 1556 | CC-BY | SCPTS, SNPS, Train
+- Railroad curve 20m | `models/exterior/railroad-curve-20m.glb` | 2034.3 x 692.8 x 39.9 | 2028 | CC-BY | SCPTS, SNPS, Train
+- Railroad curve 40m | `models/exterior/railroad-curve-40m.glb` | 3933.3 x 942.8 x 39.9 | 2564 | CC-BY | SCPTS, SNPS, Train
+- Railroad switch | `models/exterior/railroad-switch.glb` | 2006.6 x 692.8 x 39.9 | 6288 | CC-BY | SCPTS, SNPS, Train
+- Rails | `models/exterior/rails.glb` | 1000 x 163.1 x 13.4 | 144 | CC-BY | SCPTS, SNPS, Outdoor
+- Rain gutter Part 1 | `models/exterior/rain-gutter-part-1.glb` | 200 x 12 x 6.5 | 264 | Free Art | Outdoor
+- Rain gutter Part 2 | `models/exterior/rain-gutter-part-2.glb` | 10 x 91.6 x 260 | 1920 | Free Art | Outdoor
+- Rattan armchair | `models/exterior/rattan-armchair.glb` | 71 x 72.4 x 78.7 | 1236 | CC-BY | Seat, Outdoor, Deck, Patio, Garden
+- Rattan sofa | `models/exterior/rattan-sofa.glb` | 128.5 x 72.4 x 78.7 | 2068 | CC-BY | Seat, Outdoor, Deck, Patio, Garden
+- Rattan table | `models/exterior/rattan-table.glb` | 120 x 60 x 40 | 78 | CC-BY | Outdoor, Deck, Patio, Garden
+- Rectangle swimming pool | `models/exterior/rectangle-swimming-pool.glb` | 500 x 275.5 x 139.9 | 11482 | CC-BY | Inflatable, Outdoor, Garden
+- Relax chair | `models/exterior/relax-chair.glb` | 66 x 190 x 84.7 | 45488 | CC-0 | Blend Swap, Outdoor, Deck, Garden, Seat
+- Residential trashcan | `models/exterior/residential-trashcan.glb` | 58.6 x 58.6 x 80 | 23696 | CC-BY | 
+- Road 1 lane | `models/exterior/road-1-lane.glb` | 1300 x 695 x 18 | 324 | CC-BY | SCPTS, SNPS, Street
+- Road 2 lanes | `models/exterior/road-2-lanes.glb` | 1300 x 1045 x 18 | 386 | CC-BY | SCPTS, SNPS, Street
+- Rock | `models/exterior/rock.glb` | 50.5 x 33.7 x 50 | 332 | CC-0 | Blend Swap, Stone, Outdoor, Garden
+- Rock | `models/exterior/rock-2.glb` | 69 x 53.4 x 30.7 | 260 | CC-0 | Blend Swap, Stone, Outdoor, Garden
+- Rock | `models/exterior/rock-3.glb` | 68.5 x 42.3 x 43.8 | 306 | CC-0 | Blend Swap, Stone, Outdoor, Garden
+- Roses bush | `models/exterior/roses-bush.glb` | 39.6 x 45.3 x 36.1 | 18288 | CC-BY | Plant, Flowers, Outdoor, Garden, Decoration
+- Round swimming pool | `models/exterior/round-swimming-pool.glb` | 165 x 165 x 52 | 4516 | CC-BY | Inflatable, Outdoor, Garden
+- Rowboat | `models/exterior/rowboat.glb` | 125.8 x 309 x 58.5 | 9260 | CC-BY | Blend Swap, Sea, Lake
+- Rubble heap | `models/exterior/rubble-heap.glb` | 96 x 91.5 x 13.7 | 8446 | CC-BY | SCPTS, SNPS
+- Sand heap | `models/exterior/sand-heap.glb` | 95.1 x 97.5 x 15.7 | 2360 | CC-BY | SCPTS, SNPS
+- Sandpit | `models/exterior/sandpit.glb` | 130.3 x 120.2 x 26 | 2108 | CC-BY | Outdoor, Garden, Game, Children, Kid
+- Sassafras | `models/exterior/sassafras.glb` | 607 x 592 x 950 | 148272 | Free Art | Tree, Outdoor, Garden
+- Satellite dish | `models/exterior/satellite-dish.glb` | 65 x 70.4 x 71.1 | 12888 | Free Art | Outdoor, TV, Antenna
+- Seesaw | `models/exterior/seesaw.glb` | 239.7 x 41.7 x 90.7 | 4254 | CC-0 | Blend Swap, Outdoor, Game, Child, Kid
+- Small border fence | `models/exterior/small-border-fence.glb` | 56.7 x 11.8 x 65 | 360 | Free Art | Outdoor
+- Snowman | `models/exterior/snowman.glb` | 94 x 71.1 x 98.8 | 16944 | CC-BY | Blend Swap, Outdoor
+- Solar panel | `models/exterior/solar-panel.glb` | 66.8 x 107.2 x 107.2 | 62 | Free Art / CC-BY | OKH, Outdoor, Sun
+- Spray bottle | `models/exterior/spray-bottle.glb` | 9.6 x 11.9 x 30 | 6860 | CC-BY | Outdoor, Garden, Plant
+- Stone lantern | `models/exterior/stone-lantern.glb` | 37.7 x 32.6 x 80 | 660 | CC-0 | Blend Swap, Outdoor, Garden, Decoration, Japanese
+- Stone lantern | `models/exterior/stone-lantern-2.glb` | 34.7 x 34.7 x 49.4 | 736 | CC-0 | Blend Swap, Outdoor, Garden, Decoration, Japanese
+- Swimming pool | `models/exterior/swimming-pool.glb` | 832 x 339.1 x 212.7 | 645 | Free Art / CC-BY | Outdoor
+- Swimming pool | `models/exterior/swimming-pool-2.glb` | 1713.4 x 997.6 x 394.5 | 9073 | CC-BY | Outdoor, Garden
+- Swinging chair | `models/exterior/swinging-chair.glb` | 150 x 147.1 x 182.4 | 576 | Free Art | Seat, Outdoor, Deck, Garden
+- Sycamore maple | `models/exterior/sycamore-maple.glb` | 908.6 x 1060.2 x 1200 | 154000 | CC-BY | Tree, Outdoor, Garden
+- Table | `models/exterior/table.glb` | 150 x 34 x 32.5 | 288 | Free Art | Outdoor, Deck, Patio, Garden
+- Table | `models/exterior/table-2.glb` | 202.2 x 154.7 x 40 | 2256 | CC-BY | Deck, Patio, Outdoor, Garden
+- Teck chair | `models/exterior/teck-chair.glb` | 58 x 67 x 98.4 | 1096 | CC-BY | Seat, Armchair, Outdoor, Deck, Patio, Garden
+- Traffic lane separator | `models/exterior/traffic-lane-separator.glb` | 240 x 60 x 75 | 228 | CC-BY | SCPTS, SNPS, Road, Highway, Freeway
+- Traffic light | `models/exterior/traffic-light.glb` | 53.2 x 53.2 x 300 | 702 | Free Art / CC-BY | OKH, Outdoor, Road, Street
+- Traffic light | `models/exterior/traffic-light-2.glb` | 37.5 x 53.3 x 316.6 | 1588 | CC-BY | SCPTS, SNPS, Road, Street
+- Traffic light | `models/exterior/traffic-light-3.glb` | 320.6 x 56.4 x 499.1 | 2112 | CC-BY | SCPTS, SNPS, Road, Street
+- Trampoline | `models/exterior/trampoline.glb` | 300 x 300 x 53.2 | 4476 | CC-BY | Outdoor, Garden, Sport, Game
+- Tree | `models/exterior/tree.glb` | 600 x 640 x 800 | 3462 | Free Art / CC-BY | OKH, Tree, Outdoor, Garden
+- Umbrella | `models/exterior/umbrella.glb` | 223.1 x 222.7 x 199.8 | 5628 | CC-0 | Blend Swap, Outdoor, Deck, Garden, Sun
+- Umbrella | `models/exterior/umbrella-2.glb` | 200 x 200 x 249.2 | 1192 | Free Art / CC-BY | OKH, Outdoor, Deck, Garden, Sun
+- Weeping willow | `models/exterior/weeping-willow.glb` | 700 x 683 x 800 | 136131 | Free Art | Tree, Outdoor, Garden
+- Wheelbarrow | `models/exterior/wheelbarrow.glb` | 166.3 x 59.8 x 56.7 | 15300 | CC-0 | Blend Swap, Outdoor, Garden
+- Wheelie bin | `models/exterior/wheelie-bin.glb` | 60 x 62.5 x 101.5 | 1422 | Free Art / CC-BY | OKH, Trash, Can
+- Wood bank | `models/exterior/wood-bank.glb` | 200 x 100.3 x 98.5 | 8592 | CC-BY | Outdoor, Garden
+- Wood pole | `models/exterior/wood-pole.glb` | 339.9 x 107 x 1202.3 | 1800 | CC-BY | SCPTS, SNPS, Road
+
+## Kitchen (234)
+
+- Apples | `models/kitchen/apples.glb` | 25.7 x 25.7 x 16 | 16080 | CC-BY | Food, Decoration, Fruits
+- Ashtray | `models/kitchen/ashtray.glb` | 7.8 x 7.8 x 3 | 9832 | CC-BY | 
+- Baby bottle | `models/kitchen/baby-bottle.glb` | 5 x 5 x 14.7 | 2684 | CC-0 | Blend Swap
+- Baby high chair | `models/kitchen/baby-high-chair.glb` | 60 x 64.4 x 104 | 3948 | CC-BY | Seat, Kid, Children
+- Bar chair | `models/kitchen/bar-chair.glb` | 44.7 x 48.6 x 107.8 | 3636 | CC-BY | Seat, Outdoor, Deck, Patio
+- Bar stool | `models/kitchen/bar-stool.glb` | 32 x 36 x 85 | 2075 | Free Art | Chair, Seat
+- Bar table | `models/kitchen/bar-table.glb` | 121.1 x 45 x 108.4 | 699 | Free Art | 
+- Beer bottle | `models/kitchen/beer-bottle.glb` | 5.1 x 5.1 x 20 | 24576 | CC-BY | Blend Swap, Food, Drink
+- Beer glass | `models/kitchen/beer-glass.glb` | 15.4 x 10.2 x 16.5 | 9836 | CC-0 | Blend Swap, Drink
+- Birthday cake | `models/kitchen/birthday-cake.glb` | 24 x 24 x 10.6 | 8172 | CC-BY | Food, Candles
+- Blender | `models/kitchen/blender.glb` | 15.6 x 22.3 x 42.7 | 108232 | CC-BY | Blend Swap, Appliance
+- Boiler | `models/kitchen/boiler.glb` | 17.9 x 16.2 x 20 | 8608 | CC-BY | Blend Swap, Kettle
+- Boiler | `models/kitchen/boiler-2.glb` | 16.7 x 20.2 x 22.1 | 3064 | Free Art / CC-BY | Appliance, Kettle
+- Bottles rack | `models/kitchen/bottles-rack.glb` | 60 x 25 x 60 | 312 | Free Art / CC-BY | Drink
+- Bowl | `models/kitchen/bowl.glb` | 44.8 x 35 x 17 | 5280 | CC-BY | 
+- Bowl | `models/kitchen/bowl-2.glb` | 40.1 x 40.1 x 20.4 | 2368 | CC-BY | 
+- Bowl with fruits | `models/kitchen/bowl-with-fruits.glb` | 32 x 33.6 x 14.1 | 12478 | CC-BY | Food, Decoration, Banana, Orange, Pear, Apple
+- Bowl with salad | `models/kitchen/bowl-with-salad.glb` | 25 x 25 x 11.7 | 2009 | CC-BY | Food
+- Bread | `models/kitchen/bread.glb` | 21.6 x 14.7 x 7.6 | 420 | CC-0 | Blend Swap, Food
+- Bread | `models/kitchen/bread-2.glb` | 54.7 x 7.5 x 4.1 | 813 | Free Art / CC-BY | Food
+- Bread box | `models/kitchen/bread-box.glb` | 56.2 x 27.5 x 27.5 | 3788 | CC-BY | Blend Swap
+- Bread knife | `models/kitchen/bread-knife.glb` | 2.5 x 28.6 x 1.2 | 1300 | Free Art / CC-BY | 
+- Broom | `models/kitchen/broom.glb` | 36.6 x 8.2 x 156 | 924 | CC-BY | Cleaning
+- Bucket | `models/kitchen/bucket.glb` | 30 x 28 x 26.5 | 1003 | Free Art / CC-BY | OKH
+- Bullet trash can | `models/kitchen/bullet-trash-can.glb` | 33 x 33 x 74 | 2752 | CC-BY | 
+- Butter | `models/kitchen/butter.glb` | 16 x 7.5 x 3.4 | 7584 | CC-0 | Blend Swap, Food
+- Cart | `models/kitchen/cart.glb` | 46.7 x 37.2 x 85.8 | 3070 | Free Art | Table
+- Ceramic hob | `models/kitchen/ceramic-hob.glb` | 60 x 52 x 0.9 | 166 | Free Art / CC-BY | Cooker, Appliance
+- Chair | `models/kitchen/chair.glb` | 36.6 x 54.2 x 80.6 | 8248 | Free Art | Seat
+- Chest freezer | `models/kitchen/chest-freezer.glb` | 100 x 60.8 x 61.6 | 272 | CC-BY | Appliance, Refrigerator, Fridge
+- Chopping board | `models/kitchen/chopping-board.glb` | 37.6 x 26 x 4.5 | 1792 | CC-BY | Blend Swap
+- Chopping board | `models/kitchen/chopping-board-2.glb` | 35 x 23.8 x 1.7 | 637 | Free Art / CC-BY | 
+- Chopsticks | `models/kitchen/chopsticks.glb` | 1.4 x 21 x 0.55 | 204 | Free Art / CC-BY | Rice
+- Clothes washing machine | `models/kitchen/clothes-washing-machine.glb` | 59 x 60.1 x 84.2 | 1624 | CC-BY | Appliance, Washer, Laundry
+- Cocktail glass | `models/kitchen/cocktail-glass.glb` | 8.3 x 8.3 x 13.1 | 7808 | CC-BY | Blend Swap
+- Coffee brewer | `models/kitchen/coffee-brewer.glb` | 13.4 x 38.5 x 27.2 | 13299 | CC-0 | Blend Swap, Appliance
+- Coffee cup | `models/kitchen/coffee-cup.glb` | 10 x 10 x 4.3 | 6838 | CC-0 | Blend Swap, Food, Drink, Espresso
+- Coffee cup | `models/kitchen/coffee-cup-2.glb` | 8.5 x 8.5 x 13 | 5760 | CC-BY | Blend Swap, Food, Drink
+- Coffee machine | `models/kitchen/coffee-machine.glb` | 20.5 x 30.4 x 27.9 | 1314 | Free Art / CC-BY | Appliance, Espresso
+- Coffee machine | `models/kitchen/coffee-machine-2.glb` | 58.2 x 40.2 x 36.4 | 5534 | CC-BY | Appliance, Espresso
+- Coffee maker | `models/kitchen/coffee-maker.glb` | 18.6 x 28.7 x 30 | 11749 | CC-BY | Appliance
+- Coffee mug | `models/kitchen/coffee-mug.glb` | 8.5 x 12 x 10.8 | 4544 | CC-BY | 
+- Coffee press | `models/kitchen/coffee-press.glb` | 16.3 x 10.6 x 26.5 | 14060 | CC-BY | Blend Swap
+- Cooker | `models/kitchen/cooker.glb` | 60 x 61.6 x 96.5 | 652 | Free Art | Stove, Oven, Appliance
+- Cooker | `models/kitchen/cooker-2.glb` | 80 x 66 x 81.1 | 15889 | Free Art | Stove, Oven, Appliance
+- Cooker | `models/kitchen/cooker-3.glb` | 28.9 x 40 x 27.1 | 1892 | CC-BY | Adjustable, Appliance
+- Cooking plate | `models/kitchen/cooking-plate.glb` | 40 x 20.5 x 3 | 936 | Free Art | 
+- Cooktop | `models/kitchen/cooktop.glb` | 58 x 50 x 3.8 | 8046 | CC-0 | Blend Swap, Cooker, Hob, Appliance
+- Corn flakes box | `models/kitchen/corn-flakes-box.glb` | 19.1 x 9.1 x 27.1 | 132 | CC-BY | Food
+- Corner cabinet | `models/kitchen/corner-cabinet.glb` | 65 x 65 x 78 | 701 | Free Art | Cupboard
+- Corner cabinet 30° | `models/kitchen/corner-cabinet-30.glb` | 30 x 60 x 78 | 488 | Free Art | 
+- Corner shelves | `models/kitchen/corner-shelves.glb` | 60 x 60 x 78 | 1124 | Free Art | Shelf
+- Corner shelves 30° | `models/kitchen/corner-shelves-30.glb` | 30 x 60 x 78 | 660 | Free Art | Shelf
+- Creamer | `models/kitchen/creamer.glb` | 12.2 x 8.4 x 8.9 | 24640 | CC-BY | 
+- Cup | `models/kitchen/cup.glb` | 12 x 12 x 6.8 | 29920 | CC-BY | 
+- Cup cake | `models/kitchen/cup-cake.glb` | 5.9 x 5.93 x 7.53 | 9784 | CC-0 | Blend Swap, Food
+- Deep fryer | `models/kitchen/deep-fryer.glb` | 27.9 x 56.8 x 27.8 | 14409 | CC-BY | Appliance, Fries, French, Cooker
+- Dishwasher | `models/kitchen/dishwasher.glb` | 60 x 62 x 83 | 334 | Free Art | Appliance
+- Dishwasher | `models/kitchen/dishwasher-2.glb` | 60 x 62.6 x 78 | 2719 | Free Art | Appliance
+- Double oven | `models/kitchen/double-oven.glb` | 60 x 51.5 x 108.9 | 25761 | CC-0 | Blend Swap, Appliance, Cooker
+- Drawers | `models/kitchen/drawers.glb` | 40 x 63.4 x 78 | 20874 | Free Art | Cabinet, Cupboard
+- Drawers cabinet | `models/kitchen/drawers-cabinet.glb` | 60 x 61.2 x 88.5 | 686 | CC-0 | Blend Swap, Cupboard
+- Drawers cabinet | `models/kitchen/drawers-cabinet-2.glb` | 44.2 x 61.2 x 87.8 | 11464 | CC-BY | Blend Swap, Cupboard
+- Dryer machine | `models/kitchen/dryer-machine.glb` | 59 x 61.8 x 84.2 | 1198 | CC-BY | Appliance, Washer, Laundry, Clothes
+- Electronic scale | `models/kitchen/electronic-scale.glb` | 15 x 22 x 2 | 1224 | CC-BY | Appliance
+- Espresso kettle | `models/kitchen/espresso-kettle.glb` | 17.9 x 9.4 x 15.2 | 38548 | CC-BY | Blend Swap, Coffee
+- Flute | `models/kitchen/flute.glb` | 4.2 x 4.2 x 17 | 920 | Free Art | Glass
+- Fork | `models/kitchen/fork.glb` | 1.9 x 17.85 x 0.95 | 14272 | CC-BY | Blend Swap, Cutlery
+- French fries | `models/kitchen/french-fries.glb` | 20.4 x 19.2 x 3.5 | 10800 | CC-BY | Food
+- Fridge | `models/kitchen/fridge.glb` | 60 x 72.5 x 218.2 | 124 | Free Art | Refrigerator, Freezer, Appliance
+- Fridge | `models/kitchen/fridge-2.glb` | 57 x 60 x 113.2 | 10224 | Free Art | Refrigerator, Appliance
+- Fridge | `models/kitchen/fridge-3.glb` | 60 x 59.1 x 126.2 | 676 | CC-BY | Refrigerator, Freezer, Appliance
+- Fridge | `models/kitchen/fridge-4.glb` | 60 x 62.6 x 180 | 5972 | Free Art | Refrigerator, Freezer, Appliance
+- Gas hob | `models/kitchen/gas-hob.glb` | 60 x 40 x 3.1 | 10417 | Free Art | Cooker, Appliance
+- Gaz bottle | `models/kitchen/gaz-bottle.glb` | 31 x 31 x 63.1483 | 18120 | Free Art / CC-BY | 
+- Glass | `models/kitchen/glass.glb` | 7.5 x 7.4 x 19.5 | 1696 | CC-BY | Blend Swap
+- Glass | `models/kitchen/glass-2.glb` | 7 x 7 x 9.7 | 1728 | CC-BY | 
+- Glass | `models/kitchen/glass-3.glb` | 6 x 6 x 12.1 | 1728 | CC-BY | 
+- Glass door cabinet | `models/kitchen/glass-door-cabinet.glb` | 60 x 41 x 72 | 436 | CC-0 | Blend Swap, Cupboard
+- Glass door cabinet | `models/kitchen/glass-door-cabinet-2.glb` | 33.6 x 32.1 x 77.1 | 1248 | CC-BY | Blend Swap, Cupboard
+- Glass door cabinet | `models/kitchen/glass-door-cabinet-3.glb` | 132.6 x 36 x 121 | 492 | Free Art | Cupboard
+- Glass door cabinet | `models/kitchen/glass-door-cabinet-4.glb` | 70 x 49.5 x 59 | 672 | Free Art | Cupboard
+- Glass door cabinet | `models/kitchen/glass-door-cabinet-5.glb` | 40 x 29.75 x 60 | 120 | Free Art | Cupboard
+- Glass jar | `models/kitchen/glass-jar.glb` | 9.9 x 9.9 x 21.8 | 1146 | CC-BY | Food
+- Glass jar | `models/kitchen/glass-jar-2.glb` | 9.9 x 9.9 x 12.8 | 1146 | CC-BY | Food
+- Gray cabinet | `models/kitchen/gray-cabinet.glb` | 80 x 62 x 86 | 204 | Free Art | Cupboard
+- Gray cabinet with basin | `models/kitchen/gray-cabinet-with-basin.glb` | 80 x 62 x 99 | 708 | Free Art | Cupboard, Sink
+- Gray drawers | `models/kitchen/gray-drawers.glb` | 40 x 62 x 86 | 240 | Free Art | Cabinet, Cupboard
+- Gray glass door cabinet | `models/kitchen/gray-glass-door-cabinet.glb` | 40 x 44 x 80.1 | 192 | Free Art | Cupboard
+- Gray smaller upper cabinet | `models/kitchen/gray-smaller-upper-cabinet.glb` | 80 x 43.9 x 40.1 | 108 | Free Art | Cupboard
+- Gray upper cabinet | `models/kitchen/gray-upper-cabinet.glb` | 60 x 44 x 60.1 | 108 | Free Art | Cupboard
+- Hamburger | `models/kitchen/hamburger.glb` | 11 x 11 x 8.6 | 27436 | CC-BY | Blend Swap, Food
+- High cabinet | `models/kitchen/high-cabinet.glb` | 60 x 61.2 x 217 | 21876 | CC-0 | Blend Swap, Cupboard, Appliance, Oven, Cooker
+- Hood | `models/kitchen/hood.glb` | 101.55 x 39.2 x 48.6 | 536 | CC-BY | Blend Swap, Appliance, Cooker
+- Hood | `models/kitchen/hood-2.glb` | 66.5 x 50 x 61.5 | 76 | Free Art | Appliance, Cooker
+- Hood | `models/kitchen/hood-3.glb` | 59.8 x 51.4 x 14.3 | 680 | CC-BY | Appliance, Cooker
+- Hot dog | `models/kitchen/hot-dog.glb` | 21.1 x 7.3 x 6.5 | 6305 | CC-0 | Blend Swap, Food
+- Induction cooker 2 zones | `models/kitchen/induction-cooker-2-zones.glb` | 30 x 52 x 0.4 | 12 | CC-BY | Appliance, Hob
+- Induction cooker 4 zones | `models/kitchen/induction-cooker-4-zones.glb` | 56 x 49.5 x 0.4 | 12 | CC-BY | Appliance, Hob
+- Iron | `models/kitchen/iron.glb` | 13.7 x 13.2 x 30.6 | 1894 | Free Art / CC-BY | Appliance
+- Ironing board | `models/kitchen/ironing-board.glb` | 137.1 x 54.5 x 79.5 | 992 | Free Art / CC-BY | 
+- Island | `models/kitchen/island.glb` | 93.9 x 69.9 x 83.1 | 10424 | CC-BY | Blend Swap, Cabinet, Cupboard
+- Island extension | `models/kitchen/island-extension.glb` | 60 x 123.7 x 88.5 | 884 | CC-0 | Blend Swap
+- Island extension | `models/kitchen/island-extension-2.glb` | 40 x 120 x 78 | 640 | Free Art | 
+- Kitchen knife | `models/kitchen/kitchen-knife.glb` | 3.5 x 26.3 x 2.1 | 2208 | CC-BY | Blend Swap
+- Kitchen knife | `models/kitchen/kitchen-knife-2.glb` | 3.1 x 31.9 x 1.6 | 650 | Free Art / CC-BY | 
+- Kitchen scale | `models/kitchen/kitchen-scale.glb` | 23 x 23 x 27.5 | 2028 | CC-BY | Blend Swap
+- Kitchen tools | `models/kitchen/kitchen-tools.glb` | 44 x 9.8 x 31.6 | 35368 | CC-BY | Blend Swap
+- Knife | `models/kitchen/knife.glb` | 1.8 x 20.8 x 0.3 | 1312 | CC-BY | Blend Swap, Cutlery
+- Knife stand | `models/kitchen/knife-stand.glb` | 39.15 x 3.5 x 35.6 | 14608 | CC-0 | Blend Swap
+- Knife stand | `models/kitchen/knife-stand-2.glb` | 9 x 27.1 x 21.9 | 4912 | CC-BY | 
+- Large fridge | `models/kitchen/large-fridge.glb` | 92.5 x 80.6 x 184.3 | 6732 | CC-0 | Blend Swap, Appliance, Freezer
+- Large pan | `models/kitchen/large-pan.glb` | 33.1 x 26.8 x 28.2 | 12992 | CC-BY | Blend Swap
+- Large pantry | `models/kitchen/large-pantry.glb` | 80 x 63.4 x 141 | 20928 | Free Art | Cupboard, Closet
+- Large stove | `models/kitchen/large-stove.glb` | 103.9 x 72.3 x 85.2 | 79080 | CC-BY | Blend Swap, Cooker, Appliance, Oven
+- Long drink glass | `models/kitchen/long-drink-glass.glb` | 5.5 x 5.5 x 17.8 | 480 | Free Art | 
+- Lower cabinet | `models/kitchen/lower-cabinet.glb` | 60 x 61.2 x 88.5 | 498 | CC-0 | Blend Swap, Cupboard
+- Lower cabinet | `models/kitchen/lower-cabinet-2.glb` | 97.6 x 61.6 x 87.8 | 2060 | CC-BY | Blend Swap, Cupboard
+- Lower cabinet | `models/kitchen/lower-cabinet-3.glb` | 80 x 63.4 x 78 | 10536 | Free Art | Cupboard
+- Lower cabinet | `models/kitchen/lower-cabinet-4.glb` | 40 x 63.4 x 78 | 5286 | Free Art | Cupboard
+- Lower corner cabinet | `models/kitchen/lower-corner-cabinet.glb` | 81 x 82.3 x 88.5 | 522 | CC-0 | Blend Swap, Cupboard
+- Metal box | `models/kitchen/metal-box.glb` | 6.7 x 6.7 x 11.2 | 2016 | Free Art | Food, Drink, Soda, Can
+- Microwave | `models/kitchen/microwave.glb` | 40.2 x 35.8 x 24.75 | 30652 | CC-BY | Blend Swap, Oven, Appliance, Cooker
+- Microwave | `models/kitchen/microwave-2.glb` | 49 x 35.3 x 27.4 | 2214 | Free Art | Oven, Appliance, Cooker
+- Microwave | `models/kitchen/microwave-3.glb` | 55 x 31.7 x 28.6 | 112 | Free Art | Oven, Appliance, Cooker
+- Microwave cabinet | `models/kitchen/microwave-cabinet.glb` | 62.6 x 44 x 118.3 | 2210 | Free Art | Cupboard
+- Milk | `models/kitchen/milk.glb` | 9.55 x 9.5 x 26.5 | 5068 | CC-0 | Blend Swap, Bottle, Food, Drink
+- Mixer | `models/kitchen/mixer.glb` | 21.4 x 36 x 35.3 | 50390 | CC-0 | Blend Swap, Appliance
+- Mug | `models/kitchen/mug.glb` | 8 x 10.8 x 9.7 | 2288 | Free Art | 
+- Oil servers | `models/kitchen/oil-servers.glb` | 14.3 x 7.2 x 34.6 | 2680 | CC-BY | Food
+- Old jar | `models/kitchen/old-jar.glb` | 24.2 x 20.2 x 25 | 1568 | CC-BY | 
+- Oval plate | `models/kitchen/oval-plate.glb` | 25 x 17.9 x 2.2 | 3712 | CC-BY | 
+- Oven | `models/kitchen/oven.glb` | 60 x 51.5 x 57.8 | 17273 | CC-0 | Blend Swap, Appliance, Cooker
+- Oven | `models/kitchen/oven-2.glb` | 60 x 62.4 x 56.6 | 226 | Free Art | Appliance, Cooker
+- Oven front | `models/kitchen/oven-front.glb` | 60 x 6.7 x 55 | 2262 | Free Art | Appliance, Cooker
+- Pan | `models/kitchen/pan.glb` | 17.4 x 30.3 x 8.5 | 1900 | Free Art / CC-BY | 
+- Pan | `models/kitchen/pan-2.glb` | 25.7 x 43.2 x 5.4 | 1996 | Free Art / CC-BY | 
+- Pantry | `models/kitchen/pantry.glb` | 40 x 63.4 x 141 | 10482 | Free Art | Cupboard, Closet
+- Paper towel holder | `models/kitchen/paper-towel-holder.glb` | 16 x 16 x 29.2 | 1330 | CC-BY | 
+- Pasta box | `models/kitchen/pasta-box.glb` | 13.9 x 5.4 x 19.7 | 132 | CC-BY | Food
+- Pizza | `models/kitchen/pizza.glb` | 29.7 x 30 x 0.9 | 320 | Free Art / CC-BY | Food
+- Plastic bottle | `models/kitchen/plastic-bottle.glb` | 8.2 x 8.2 x 29.2 | 1216 | Free Art | Food, Water, Drink
+- Plastic cup | `models/kitchen/plastic-cup.glb` | 7.9 x 7.9 x 10 | 11260 | CC-0 | Blend Swap
+- Plate | `models/kitchen/plate.glb` | 20 x 20 x 2.2 | 2944 | CC-BY | 
+- Plate, glass and cutlery | `models/kitchen/plate-glass-and-cutlery.glb` | 27 x 34 x 13.2 | 8672 | CC-BY | Fork, Knife, Spoon
+- Plate, glasses and cutlery | `models/kitchen/plate-glasses-and-cutlery.glb` | 37 x 36.2 x 10.9 | 31108 | Free Art | Fork, Knife, Spoon
+- Plate, glasses and cutlery | `models/kitchen/plate-glasses-and-cutlery-2.glb` | 41.7 x 38.9 x 14 | 2328 | CC-BY | SCPTS, SNPS, Fork, Knife, Spoon
+- Pottery | `models/kitchen/pottery.glb` | 11 x 11 x 9 | 3648 | CC-BY | 
+- Propane stove | `models/kitchen/propane-stove.glb` | 60.05 x 59.6 x 58.4 | 6012 | CC-BY | Cooker, Oven, Appliance
+- Pumpkin | `models/kitchen/pumpkin.glb` | 29.4 x 29.4 x 24.7 | 11934 | Free Art / CC-BY | 
+- Range hood | `models/kitchen/range-hood.glb` | 60 x 31.8 x 42.6 | 3798 | CC-0 | Blend Swap, Appliance, Cooker
+- Red cabinet | `models/kitchen/red-cabinet.glb` | 60 x 65.5 x 100.6 | 84 | Free Art | Cupboard
+- Red cabinet with basin | `models/kitchen/red-cabinet-with-basin.glb` | 120 x 65.5 x 124.4 | 476 | Free Art | Cupboard, Sink
+- Red drawers | `models/kitchen/red-drawers.glb` | 45 x 65.5 x 100.6 | 224 | Free Art | Cupboard, Cabinet
+- Red island | `models/kitchen/red-island.glb` | 150 x 105 x 100 | 438 | Free Art | Cupboard, Cabinet
+- Refrigerator | `models/kitchen/refrigerator.glb` | 90 x 95.9 x 172.3 | 15356 | CC-0 | Blend Swap, Freezer, Appliance
+- Refrigerator | `models/kitchen/refrigerator-2.glb` | 76.4 x 65 x 167 | 604 | Free Art | Appliance, Freezer, Water, Cooler
+- Rice bowl | `models/kitchen/rice-bowl.glb` | 11 x 11 x 6 | 2576 | Free Art / CC-BY | Food
+- Rice cooker | `models/kitchen/rice-cooker.glb` | 25.8 x 22.5 x 22.8 | 7952 | Free Art / CC-BY | Appliance
+- Roasted chicken | `models/kitchen/roasted-chicken.glb` | 30 x 20.3 x 19.5 | 1152 | CC-BY | Food
+- Salt shaker | `models/kitchen/salt-shaker.glb` | 4.1 x 4.1 x 7.9 | 4352 | CC-BY | Blend Swap, Food
+- Sandwich maker | `models/kitchen/sandwich-maker.glb` | 24 x 25.2 x 6.8 | 3040 | CC-BY | Adjustable, Appliance, Cooker
+- Shoe cabinet | `models/kitchen/shoe-cabinet.glb` | 71.7 x 39.6 x 102.3 | 600 | Free Art | 
+- Shopping basket | `models/kitchen/shopping-basket.glb` | 60 x 50.2 x 61.1 | 1308 | CC-BY | 
+- Shovel | `models/kitchen/shovel.glb` | 27 x 53.8 x 16.1 | 628 | CC-BY | Broom, Cleaning
+- Sink | `models/kitchen/sink.glb` | 97.6 x 61.6 x 97.6 | 12894 | CC-BY | Blend Swap, Cabinet, Cupboard, Basin
+- Sink | `models/kitchen/sink-2.glb` | 80 x 63.4 x 95 | 15743 | Free Art | Cabinet, Basin, Cupboard
+- Sink cabinet | `models/kitchen/sink-cabinet.glb` | 60 x 61.2 x 121.2 | 12022 | CC-0 | Blend Swap, Adjustable, Cupboard
+- Small dishwasher | `models/kitchen/small-dishwasher.glb` | 45 x 60 x 84.5 | 4420 | CC-BY | Appliance, Adjustable
+- Small glass | `models/kitchen/small-glass.glb` | 10 x 10 x 7.9 | 2112 | Free Art | 
+- Small lower cabinet | `models/kitchen/small-lower-cabinet.glb` | 48.7 x 61.6 x 87.8 | 1104 | CC-BY | Blend Swap, Cupboard
+- Small oven | `models/kitchen/small-oven.glb` | 56.4 x 47.3 x 36.4 | 2692 | CC-BY | Appliance, Adjustable, Cooker
+- Small upper cabinet | `models/kitchen/small-upper-cabinet.glb` | 60 x 41 x 56.6 | 2966 | CC-0 | Blend Swap, Cupboard, Hood, Appliance
+- Small upper cabinet | `models/kitchen/small-upper-cabinet-2.glb` | 33.6 x 32.1 x 77.1 | 1168 | CC-BY | Blend Swap, Cupboard
+- Spaghetti box | `models/kitchen/spaghetti-box.glb` | 27.7 x 4.8 x 9 | 132 | CC-BY | Food
+- Spice tower | `models/kitchen/spice-tower.glb` | 15.9 x 15.9 x 31 | 5484 | CC-BY | Food
+- Sponge | `models/kitchen/sponge.glb` | 10 x 6 x 1.4 | 96 | Free Art / CC-BY | 
+- Spoon | `models/kitchen/spoon.glb` | 3.2 x 18 x 1.1 | 1680 | CC-BY | Blend Swap, Cutlery
+- Squeezer | `models/kitchen/squeezer.glb` | 16.2 x 12 x 8.1 | 16376 | CC-BY | 
+- Steak | `models/kitchen/steak.glb` | 32.4 x 19.3 x 5.1 | 536 | CC-BY | Food
+- Stone grill device | `models/kitchen/stone-grill-device.glb` | 31.6 x 25.5 x 11.6 | 8420 | CC-BY | Appliance, Cooker
+- Stool | `models/kitchen/stool.glb` | 32.6 x 31.1 x 78.8 | 6096 | CC-0 | Blend Swap, Chair, Seat
+- Stool | `models/kitchen/stool-2.glb` | 53 x 52.1 x 98 | 7050 | CC-0 | Blend Swap, Chair
+- Stool | `models/kitchen/stool-3.glb` | 36.1 x 36.1 x 78 | 2912 | CC-0 | Blend Swap
+- Stool | `models/kitchen/stool-4.glb` | 51.1 x 44.2 x 101.7 | 16184 | Free Art | Chair, Seat
+- Stool | `models/kitchen/stool-5.glb` | 45.5 x 45.5 x 98.4 | 4942 | CC-BY | Chair, Seat
+- Stove | `models/kitchen/stove.glb` | 33.3 x 60 x 5.6 | 12184 | CC-0 | Blend Swap, Cooker, Appliance
+- Stove | `models/kitchen/stove-2.glb` | 83.3 x 93.6 x 104 | 7963 | Free Art | Cooker, Appliance
+- Sugar | `models/kitchen/sugar.glb` | 10.1 x 10.1 x 10.1 | 11712 | CC-BY | 
+- Sushi tray | `models/kitchen/sushi-tray.glb` | 32 x 24.8 x 4.5 | 1264 | CC-BY | 
+- Table | `models/kitchen/table.glb` | 120 x 40 x 88 | 5528 | Free Art | 
+- Teapot | `models/kitchen/teapot.glb` | 21.7 x 14.7 x 21.3 | 31456 | CC-BY | 
+- Toast | `models/kitchen/toast.glb` | 10.1 x 9.9 x 0.8 | 128 | Free Art / CC-BY | Food, Bread
+- Toaster | `models/kitchen/toaster.glb` | 34.2 x 11.9 x 18 | 1165 | Free Art / CC-BY | Appliance, Bread
+- Toaster | `models/kitchen/toaster-2.glb` | 27 x 15.5 x 17.4 | 5018 | CC-BY | Appliance, Bread
+- Tool | `models/kitchen/tool.glb` | 7 x 46.5 x 3.3 | 7392 | CC-BY | 
+- Tool | `models/kitchen/tool-2.glb` | 9.6 x 44.6 x 4.7 | 7392 | CC-BY | 
+- Tool | `models/kitchen/tool-3.glb` | 7.9 x 46.4 x 2.4 | 9504 | CC-BY | 
+- Tool | `models/kitchen/tool-4.glb` | 6 x 43.6 x 3 | 12448 | CC-BY | 
+- Towel | `models/kitchen/towel.glb` | 14.5 x 13.4 x 45.4 | 4564 | CC-BY | Blend Swap
+- Trash can | `models/kitchen/trash-can.glb` | 29 x 34.2 x 65.2 | 1574 | Free Art | 
+- Tray | `models/kitchen/tray.glb` | 39 x 29.4 x 5.5 | 164 | CC-BY | 
+- Upper cabinet | `models/kitchen/upper-cabinet.glb` | 60 x 41 x 72 | 324 | CC-0 | Blend Swap, Cupboard
+- Upper cabinet | `models/kitchen/upper-cabinet-2.glb` | 109.4 x 32.1 x 77.1 | 2036 | CC-BY | Blend Swap, Cupboard
+- Upper cabinet | `models/kitchen/upper-cabinet-3.glb` | 90 x 68.3 x 42.7 | 584 | Free Art | Cupboard
+- Upper cabinet | `models/kitchen/upper-cabinet-4.glb` | 80 x 33.4 x 60 | 10404 | Free Art | Cupboard
+- Upper corner cabinet | `models/kitchen/upper-corner-cabinet.glb` | 81 x 81 x 72 | 748 | CC-0 | Blend Swap, Cupboard
+- Upper corner cabinet | `models/kitchen/upper-corner-cabinet-2.glb` | 65 x 65 x 60 | 5212 | Free Art | Cupboard
+- Upper corner shelves | `models/kitchen/upper-corner-shelves.glb` | 27.5 x 27.5 x 60 | 324 | Free Art | Shelf
+- Upper shelves cabinet | `models/kitchen/upper-shelves-cabinet.glb` | 35 x 35 x 72 | 184 | CC-0 | Blend Swap, Cupboard
+- Utensils pot | `models/kitchen/utensils-pot.glb` | 12.2 x 11.1 x 40.2 | 2748 | CC-BY | Blend Swap, Tool
+- Vacuum | `models/kitchen/vacuum.glb` | 142.8 x 32.8 x 82.3 | 6511 | Free Art / CC-BY | Appliance, Cleaning
+- Waitress table on wheels | `models/kitchen/waitress-table-on-wheels.glb` | 83.5 x 41.6 x 89.6 | 3172 | CC-BY | 
+- Washer dryer | `models/kitchen/washer-dryer.glb` | 59.5 x 55 x 85 | 1216 | Free Art / CC-BY | OKH, Appliance, Washing, Machine, Laundry
+- Washing machine | `models/kitchen/washing-machine.glb` | 60 x 62.4 x 73.5 | 7216 | CC-BY | Blend Swap, Appliance, Laundry, Clothes
+- Water carafe | `models/kitchen/water-carafe.glb` | 31.1 x 31.1 x 30 | 2688 | Free Art | 
+- Water glass | `models/kitchen/water-glass.glb` | 7 x 7 x 7.2 | 480 | Free Art | 
+- Wine bottle | `models/kitchen/wine-bottle.glb` | 8.5 x 8.5 x 30 | 6668 | CC-BY | Food, Drink
+- Wine bottle | `models/kitchen/wine-bottle-2.glb` | 7.8 x 7.8 x 30 | 6534 | CC-BY | Food, Drink
+- Wine carafe | `models/kitchen/wine-carafe.glb` | 31.1 x 31.1 x 30 | 2688 | Free Art | 
+- Wine glass | `models/kitchen/wine-glass.glb` | 7.3 x 7.3 x 10.1 | 1320 | Free Art | 
+- Wood cabinet with sink | `models/kitchen/wood-cabinet-with-sink.glb` | 90.9 x 64 x 111.35 | 47970 | Free Art | Basin, Cupboard
+- Wood corner cabinet | `models/kitchen/wood-corner-cabinet.glb` | 79 x 78 x 86 | 382 | Free Art | Cupboard
+- Wood corner China | `models/kitchen/wood-corner-china.glb` | 77 x 77 x 171.5 | 3064 | Free Art | Cabinet, Cupboard
+- Wood drawer cabinet | `models/kitchen/wood-drawer-cabinet.glb` | 52.666 x 64 x 86 | 7380 | Free Art | Cupboard
+- Wood glass door cabinet | `models/kitchen/wood-glass-door-cabinet.glb` | 96 x 39.2 x 70 | 5116 | Free Art | Cupboard
+- Wood glass door cabinet | `models/kitchen/wood-glass-door-cabinet-2.glb` | 45.2 x 39.2 x 70 | 2592 | Free Art | Cupboard
+- Wood island | `models/kitchen/wood-island.glb` | 225 x 96 x 86 | 61040 | Free Art | Cabinet, Cupboard
+- Wood lower cabinet | `models/kitchen/wood-lower-cabinet.glb` | 96 x 64 x 86 | 9856 | Free Art | Cupboard
+- Wood lower cabinet | `models/kitchen/wood-lower-cabinet-2.glb` | 51.9 x 64 x 86 | 4940 | Free Art | Cupboard
+- Wood pantry | `models/kitchen/wood-pantry.glb` | 98.3 x 64 x 184.6 | 10192 | Free Art | Cupboard, Closet
+- Wood upper cabinet | `models/kitchen/wood-upper-cabinet.glb` | 96 x 39.2 x 70.9 | 5016 | Free Art | Cupboard
+- Wood upper cabinet | `models/kitchen/wood-upper-cabinet-2.glb` | 45.2 x 39.2 x 70.9 | 2514 | Free Art | Cupboard
+- Yogurt bottle | `models/kitchen/yogurt-bottle.glb` | 6.85 x 6.85 x 21.2 | 16960 | CC-0 | Blend Swap, Food, Drink
+
+## Lights (52)
+
+- Camping lamp | `models/lights/camping-lamp.glb` | 15.4 x 15.4 x 36.7 | 7490 | CC-BY | Blend Swap | light
+- Candle | `models/lights/candle.glb` | 13 x 13 x 15 | 12630 | CC-BY | Decoration | light
+- Candle | `models/lights/candle-2.glb` | 10.6 x 10.4 x 43.6 | 2934 | CC-BY | Decoration | light
+- Candle ornament | `models/lights/candle-ornament.glb` | 8 x 12.5 x 31.9 | 11252 | Free Art | Decoration | light
+- Candlestick | `models/lights/candlestick.glb` | 12.7 x 11.7 x 25.7 | 8974 | Free Art | Decoration | light
+- Ceiling lamp | `models/lights/ceiling-lamp.glb` | 46 x 46 x 11 | 112 | Free Art |  | light
+- Ceiling lamp | `models/lights/ceiling-lamp-2.glb` | 30 x 30 x 5.4 | 2128 | CC-BY |  | light
+- Chandelier lamp | `models/lights/chandelier-lamp.glb` | 130.6 x 130.6 x 174.4 | 133112 | CC-BY | Hanging, Pendant, Ceiling, Adjustable | light
+- Classic lamppost | `models/lights/classic-lamppost.glb` | 30 x 30 x 250 | 588 | CC-BY | Outdoor, Exterior | light
+- Desk lamp | `models/lights/desk-lamp.glb` | 24.4 x 24.4 x 40 | 3584 | CC-0 | Blend Swap | light
+- Desk lamp | `models/lights/desk-lamp-2.glb` | 40.6 x 40.601 x 61.2381 | 3728 | Free Art |  | light
+- Desk lamp | `models/lights/desk-lamp-3.glb` | 23.2 x 73.766 x 56.23 | 6794 | Free Art |  | light
+- Desk lamp | `models/lights/desk-lamp-4.glb` | 16 x 50 x 47 | 528 | Free Art / CC-BY | OKH | light
+- Desk lamp | `models/lights/desk-lamp-5.glb` | 13.7 x 34.2 x 45 | 7192 | CC-BY |  | light
+- Desk lamp | `models/lights/desk-lamp-6.glb` | 22.5 x 41.7 x 40 | 3724 | CC-BY |  | light
+- Flashlight | `models/lights/flashlight.glb` | 4.5 x 15 x 4.5 | 1536 | CC-BY |  | light
+- Floor lamp | `models/lights/floor-lamp.glb` | 31.3 x 68.9 x 180 | 228 | Free Art |  | light
+- Fluorescent light | `models/lights/fluorescent-light.glb` | 105 x 24.3 x 10.6 | 680 | CC-BY |  | light
+- Fluorescent strip | `models/lights/fluorescent-strip.glb` | 42 x 6.4 x 5 | 472 | Free Art |  | light
+- Fluorescent strip | `models/lights/fluorescent-strip-2.glb` | 55 x 8.9 x 8.3 | 1176 | CC-BY |  | light
+- Hanging light | `models/lights/hanging-light.glb` | 43.9 x 43.9 x 86 | 3800 | CC-BY | Blend Swap, Pendant, Ceiling | light
+- Hanging light | `models/lights/hanging-light-2.glb` | 32.3 x 32.3 x 37.2 | 3080 | Free Art | Pendant, Ceiling | light
+- Hanging light | `models/lights/hanging-light-3.glb` | 39.3 x 39.3 x 66.2 | 10496 | CC-BY | Pendant, Ceiling | light
+- Japanese lantern | `models/lights/japanese-lantern.glb` | 15.6 x 15.6 x 35.1 | 860 | CC-0 | Blend Swap | light
+- Lamp | `models/lights/lamp.glb` | 53.4 x 51.3 x 63.4 | 12774 | CC-0 | Blend Swap | light
+- Lamp | `models/lights/lamp-2.glb` | 30.5 x 30.5 x 40.9 | 9792 | CC-BY | Blend Swap | light
+- Lamp | `models/lights/lamp-3.glb` | 30 x 30 x 38.7 | 10698 | Free Art |  | light
+- Lamp | `models/lights/lamp-4.glb` | 41.6 x 41.6 x 68.6357 | 18962 | Free Art |  | light
+- Lamp | `models/lights/lamp-5.glb` | 20 x 20 x 50.1 | 14008 | CC-BY |  | light
+- Lamp | `models/lights/lamp-6.glb` | 27.2 x 27.2 x 66.9 | 7384 | CC-BY |  | light
+- Lamp | `models/lights/lamp-7.glb` | 39.6 x 58.3 x 142.9 | 4594 | CC-BY |  | light
+- Little lamp | `models/lights/little-lamp.glb` | 33.1 x 33.1 x 41.9 | 6858 | CC-BY |  | light
+- Little lamp | `models/lights/little-lamp-2.glb` | 31 x 31 x 43 | 3486 | CC-BY |  | light
+- Little lamp | `models/lights/little-lamp-3.glb` | 41 x 41 x 72.8 | 11758 | CC-BY |  | light
+- Mini spot | `models/lights/mini-spot.glb` | 7 x 7 x 0.3 | 252 | Free Art / CC-BY | 
+- Oil lamp | `models/lights/oil-lamp.glb` | 12.3 x 11 x 33.1 | 2230 | Free Art / CC-BY | OKH | light
+- Outdoor lamp | `models/lights/outdoor-lamp.glb` | 21.3 x 21.3 x 59.1 | 1638 | CC-0 | Blend Swap, Japanese | light
+- Painting light | `models/lights/painting-light.glb` | 40 x 14.6 x 2.6 | 532 | Free Art |  | light
+- Park light | `models/lights/park-light.glb` | 61.4 x 56.4 x 300 | 484 | CC-BY | Outdoor, Exterior | light
+- Pedestal vase lamp | `models/lights/pedestal-vase-lamp.glb` | 28.2 x 28.2 x 80 | 6228 | CC-BY |  | light
+- Pendant lamp | `models/lights/pendant-lamp.glb` | 13.2 x 83.6 x 60 | 56808 | CC-BY | Hanging, Pendant, Ceiling | light
+- Pendant light | `models/lights/pendant-light.glb` | 30 x 30 x 67.6 | 8352 | Free Art | Hanging, Pendant, Ceiling | light
+- Porch light | `models/lights/porch-light.glb` | 17.7 x 17 x 32 | 6632 | CC-BY | Outdoor, Exterior | light
+- Street lamp | `models/lights/street-lamp.glb` | 43.9 x 43.5 x 250 | 11952 | CC-BY | Outdoor, Exterior | light
+- Street light | `models/lights/street-light.glb` | 34 x 245 x 770 | 736 | Free Art / CC-BY | OKH, Outdoor, Exterior | light
+- Street light | `models/lights/street-light-2.glb` | 43 x 145.2 x 738.2 | 871 | CC-BY | SCPTS, SNPS, Outdoor, Exterior, Road, Lamp | light
+- Track lights | `models/lights/track-lights.glb` | 100 x 17 x 13.8 | 12696 | CC-BY | Adjustable | light
+- Wall lamp | `models/lights/wall-lamp.glb` | 45 x 50 x 65 | 200 | Free Art / CC-BY | OKH, Outdoor, Exterior | light
+- Wall lamp | `models/lights/wall-lamp-2.glb` | 22.3 x 11 x 9 | 1212 | Free Art | Adjustable | light
+- Wall lamp artwork | `models/lights/wall-lamp-artwork.glb` | 30 x 37.2 x 27.3 | 5020 | CC-BY | Adjustable | light
+- Wall light | `models/lights/wall-light.glb` | 22.8 x 24.6 x 53.8 | 8219 | CC-0 | Blend Swap | light
+- Wall spotlight | `models/lights/wall-spotlight.glb` | 6 x 23.5 x 10.3 | 8088 | CC-BY | Adjustable | light
+
+## Living room (247)
+
+- Allen organ | `models/living-room/allen-organ.glb` | 185.9 x 155.9 x 186.3 | 1848 | Free Art | Music
+- Aquarium | `models/living-room/aquarium.glb` | 124.5 x 34 x 129 | 312 | Free Art | Fish, Animal, Decoration
+- Aquarium | `models/living-room/aquarium-2.glb` | 70.2 x 30.2 x 52 | 5622 | CC-BY | Fish, Animal, Decoration
+- Armchair | `models/living-room/armchair.glb` | 95.3 x 83.3 x 78.3 | 6666 | CC-0 | Blend Swap, Seat
+- Armchair | `models/living-room/armchair-2.glb` | 77.3 x 84.9 x 86.5 | 15768 | CC-0 | Blend Swap, Seat
+- Armchair | `models/living-room/armchair-3.glb` | 100.5 x 88.2 x 80 | 8640 | CC-BY | Blend Swap, Seat
+- Armchair | `models/living-room/armchair-4.glb` | 73.5 x 61.1 x 69.7 | 4896 | CC-BY | Blend Swap, Seat
+- Armchair | `models/living-room/armchair-5.glb` | 68 x 83 x 100 | 444 | Free Art | Seat
+- Armchair | `models/living-room/armchair-6.glb` | 138.43 x 102.7 x 91.63 | 568 | Free Art | Seat
+- Armchair | `models/living-room/armchair-7.glb` | 101.2 x 77.1 x 75 | 32880 | Free Art | Seat
+- Armchair | `models/living-room/armchair-8.glb` | 61 x 58 x 105 | 669 | Free Art / CC-BY | OKH, Seat
+- Armchair | `models/living-room/armchair-9.glb` | 65 x 70 x 135 | 500 | Free Art / CC-BY | OKH, Seat
+- Armchair | `models/living-room/armchair-10.glb` | 85 x 90 x 112 | 419 | Free Art / CC-BY | OKH
+- Armchair | `models/living-room/armchair-11.glb` | 73.5 x 84.4 x 80 | 8832 | CC-BY | Seat
+- Armchair | `models/living-room/armchair-12.glb` | 59.1 x 69.4 x 94.9 | 3176 | CC-BY | Seat
+- Armchair | `models/living-room/armchair-13.glb` | 78.8 x 77.7 x 100.1 | 5232 | CC-BY | Seat
+- Armchair | `models/living-room/armchair-14.glb` | 54.7 x 85.9 x 90 | 3976 | CC-BY | Seat
+- Armchair | `models/living-room/armchair-15.glb` | 72.8 x 81.2 x 97 | 14584 | CC-BY | Seat
+- Armchair ottoman | `models/living-room/armchair-ottoman.glb` | 77 x 155.2 x 100 | 3280 | CC-BY | Seat
+- Bamboo | `models/living-room/bamboo.glb` | 15.5 x 14.9 x 34 | 37247 | CC-BY | Blend Swap, Patio, Plant, Decoration
+- Bar stool | `models/living-room/bar-stool.glb` | 33 x 33 x 74 | 4668 | Free Art | Chair, Seat
+- Bar stool | `models/living-room/bar-stool-2.glb` | 44.5 x 42 x 70 | 1112 | Free Art | Adjustable
+- Bar stool | `models/living-room/bar-stool-3.glb` | 53.2 x 59.3 x 110 | 4828 | CC-BY | Chair, Seat
+- Bar table | `models/living-room/bar-table.glb` | 80 x 80 x 102.4 | 804 | CC-BY | Outdoor, Deck, Patio
+- Bench | `models/living-room/bench.glb` | 85 x 49.8 x 85 | 761 | Free Art | 
+- Bench | `models/living-room/bench-2.glb` | 118.2 x 45.2 x 45 | 460 | CC-BY | 
+- Black table | `models/living-room/black-table.glb` | 170.1 x 90 x 75 | 68 | CC-BY | Dining, Dinner
+- Bonsai tree | `models/living-room/bonsai-tree.glb` | 44.5 x 38.2 x 42.9 | 8128 | CC-BY | Plant, Patio, Decoration
+- Bookcase | `models/living-room/bookcase.glb` | 91.9 x 36.5 x 147.2 | 2858 | CC-0 | Blend Swap, Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-2.glb` | 166.4 x 33.1 x 186.4 | 3418 | CC-BY | Blend Swap
+- Bookcase | `models/living-room/bookcase-3.glb` | 82 x 44 x 150 | 500 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-4.glb` | 50 x 40.1 x 229 | 316 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-5.glb` | 261.5 x 55.3 x 215 | 1192 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-6.glb` | 182.5 x 31.25 x 150 | 5000 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-7.glb` | 223.4 x 64.5 x 210.6 | 6484 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-8.glb` | 51.8759 x 42.6456 x 163.2 | 1530 | Free Art | Shelves, Bookshelf
+- Bookcase | `models/living-room/bookcase-9.glb` | 255.6 x 36.4 x 175 | 4960 | CC-BY | Shelves, Bookshelf
+- Boston fern | `models/living-room/boston-fern.glb` | 64.962 x 60.961 x 44.461 | 920 | CC-BY | Plant, Decoration, Patio
+- Box | `models/living-room/box.glb` | 157.6 x 47.8 x 104 | 852 | CC-BY | 
+- Burlap sofa | `models/living-room/burlap-sofa.glb` | 170 x 90 x 79.7 | 11920 | CC-BY | Couch, Seat
+- Cactus | `models/living-room/cactus.glb` | 14.8 x 12.8 x 22.5 | 21126 | CC-0 | Blend Swap, Plant, Decoration
+- Carpet | `models/living-room/carpet.glb` | 160 x 225 x 1 | 12 | Free Art / CC-BY | Rug, Decoration
+- CD rack | `models/living-room/cd-rack.glb` | 65.7 x 20.3 x 122.4 | 5988 | Free Art | Shelves, Shelf
+- CD rack | `models/living-room/cd-rack-2.glb` | 19.9 x 17 x 179.6 | 336 | Free Art | Shelves, Shelf
+- Chair | `models/living-room/chair.glb` | 44.4 x 58.4 x 82 | 15680 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-2.glb` | 50.5 x 58.4 x 85 | 5400 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-3.glb` | 51.3 x 53.1 x 80 | 9584 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-4.glb` | 49.8 x 63.2 x 98.2 | 9904 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-5.glb` | 40.3 x 48.9 x 86.8 | 1912 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-6.glb` | 77.9 x 62.8 x 99.4 | 7446 | CC-0 | Blend Swap, Seat
+- Chair | `models/living-room/chair-7.glb` | 54.7 x 57.7 x 75.4 | 9473 | CC-0 | Blend Swap, Thonet, Seat
+- Chair | `models/living-room/chair-8.glb` | 60.9 x 55.8 x 78.3 | 6076 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-9.glb` | 48 x 53.3 x 82.2 | 11444 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-10.glb` | 46 x 57 x 92 | 13346 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-11.glb` | 67.1 x 81.3 x 82.65 | 15472 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-12.glb` | 40.5 x 42.6 x 80 | 1872 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-13.glb` | 43 x 44 x 91 | 3900 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-14.glb` | 43.3 x 50.4 x 90.6 | 1888 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-15.glb` | 55.8 x 60.8 x 90.5 | 16448 | CC-BY | Blend Swap, Seat
+- Chair | `models/living-room/chair-16.glb` | 38 x 52 x 98 | 360 | Free Art | Seat
+- Chair | `models/living-room/chair-17.glb` | 42.7 x 35 x 94 | 6630 | Free Art | Seat
+- Chair | `models/living-room/chair-18.glb` | 42.3 x 57.3 x 100 | 1380 | CC-BY | Seat
+- Chair | `models/living-room/chair-19.glb` | 44.7 x 45.8 x 79 | 11772 | Free Art | Seat
+- Chair | `models/living-room/chair-20.glb` | 52.2 x 57.6 x 85.9 | 2052 | CC-BY | Seat
+- Chair | `models/living-room/chair-21.glb` | 48.4 x 44.2 x 88.4 | 392 | CC-BY | Seat
+- Chair | `models/living-room/chair-22.glb` | 42 x 47.4 x 88 | 1776 | CC-BY | Seat
+- Chair | `models/living-room/chair-23.glb` | 53.2 x 49.9 x 81.4 | 2560 | CC-BY | Seat
+- Chair | `models/living-room/chair-24.glb` | 42.7 x 46.9 x 86 | 4776 | CC-BY | Seat
+- Chair with cushion | `models/living-room/chair-with-cushion.glb` | 44.1 x 44.1 x 94.8 | 12368 | CC-0 | Blend Swap, Seat
+- Chair with cushion | `models/living-room/chair-with-cushion-2.glb` | 42.3 x 44.6 x 91.1 | 17808 | CC-BY | Blend Swap, Seat
+- Child chair | `models/living-room/child-chair.glb` | 38.2 x 39.5 x 67 | 3520 | CC-BY | Blend Swap, Seat, Kid, Children
+- Children chair | `models/living-room/children-chair.glb` | 28 x 28 x 51 | 120 | CC-BY | Seat
+- Children table | `models/living-room/children-table.glb` | 63 x 48 x 45 | 108 | CC-BY | 
+- Christmas tree | `models/living-room/christmas-tree.glb` | 25.4 x 26.2 x 38 | 26184 | CC-BY | Blend Swap, Decoration
+- Christmas tree | `models/living-room/christmas-tree-2.glb` | 127.8 x 129.6 x 202.9 | 15552 | CC-BY | Plant, Decoration
+- Clear sofa | `models/living-room/clear-sofa.glb` | 193.9 x 75.9 x 80 | 6720 | CC-BY | Couch, Seat
+- Coffee table | `models/living-room/coffee-table.glb` | 120 x 70.1 x 45 | 220 | CC-BY | Blend Swap
+- Coffee table | `models/living-room/coffee-table-2.glb` | 117 x 49 x 44 | 312 | Free Art | 
+- Coffee table | `models/living-room/coffee-table-3.glb` | 100 x 100 x 30 | 1432 | Free Art | 
+- Coffee table | `models/living-room/coffee-table-4.glb` | 112.5 x 59.8 x 39.1 | 1572 | Free Art | 
+- Coffee table | `models/living-room/coffee-table-5.glb` | 60 x 30 x 27 | 292 | Free Art | 
+- Coffee table | `models/living-room/coffee-table-6.glb` | 143.9 x 64.1 x 51.1 | 940 | CC-BY | 
+- Coffee table | `models/living-room/coffee-table-7.glb` | 89.6 x 45.9 x 47.5 | 358 | CC-BY | 
+- Coffee table | `models/living-room/coffee-table-8.glb` | 121.4 x 75.9 x 50.3 | 3068 | CC-BY | 
+- Coffee table | `models/living-room/coffee-table-9.glb` | 123.8 x 51.2 x 47.7 | 332 | CC-BY | 
+- Computer desk | `models/living-room/computer-desk.glb` | 124 x 138.5 x 182 | 280 | Free Art | Table
+- Computer desk | `models/living-room/computer-desk-2.glb` | 109 x 108 x 171 | 1996 | Free Art | Table
+- Contemporary living room | `models/living-room/contemporary-living-room.glb` | 330.9 x 40.3 x 199.5 | 20184 | CC-BY | TV, Shelves, Bookcase, Shelf
+- Corner sofa | `models/living-room/corner-sofa.glb` | 233.7 x 143.6 x 80 | 57968 | CC-0 | Blend Swap, Couch, Seat
+- Corner sofa | `models/living-room/corner-sofa-2.glb` | 248.8 x 189.6 x 78 | 17324 | CC-0 | Blend Swap, Couch, Seat
+- Corner sofa | `models/living-room/corner-sofa-3.glb` | 345.8 x 155 x 85.5 | 15736 | CC-BY | Blend Swap, Couch, Seat
+- Couch | `models/living-room/couch.glb` | 207.4 x 87.6 x 85.6 | 22682 | CC-0 | Blend Swap, Sofa
+- Couch | `models/living-room/couch-2.glb` | 230 x 159.7 x 86.6 | 1512 | CC-0 | Blend Swap, Sofa, Corner
+- Couch | `models/living-room/couch-3.glb` | 201 x 90.9 x 84.3 | 23116 | CC-BY | Blend Swap, Sofa, Seat
+- Couch | `models/living-room/couch-4.glb` | 156.1 x 70.6 x 75 | 44912 | Free Art | Sofa, Seat, Cushion
+- Couch table | `models/living-room/couch-table.glb` | 100.1 x 70.1 x 44 | 656 | Free Art | Coffee
+- Couch two seats | `models/living-room/couch-two-seats.glb` | 198 x 90.6 x 72 | 3272 | Free Art | Sofa, Seat
+- Counter | `models/living-room/counter.glb` | 191.2 x 288.4 x 93.3 | 4788 | Free Art | 
+- Curved TV | `models/living-room/curved-tv.glb` | 126.3 x 18.1 x 79.9 | 291 | Free Art | Electronics, Appliance, Cinema, Television, Plasma, LCD, LED
+- Curved wall TV | `models/living-room/curved-wall-tv.glb` | 151 x 13 x 87 | 98 | Free Art | Electronics, Appliance, Cinema, Television, Plasma, LCD, LED
+- Decorative plant | `models/living-room/decorative-plant.glb` | 55.9 x 60.2 x 103.1 | 63428 | CC-0 | Blend Swap, Patio, Decoration
+- Decorative plant | `models/living-room/decorative-plant-2.glb` | 31.8 x 32.2 x 60.6 | 19740 | CC-BY | Blend Swap, Patio, Decoration
+- Deer | `models/living-room/deer.glb` | 4.6 x 10 x 20 | 6316 | CC-0 | Blend Swap, Decoration
+- Desk | `models/living-room/desk.glb` | 141 x 70.5 x 74 | 2192 | Free Art | Table
+- Display cabinet | `models/living-room/display-cabinet.glb` | 84 x 84 x 179.8 | 8656 | Free Art | 
+- Dresser | `models/living-room/dresser.glb` | 138.5 x 45.5 x 62 | 632 | Free Art | 
+- Dresser | `models/living-room/dresser-2.glb` | 117.42 x 62.9 x 87.62 | 6462 | Free Art | 
+- Dresser with drawers | `models/living-room/dresser-with-drawers.glb` | 160.5 x 51.9 x 81 | 7356 | CC-BY | Blend Swap
+- Drop leaf table | `models/living-room/drop-leaf-table.glb` | 260 x 78 x 72 | 970 | Free Art | Adjustable, Outdoor, Deck, Patio, Garden
+- Drums | `models/living-room/drums.glb` | 140.9 x 92.8 x 115.6 | 18374 | Free Art / CC-BY | Music
+- DVD player | `models/living-room/dvd-player.glb` | 43 x 28.2 x 5.6 | 3236 | CC-BY | TV, Bluray, Stereo, Electronics, Appliance, Cinema
+- Electric guitar | `models/living-room/electric-guitar.glb` | 34.5 x 32.1 x 110 | 40348 | CC-0 | Blend Swap, Music
+- Ficus | `models/living-room/ficus.glb` | 42.5 x 41.5 x 82.4 | 43448 | CC-BY | Tree, Patio, Plant, Decoration
+- Fireplace | `models/living-room/fireplace.glb` | 154 x 76 x 250 | 748 | Free Art | Heating, Fire
+- Fireplace | `models/living-room/fireplace-2.glb` | 170.7 x 57.9 x 127.7 | 384 | Free Art | Heating, Fire
+- Fireplace | `models/living-room/fireplace-3.glb` | 115.4 x 35.1 x 105 | 752 | CC-BY | Heating, Fire
+- Fireplace | `models/living-room/fireplace-4.glb` | 121 x 44.9 x 250 | 1588 | CC-BY | Heating, Fire
+- Fish bowl | `models/living-room/fish-bowl.glb` | 33.5 x 33.5 x 28.4 | 3706 | Free Art | Animal, Decoration
+- Flowers | `models/living-room/flowers.glb` | 20.9 x 15.9 x 50 | 4586 | Free Art | Vase, Tulips, Decoration
+- Flowers | `models/living-room/flowers-2.glb` | 43.6 x 38.6 x 52.4 | 151392 | CC-BY | Vase, Roses, Decoration
+- Folding chair | `models/living-room/folding-chair.glb` | 50.8 x 60 x 91.2 | 31272 | CC-BY | Blend Swap, Seat
+- Folding chair | `models/living-room/folding-chair-2.glb` | 49 x 50.9 x 76.5 | 1136 | Free Art | Adjustable, Outdoor, Deck, Patio
+- Folding table | `models/living-room/folding-table.glb` | 186 x 77.6 x 75 | 4408 | CC-BY | Outdoor, Deck, Patio
+- Full bookcase | `models/living-room/full-bookcase.glb` | 89.8 x 34.7 x 221 | 2348 | CC-BY | Bookshelf, Shelves
+- Futon couch | `models/living-room/futon-couch.glb` | 196 x 89.8 x 87.8 | 5248 | CC-BY | Sofa, Seat
+- Glass table | `models/living-room/glass-table.glb` | 161.8 x 97.6 x 75 | 352 | CC-BY | Dining, Dinner
+- Glass table | `models/living-room/glass-table-2.glb` | 160.8 x 89.7 x 76.7 | 3148 | CC-BY | 
+- Glass table | `models/living-room/glass-table-3.glb` | 186.053 x 80.2993 x 76.6477 | 260 | CC-BY | 
+- Glass table | `models/living-room/glass-table-4.glb` | 191.6 x 88.4 x 76.7 | 684 | CC-BY | Desk
+- Glass-door cabinet | `models/living-room/glass-door-cabinet.glb` | 74.5 x 45.5 x 150 | 500 | Free Art | Shelf, Shelves
+- Gnome table | `models/living-room/gnome-table.glb` | 103.4 x 66.2 x 44 | 1888 | Free Art | 
+- Grand piano | `models/living-room/grand-piano.glb` | 132 x 170 x 178 | 4832 | CC-0 | Blend Swap, Music
+- Greek carpet | `models/living-room/greek-carpet.glb` | 170 x 120 x 1 | 36608 | Free Art | Rug, Decoration
+- Guitar | `models/living-room/guitar.glb` | 38.6 x 5.2 x 97.6 | 2490 | Free Art | Music
+- Half round table | `models/living-room/half-round-table.glb` | 102 x 58.6 x 78 | 250 | Free Art / CC-BY | OKH
+- High boy dresser | `models/living-room/high-boy-dresser.glb` | 96.6 x 56.7 x 168.4 | 312 | Free Art | 
+- Indoor plant | `models/living-room/indoor-plant.glb` | 72.5 x 76.6 x 67.9 | 39470 | CC-BY | Blend Swap, Patio, Decoration
+- Joystick | `models/living-room/joystick.glb` | 16.2 x 10.6 x 6.2 | 2274 | CC-BY | Electronics, Appliance, Game, PlayStation, PS, Xbox, Console, Nitendo, Sony
+- Keyboard | `models/living-room/keyboard.glb` | 80 x 25.3 x 8.4 | 7096 | CC-BY | 
+- Large couch | `models/living-room/large-couch.glb` | 236.7 x 76.7 x 75 | 69744 | Free Art | Sofa, Seat
+- Lattice chair | `models/living-room/lattice-chair.glb` | 43 x 42.3 x 87.3 | 11598 | Free Art | Seat
+- Lavender | `models/living-room/lavender.glb` | 13.4 x 12 x 53.5 | 11214 | CC-BY | Flowers, Decoration
+- Little plant | `models/living-room/little-plant.glb` | 26.6 x 26.6 x 23.2 | 1116 | CC-0 | Blend Swap, Patio, Decoration
+- Longcase clock | `models/living-room/longcase-clock.glb` | 50 x 30 x 200 | 202 | Free Art / CC-BY | OKH
+- Marble table | `models/living-room/marble-table.glb` | 120 x 120 x 70 | 452 | Free Art / CC-BY | OKH, Dining, Dinner
+- Microphone with foot | `models/living-room/microphone-with-foot.glb` | 67.4 x 98.7 x 142.8 | 2462 | CC-BY | Adjustable, Electronics, Music
+- Modern armchair | `models/living-room/modern-armchair.glb` | 63.1 x 52.9 x 72 | 13344 | CC-BY | Seat
+- Oak chair | `models/living-room/oak-chair.glb` | 49.1 x 61.2 x 117.8 | 31786 | CC-0 | Blend Swap, Seat
+- Oak table | `models/living-room/oak-table.glb` | 124 x 124 x 74.1 | 5160 | CC-0 | Blend Swap, Dining, Dinner
+- Orange chair | `models/living-room/orange-chair.glb` | 41.2 x 46.7 x 95 | 568 | Free Art | Seat
+- Orchids | `models/living-room/orchids.glb` | 31.1 x 35.3 x 57.4 | 44830 | CC-0 | Blend Swap, Flowers, Plant, Decoration
+- Oriental rug | `models/living-room/oriental-rug.glb` | 185.8 x 257.7 x 2.5 | 44 | CC-BY | Carpet, Decoration
+- Osaka chair | `models/living-room/osaka-chair.glb` | 47.5 x 52.5 x 77 | 2430 | CC-0 | Blend Swap, Seat
+- Piano bench | `models/living-room/piano-bench.glb` | 61.9 x 35.5 x 52.2 | 19052 | CC-0 | Blend Swap, Music
+- Piano stool | `models/living-room/piano-stool.glb` | 35.6 x 37.6 x 48 | 164 | Free Art | Chair, Music, Seat
+- Pillow | `models/living-room/pillow.glb` | 35 x 17 x 32.1 | 3840 | Free Art | Cushion
+- Pinewood rack full height | `models/living-room/pinewood-rack-full-height.glb` | 89.8 x 30.2 x 227 | 252 | Free Art | Shelves, Shelf, Bookcase
+- Pinewood rack full height half width | `models/living-room/pinewood-rack-full-height-half-width.glb` | 48.8 x 30.2 x 227 | 252 | Free Art | Shelves, Shelf, Bookcase
+- Pinewood rack low height | `models/living-room/pinewood-rack-low-height.glb` | 89.8 x 30.2 x 56.5 | 132 | Free Art | Shelves, Shelf, Bookcase
+- Pinewood rack medium height | `models/living-room/pinewood-rack-medium-height.glb` | 89.8 x 30.2 x 143 | 180 | Free Art | Shelves, Shelf, Bookcase
+- Plant | `models/living-room/plant.glb` | 60.9 x 34.9 x 31.5 | 15986 | CC-0 | Blend Swap, Patio, Decoration
+- Plant | `models/living-room/plant-2.glb` | 81.8 x 69 x 117.1 | 14370 | CC-0 | Blend Swap, Patio, Decoration
+- Plant | `models/living-room/plant-3.glb` | 96.68 x 96.19 x 85.35 | 1515 | Free Art | Patio
+- Plant | `models/living-room/plant-4.glb` | 59 x 65 x 58 | 3496 | CC-BY | Patio, Decoration
+- Plastic chair | `models/living-room/plastic-chair.glb` | 48.3 x 55.7 x 96.5 | 10352 | CC-BY | Seat
+- PlayStation | `models/living-room/playstation.glb` | 32.7 x 29.5 x 5.5 | 476 | CC-BY | Electronics, Appliance, Game, PS, Xbox, Console, Nitendo, Sony
+- Puff | `models/living-room/puff.glb` | 91.3 x 84.8 x 60.3 | 960 | CC-BY | Chair, Seat
+- Rectangular table | `models/living-room/rectangular-table.glb` | 175 x 100.5 x 74 | 288 | Free Art | Dining, Dinner
+- Rocking chair | `models/living-room/rocking-chair.glb` | 65 x 80 x 109 | 5430 | Free Art / CC-BY | OKH, Seat
+- Roses | `models/living-room/roses.glb` | 22.8 x 27.3 x 52.9 | 11432 | CC-BY | Flower, Decoration, Outdoor, Garden
+- Round carpet | `models/living-room/round-carpet.glb` | 80 x 80 x 0.52 | 636 | CC-BY | Decoration
+- Round table | `models/living-room/round-table.glb` | 62.2 x 62.2 x 74 | 4896 | CC-BY | Blend Swap
+- Round table | `models/living-room/round-table-2.glb` | 94.5 x 94.5 x 74 | 3628 | Free Art | 
+- Round table | `models/living-room/round-table-3.glb` | 53.81 x 53.81 x 68.8 | 23988 | Free Art | 
+- Round table | `models/living-room/round-table-4.glb` | 110 x 110 x 75.7 | 392 | CC-BY | 
+- Ryokan chair | `models/living-room/ryokan-chair.glb` | 53.3 x 59 x 54.8 | 1564 | CC-BY | Japanese, Seat
+- Shelf unit | `models/living-room/shelf-unit.glb` | 155.9 x 41.4 x 183 | 3007 | Free Art | Shelves, Bookcase
+- Shelves | `models/living-room/shelves.glb` | 79 x 39.4 x 79 | 1840 | CC-0 | Blend Swap, Shelf, Bookcase
+- Shelves | `models/living-room/shelves-2.glb` | 217.7 x 79 x 150 | 408 | Free Art | Shelf, Bookcase
+- Shelves | `models/living-room/shelves-3.glb` | 150 x 39 x 150 | 2196 | Free Art | Shelf, Bookcase
+- Shelves | `models/living-room/shelves-4.glb` | 60 x 30 x 120 | 26714 | CC-BY | Shelf, Rack, Bookcase
+- Shelving | `models/living-room/shelving.glb` | 119 x 30.9 x 45.6 | 824 | Free Art | Shelf, Shelves
+- Sideboard | `models/living-room/sideboard.glb` | 166 x 50 x 78 | 5996 | Free Art | 
+- Small bookshelves | `models/living-room/small-bookshelves.glb` | 87.4 x 33.5 x 105.9 | 384 | Free Art | Shelf, Bookcase
+- Small table | `models/living-room/small-table.glb` | 32 x 32 x 57 | 2480 | Free Art | 
+- Sofa | `models/living-room/sofa.glb` | 166.9 x 74.7 x 84.8 | 10507 | CC-0 | Blend Swap, Couch
+- Sofa | `models/living-room/sofa-2.glb` | 177 x 86.1 x 78 | 15296 | CC-BY | Blend Swap, Couch, Seat
+- Sofa | `models/living-room/sofa-3.glb` | 204.2 x 76.9 x 80 | 25200 | CC-BY | Blend Swap, Couch, Seat
+- Sofa | `models/living-room/sofa-4.glb` | 234 x 79.37 x 79.23 | 3070 | Free Art | Couch, Seat
+- Sofa | `models/living-room/sofa-5.glb` | 285.92 x 100.1 x 89.19 | 1032 | Free Art | Couch, Seat
+- Sofa | `models/living-room/sofa-6.glb` | 185 x 74 x 83.54 | 10942 | Free Art | Couch, Seat
+- Sofa | `models/living-room/sofa-7.glb` | 278.9 x 107.3 x 75 | 12086 | CC-BY | Couch, Seat
+- Sofa | `models/living-room/sofa-8.glb` | 199 x 84 x 80 | 5244 | CC-BY | Couch, Seat
+- Sofa | `models/living-room/sofa-9.glb` | 179.8 x 67.3 x 95 | 9408 | CC-BY | Couch, Seat
+- Sofa | `models/living-room/sofa-10.glb` | 192.5 x 90.3 x 100.1 | 26924 | CC-BY | Couch, Seat
+- Sofa | `models/living-room/sofa-11.glb` | 173.8 x 81.6 x 85 | 14020 | CC-BY | Couch, Seat
+- Sofa 2 seats | `models/living-room/sofa-2-seats.glb` | 158.86 x 73.5 x 86.6 | 38598 | CC-BY | Couch
+- Sofa 3 seats | `models/living-room/sofa-3-seats.glb` | 223.4 x 74 x 87.9 | 35496 | CC-BY | Couch
+- Spathiphyllum | `models/living-room/spathiphyllum.glb` | 79.8 x 74.9 x 87.5 | 128386 | CC-BY | Blend Swap, Patio, Plant, Decoration
+- Spider plant | `models/living-room/spider-plant.glb` | 66.6 x 63.6 x 34.2 | 54080 | CC-BY | Blend Swap, Patio, Decoration
+- Square coffee table | `models/living-room/square-coffee-table.glb` | 67.1 x 67.1 x 44 | 144 | Free Art | 
+- Stainless steel shelf | `models/living-room/stainless-steel-shelf.glb` | 48 x 18 x 10 | 841 | Free Art | 
+- Steel shelves | `models/living-room/steel-shelves.glb` | 80 x 30 x 180 | 320 | Free Art / CC-BY | OKH, Storage, Shelf, Rack, Bookcase
+- Stool | `models/living-room/stool.glb` | 42.9 x 42.9 x 46 | 9856 | CC-BY | Blend Swap, Seat, Chair
+- Stool | `models/living-room/stool-2.glb` | 38.9 x 37.65 x 48.88 | 1246 | Free Art | Chair, Seat
+- Stool | `models/living-room/stool-3.glb` | 30 x 30 x 45 | 760 | Free Art | Adjustable
+- Succulent plant | `models/living-room/succulent-plant.glb` | 13.6901 x 12.8942 x 11.3663 | 21232 | CC-BY | Blend Swap, Patio, Decoration
+- Table | `models/living-room/table.glb` | 235 x 100 x 73.9 | 1484 | CC-0 | Blend Swap
+- Table | `models/living-room/table-2.glb` | 66 x 52.8 x 64.4 | 3384 | CC-BY | Blend Swap
+- Table | `models/living-room/table-3.glb` | 144.3 x 93.4 x 72.4 | 396 | CC-BY | Blend Swap, Dining, Dinner
+- Table | `models/living-room/table-4.glb` | 171 x 70.5 x 74 | 578 | Free Art | 
+- Table | `models/living-room/table-5.glb` | 174.2 x 91.1 x 75 | 2772 | Free Art | 
+- Table | `models/living-room/table-6.glb` | 110 x 70.1 x 75 | 2170 | Free Art | 
+- Table | `models/living-room/table-7.glb` | 160 x 70 x 78 | 292 | Free Art | Dining, Dinner
+- Table | `models/living-room/table-8.glb` | 100 x 100 x 90.7 | 4042 | CC-BY | 
+- Table | `models/living-room/table-9.glb` | 140 x 90 x 75 | 52 | CC-BY | Dining, Dinner
+- Table | `models/living-room/table-10.glb` | 151.1 x 80.4 x 77.5 | 190 | CC-BY | 
+- Table | `models/living-room/table-11.glb` | 106.7 x 72.5 x 53.6 | 1610 | CC-BY | 
+- Table | `models/living-room/table-12.glb` | 110 x 70.1 x 75 | 216 | CC-BY | 
+- Table | `models/living-room/table-13.glb` | 150 x 65 x 75 | 340 | CC-BY | 
+- Table on trestles | `models/living-room/table-on-trestles.glb` | 160 x 66.4 x 76.1 | 204 | CC-BY | Outdoor, Deck, Patio
+- Table with tablecloth | `models/living-room/table-with-tablecloth.glb` | 80.3 x 81.2 x 75 | 1834 | CC-0 | Blend Swap
+- Television cabinet | `models/living-room/television-cabinet.glb` | 135.4 x 69.3 x 160 | 30812 | CC-0 | Blend Swap, TV
+- Tulips | `models/living-room/tulips.glb` | 38.1 x 43.8 x 39.9 | 72384 | CC-BY | Blend Swap, Flowers, Vase, Decoration
+- Tulips | `models/living-room/tulips-2.glb` | 31.8 x 25.2 x 42.7 | 64288 | CC-BY | Blend Swap, Flowers
+- TV | `models/living-room/tv.glb` | 77.5 x 14.2 x 50.8 | 29740 | CC-0 | Blend Swap, Appliance, Television, Flat, Plasma, LCD, LED
+- TV 16:9 | `models/living-room/tv-16-9.glb` | 86.7 x 28.1 x 58 | 176 | Free Art | Electronics, Appliance, Television, Flat, Plasma, LCD, LED
+- TV 16:9 | `models/living-room/tv-16-9-2.glb` | 56 x 31.9 x 50 | 2732 | CC-BY | Electronics, Appliance, Television, Flat, Plasma, LCD, LED
+- TV center | `models/living-room/tv-center.glb` | 77.2 x 53.8 x 129.9 | 11798 | Free Art | Electronics, Appliance
+- TV plug | `models/living-room/tv-plug.glb` | 8 x 1.1 x 8 | 104 | Free Art | Socket, Outlet, Electrical, Electricity
+- TV remote control | `models/living-room/tv-remote-control.glb` | 4.5 x 18 x 1.7 | 632 | CC-BY | 
+- TV shelf unit | `models/living-room/tv-shelf-unit.glb` | 103.8 x 44.4 x 33.3 | 169 | Free Art | Shelves
+- TV stand | `models/living-room/tv-stand.glb` | 135.1 x 46.5 x 52.6 | 368 | CC-BY | Blend Swap, Cabinet
+- Upright piano | `models/living-room/upright-piano.glb` | 141.4 x 54.3 x 138.4 | 22785 | CC-BY | Blend Swap, Music
+- Upright piano | `models/living-room/upright-piano-2.glb` | 128 x 55.4 x 121 | 160 | Free Art | Music
+- Vertical shelves | `models/living-room/vertical-shelves.glb` | 44 x 39 x 185 | 1832 | CC-0 | Blend Swap, Shelf, Bookcase
+- Video projector | `models/living-room/video-projector.glb` | 47 x 37.8 x 15.1 | 436 | CC-BY | Electronics, Appliance, Television, Cinema
+- Wall flat TV | `models/living-room/wall-flat-tv.glb` | 102.8 x 10.9 x 65.9 | 392 | CC-BY | Electronics, Appliance, Television, Plasma, LCD, LED
+- White lily | `models/living-room/white-lily.glb` | 37.1 x 31.2 x 60 | 167760 | CC-BY | Blend Swap, Flowers, Vase, Decoration
+- Winchester armchair | `models/living-room/winchester-armchair.glb` | 112 x 93.4 x 80.4 | 14690 | CC-0 | Blend Swap, Seat
+- Winchester sofa | `models/living-room/winchester-sofa.glb` | 231.9 x 93.8 x 80.4 | 23305 | CC-0 | Blend Swap, Couch
+- Wireless phone | `models/living-room/wireless-phone.glb` | 11.2 x 15.75 x 17.1 | 426 | CC-BY | Blend Swap, Electronics
+- Wood shelves | `models/living-room/wood-shelves.glb` | 78 x 31.5 x 171 | 332 | Free Art / CC-BY | OKH, Storage, Shelf, Rack, Bookcase
+- Wood shelves | `models/living-room/wood-shelves-2.glb` | 77 x 37 x 170 | 408 | Free Art / CC-BY | OKH, Storage, Shelf, Rack, Bookcase
+- Wood table | `models/living-room/wood-table.glb` | 171 x 106 x 74 | 2072 | Free Art | 
+- Wooden coffee table | `models/living-room/wooden-coffee-table.glb` | 95 x 50 x 37.8 | 168 | Free Art | 
+- Yucca | `models/living-room/yucca.glb` | 107.9 x 102.4 x 180 | 20070 | CC-BY | Blend Swap, Patio, Plant, Decoration
+
+## Miscellaneous (275)
+
+- Abdominal bench | `models/miscellaneous/abdominal-bench.glb` | 67.2 x 192.9 x 86.9 | 21524 | CC-BY | Blend Swap, Sport, Fitness
+- Air conditioning - Internal unit | `models/miscellaneous/air-conditioning-internal-unit.glb` | 88.5 x 19.8 x 28.5 | 188 | CC-BY | Appliance, Cold, AC, Conditioner
+- Apple iPhone | `models/miscellaneous/apple-iphone.glb` | 5.8 x 11.5 x 0.9 | 432 | CC-0 | Blend Swap, Electronics, Telephone, Smartphone, Mobile, Music
+- Apple iPod | `models/miscellaneous/apple-ipod.glb` | 6.2 x 10.3 x 1.6 | 818 | Free Art | Music, Electronics, Appliance
+- Arch | `models/miscellaneous/arch.glb` | 100 x 16 x 65 | 132 | Free Art | 
+- Backpack | `models/miscellaneous/backpack.glb` | 28.9 x 33.7 x 40 | 15712 | CC-BY | Blend Swap
+- Barrel | `models/miscellaneous/barrel.glb` | 81.5 x 81.5 x 89.7 | 2110 | CC-0 | Blend Swap, Storage
+- Basketball | `models/miscellaneous/basketball.glb` | 23.8 x 23.8 x 23.8 | 1922 | CC-0 | Blend Swap, Game, Sport
+- Battery | `models/miscellaneous/battery.glb` | 1.4 x 5 x 1.4 | 208 | Free Art | Electronics
+- Beer barrel | `models/miscellaneous/beer-barrel.glb` | 45 x 45 x 64.1 | 5292 | Free Art | 
+- Beer pump | `models/miscellaneous/beer-pump.glb` | 58.9 x 25.2 x 30 | 6748 | Free Art | 
+- Bill 10€ | `models/miscellaneous/bill-10.glb` | 12.7 x 6.7 x 0.1 | 12 | CC-BY | SCPTS, SNPS, Money
+- Bill 20€ | `models/miscellaneous/bill-20.glb` | 13.3 x 7.2 x 0.1 | 12 | CC-BY | SCPTS, SNPS, Money
+- Bill 50€ | `models/miscellaneous/bill-50.glb` | 14 x 7.7 x 0.1 | 12 | CC-BY | SCPTS, SNPS, Money
+- Blind | `models/miscellaneous/blind.glb` | 296.4 x 16.2 x 216 | 544 | Free Art | 
+- Book | `models/miscellaneous/book.glb` | 28.1 x 18.4 x 2.4 | 12320 | CC-BY | Blend Swap
+- Book | `models/miscellaneous/book-2.glb` | 17.6 x 10.9 x 3.8 | 178 | Free Art / CC-BY | Decoration
+- Book Java 7 | `models/miscellaneous/book-java-7.glb` | 21 x 23.9 x 2.55 | 24 | Free Art / CC-BY | Decoration
+- Book Sweet Home 3D kompakt | `models/miscellaneous/book-sweet-home-3d-kompakt.glb` | 14.5 x 20.6 x 1.3 | 24 | Free Art / CC-BY | Decoration
+- Books | `models/miscellaneous/books.glb` | 24 x 16.9 x 26.9 | 1128 | Free Art / CC-BY | Decoration
+- Box | `models/miscellaneous/box.glb` | 100 x 52.1 x 30.6 | 76 | CC-0 | Blend Swap, Storage
+- Box | `models/miscellaneous/box-2.glb` | 89.9 x 65.7 x 31.4 | 1724 | CC-0 | Blend Swap
+- Cage | `models/miscellaneous/cage.glb` | 79 x 50 x 74.5 | 5656 | Free Art | Birds
+- Camera | `models/miscellaneous/camera.glb` | 9.7 x 2.3 x 6 | 1706 | CC-BY | Electronics, Photo, Picture
+- Cardboard box | `models/miscellaneous/cardboard-box.glb` | 55 x 35 x 30 | 136 | CC-BY | 
+- Cat tree | `models/miscellaneous/cat-tree.glb` | 65 x 48.8 x 89.6 | 2118 | CC-BY | SCPTS, SNPS, Animal
+- CCTV | `models/miscellaneous/cctv.glb` | 14 x 14 x 11.7 | 550 | CC-BY | Surveillance, Camera, Electronics, Security
+- Ceiling fan | `models/miscellaneous/ceiling-fan.glb` | 91.3 x 79.8 x 39.2 | 16304 | CC-0 | Blend Swap
+- Ceiling fan | `models/miscellaneous/ceiling-fan-2.glb` | 107.8 x 102.85 x 39 | 8050 | Free Art | 
+- Chimney | `models/miscellaneous/chimney.glb` | 67.3 x 67.3 x 118.1 | 100 | CC-BY | 
+- Cinder block | `models/miscellaneous/cinder-block.glb` | 50 x 19.5 x 20 | 644 | CC-BY | SCPTS, SNPS
+- Clock | `models/miscellaneous/clock.glb` | 33.4 x 1.9 x 33.4 | 5574 | Free Art | Appliance, Decoration
+- Clock | `models/miscellaneous/clock-2.glb` | 30 x 3 x 30 | 343 | Free Art | Adjustable
+- Clothes hanger | `models/miscellaneous/clothes-hanger.glb` | 43 x 1.3 x 21.5 | 2688 | CC-BY | 
+- Clothes horse | `models/miscellaneous/clothes-horse.glb` | 65 x 95 x 87 | 4728 | CC-BY | Washer, Dryer, Clothes, Laundry
+- Comics book | `models/miscellaneous/comics-book.glb` | 21.442 x 29.8 x 0.7 | 380 | Free Art / CC-BY | Book, Decoration
+- Concave corner cornice | `models/miscellaneous/concave-corner-cornice.glb` | 10 x 10 x 10 | 120 | Free Art / CC-BY | 
+- Cone | `models/miscellaneous/cone.glb` | 37.9 x 37.9 x 70 | 704 | CC-BY | SCPTS, SNPS
+- Container | `models/miscellaneous/container.glb` | 13.3 x 9.1 x 31 | 889 | Free Art | 
+- Cornice | `models/miscellaneous/cornice.glb` | 100 x 10 x 10 | 120 | Free Art / CC-BY | 
+- Crate | `models/miscellaneous/crate.glb` | 60 x 58.9 x 59.4 | 864 | CC-0 | Blend Swap, Storage, Box
+- Crate | `models/miscellaneous/crate-2.glb` | 59.1 x 39.8 x 19.7 | 68 | Free Art | Storage
+- Cuckoo clock | `models/miscellaneous/cuckoo-clock.glb` | 26.6 x 17.7 x 73.8 | 40432 | CC-0 | Blend Swap, Decoration
+- Curtain | `models/miscellaneous/curtain.glb` | 67 x 23 x 225 | 684 | Free Art | Window
+- Curtain | `models/miscellaneous/curtain-2.glb` | 130 x 5 x 225 | 2896 | CC-BY | 
+- Curtain rod | `models/miscellaneous/curtain-rod.glb` | 150 x 16.5 x 7.7 | 886 | Free Art | Window
+- Cutting pliers | `models/miscellaneous/cutting-pliers.glb` | 60 x 17.5 x 3 | 1004 | CC-BY | SCPTS, SNPS, Tool
+- Dart game | `models/miscellaneous/dart-game.glb` | 45.3 x 16.3 x 45.3 | 1268 | CC-BY | 
+- Doormat | `models/miscellaneous/doormat.glb` | 60 x 30 x 1.1 | 90 | CC-BY | 
+- Drill | `models/miscellaneous/drill.glb` | 6.9 x 27 x 25.9 | 1040 | CC-BY | SCPTS, SNPS, Tool
+- Electric outlet | `models/miscellaneous/electric-outlet.glb` | 7.1 x 0.5 x 11.2 | 162 | Free Art | Socket, Plug, Electrical, Electricity
+- Electric outlet 2 | `models/miscellaneous/electric-outlet-2.glb` | 7.1 x 0.5 x 11.2 | 201 | Free Art | Socket, Plug, Electrical, Electricity
+- Electric water heater | `models/miscellaneous/electric-water-heater.glb` | 45.6 x 45.9 x 100.8 | 4796 | CC-BY | Appliance, Hot, Storage
+- Electric water heater | `models/miscellaneous/electric-water-heater-2.glb` | 45.6 x 45.9 x 61.9 | 1730 | CC-BY | Appliance, Hot, Storage
+- Electric wheelchair | `models/miscellaneous/electric-wheelchair.glb` | 55.4 x 88.6 x 91.4 | 7382 | CC-BY | PWD, Disabled, Seat, Handicapped
+- Electric wire 1m | `models/miscellaneous/electric-wire-1m.glb` | 100.135 x 0.3 x 0.3 | 310 | CC-BY | SCPTS, SNPS, Electricity, Adjustable
+- Emergency sign | `models/miscellaneous/emergency-sign.glb` | 30 x 3.5 x 9 | 782 | CC-0 | Blend Swap, Fire
+- Extinguisher | `models/miscellaneous/extinguisher.glb` | 31.1 x 18 x 62.3 | 10868 | CC-0 | Blend Swap, Fire
+- Extinguisher | `models/miscellaneous/extinguisher-2.glb` | 35.5 x 20.7 x 60 | 5504 | Free Art | Fire
+- Fan | `models/miscellaneous/fan.glb` | 20 x 33 x 20 | 484 | Free Art / CC-BY | OKH, Vent | doorOrWindow
+- Fence | `models/miscellaneous/fence.glb` | 179.6 x 5.84 x 104.9 | 19368 | CC-0 | Blend Swap, Railing
+- Fitness tower | `models/miscellaneous/fitness-tower.glb` | 222.8 x 173.9 x 208 | 20672 | CC-BY | Blend Swap, Sport
+- Flipper | `models/miscellaneous/flipper.glb` | 72 x 132.6 x 184.8 | 988 | CC-BY | Game
+- Folded newspaper | `models/miscellaneous/folded-newspaper.glb` | 29.3 x 20.2 x 2.07 | 1136 | CC-BY | SCPTS, SNPS, Decoration
+- Folding armchair | `models/miscellaneous/folding-armchair.glb` | 59.2 x 60.6 x 90.7 | 984 | CC-BY | Cinema, Seat, Adjustable
+- Football table | `models/miscellaneous/football-table.glb` | 150.3 x 124.6 x 100.9 | 39254 | CC-0 | Blend Swap, Game
+- Frame Antelope Canyon | `models/miscellaneous/frame-antelope-canyon.glb` | 50.1 x 1.6 x 88 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Butterfly | `models/miscellaneous/frame-butterfly.glb` | 48.7 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Chambord | `models/miscellaneous/frame-chambord.glb` | 14.5 x 14.5 x 19.6 | 60 | CC-BY | Photo, Picture, Decoration
+- Frame Colored Fountain | `models/miscellaneous/frame-colored-fountain.glb` | 73.5 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Eiffel Tower | `models/miscellaneous/frame-eiffel-tower.glb` | 67 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Etretat | `models/miscellaneous/frame-etretat.glb` | 67 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Hai Van Pass | `models/miscellaneous/frame-hai-van-pass.glb` | 77.2 x 1.5 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Horse Shoe Bend | `models/miscellaneous/frame-horse-shoe-bend.glb` | 61.2 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Hôi An | `models/miscellaneous/frame-hoi-an.glb` | 14.5 x 14.5 x 19.9 | 258 | CC-BY | Photo, Picture, Decoration
+- Frame Inari | `models/miscellaneous/frame-inari.glb` | 48 x 1.6 x 67.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Lake Moraine | `models/miscellaneous/frame-lake-moraine.glb` | 73.5 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame momiji photos | `models/miscellaneous/frame-momiji-photos.glb` | 25.4 x 3 x 52.5 | 88 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Mont Blanc | `models/miscellaneous/frame-mont-blanc.glb` | 94.5 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Niagara Falls | `models/miscellaneous/frame-niagara-falls.glb` | 80.9 x 1.6 x 47.9 | 470 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Norway photos | `models/miscellaneous/frame-norway-photos.glb` | 25.4 x 3 x 52.5 | 88 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Squirrel | `models/miscellaneous/frame-squirrel.glb` | 48.7 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Statue Of Liberty | `models/miscellaneous/frame-statue-of-liberty.glb` | 50.1 x 1.6 x 88 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame summer photos | `models/miscellaneous/frame-summer-photos.glb` | 52.5 x 3 x 25.4 | 88 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Tiger | `models/miscellaneous/frame-tiger.glb` | 62.8 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Toronto Ontario Place | `models/miscellaneous/frame-toronto-ontario-place.glb` | 61.1 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Towers | `models/miscellaneous/frame-towers.glb` | 52.5 x 3 x 25.4 | 88 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Tucan | `models/miscellaneous/frame-tucan.glb` | 48.7 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Vatican Museum | `models/miscellaneous/frame-vatican-museum.glb` | 61.2 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Venice | `models/miscellaneous/frame-venice.glb` | 73.5 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Water Lily | `models/miscellaneous/frame-water-lily.glb` | 67 x 1.6 x 47.9 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- Frame Yosemite | `models/miscellaneous/frame-yosemite.glb` | 73.5 x 1.6 x 47.8 | 208 | Free Art / CC-BY | Photo, Picture, Decoration
+- French telephone plug | `models/miscellaneous/french-telephone-plug.glb` | 8 x 1 x 8 | 72 | Free Art | Socket, Outlet
+- Furnace | `models/miscellaneous/furnace.glb` | 66.6 x 97.7 x 125.6 | 2118 | CC-BY | Heating, Radiator
+- Gaz water heater | `models/miscellaneous/gaz-water-heater.glb` | 40.5 x 34.5 x 67.6 | 1456 | CC-BY | Appliance, Hot, Storage
+- Gift | `models/miscellaneous/gift.glb` | 23.2 x 18.1 x 25.1 | 19544 | CC-BY | Blend Swap, Decoration
+- Glass blocks | `models/miscellaneous/glass-blocks.glb` | 21 x 5 x 188 | 432 | Free Art | 
+- Glasses | `models/miscellaneous/glasses.glb` | 15 x 14.4 x 2.8 | 10236 | CC-BY | 
+- Grab bar | `models/miscellaneous/grab-bar.glb` | 57.63 x 11 x 7.5 | 672 | Free Art / CC-BY | PWD, Handicapped, Disabled
+- Grinder | `models/miscellaneous/grinder.glb` | 31.1 x 51.3 x 12.6 | 2234 | CC-BY | SCPTS, SNPS, Tool
+- Hammer | `models/miscellaneous/hammer.glb` | 9.2 x 25 x 2.6 | 444 | Free Art | Tool
+- Hammer | `models/miscellaneous/hammer-2.glb` | 34.6 x 12.9 x 3.3 | 328 | CC-BY | SCPTS, SNPS, Tool
+- Handrail | `models/miscellaneous/handrail.glb` | 200 x 11.7 x 85.2 | 11364 | Free Art | Railing
+- Handrail | `models/miscellaneous/handrail-2.glb` | 94 x 3 x 87.8 | 356 | Free Art / CC-BY | OKH, Railing
+- Hashtray | `models/miscellaneous/hashtray.glb` | 12 x 12 x 3.4 | 232 | CC-BY | SCPTS, SNPS
+- Hat and coat stand | `models/miscellaneous/hat-and-coat-stand.glb` | 79.4 x 79.3 x 184.8 | 29888 | Free Art | 
+- Hat and coat stand | `models/miscellaneous/hat-and-coat-stand-2.glb` | 46 x 46 x 161.8 | 9534 | Free Art | 
+- Headphones | `models/miscellaneous/headphones.glb` | 18.9 x 20 x 8.2 | 7640 | CC-0 | Blend Swap, Electronics, Music, Stereo, HiFi
+- Horizontal frame | `models/miscellaneous/horizontal-frame.glb` | 155 x 10 x 130 | 60 | Free Art / CC-BY | OKH, Painting, Art, Decoration
+- Indoor bike | `models/miscellaneous/indoor-bike.glb` | 71.8 x 101.2 x 131.3 | 4054 | CC-BY | Sport, Fitness
+- Intercom | `models/miscellaneous/intercom.glb` | 9.8 x 5.4 x 36.4 | 2076 | CC-BY | Appliance, Security
+- Intercom with screen | `models/miscellaneous/intercom-with-screen.glb` | 19 x 6.2 x 36 | 2162 | CC-BY | Appliance, Security
+- Iron railing | `models/miscellaneous/iron-railing.glb` | 112 x 13.6 x 70 | 280 | CC-BY | Balcony
+- Iron railing | `models/miscellaneous/iron-railing-2.glb` | 165 x 11 x 80 | 8080 | CC-BY | Haussmann, Balcony
+- Iron railing | `models/miscellaneous/iron-railing-3.glb` | 135 x 11 x 70 | 3196 | CC-BY | Haussmann, Balcony
+- Iron railing | `models/miscellaneous/iron-railing-4.glb` | 113 x 13.4 x 70 | 1864 | CC-BY | Haussmann, Balcony
+- Keys | `models/miscellaneous/keys.glb` | 11.5 x 11.4 x 2.9 | 1836 | CC-BY | 
+- Ladder | `models/miscellaneous/ladder.glb` | 56 x 86.6 x 283.2 | 332 | Free Art / CC-BY | OKH
+- Ladder | `models/miscellaneous/ladder-2.glb` | 44 x 85 x 225 | 464 | Free Art / CC-BY | OKH
+- Light switch | `models/miscellaneous/light-switch.glb` | 7.1 x 2 x 11.2 | 110 | Free Art | Electrical, Electricity
+- Litter | `models/miscellaneous/litter.glb` | 28.9 x 50.2 x 42.9 | 3460 | CC-BY | SCPTS, SNPS, Animal, Cat
+- Locked locker | `models/miscellaneous/locked-locker.glb` | 20 x 22 x 40 | 6816 | CC-0 | Blend Swap
+- Magazine | `models/miscellaneous/magazine.glb` | 21 x 29.7 x 0.3 | 42 | Free Art / CC-BY | Book, Decoration
+- Magazine | `models/miscellaneous/magazine-2.glb` | 20 x 28 x 0.61 | 356 | CC-BY | SCPTS, SNPS, Decoration
+- Magazines pile | `models/miscellaneous/magazines-pile.glb` | 27.2537 x 33.7254 x 1.2 | 168 | Free Art / CC-BY | Book, Decoration
+- Magazines pile | `models/miscellaneous/magazines-pile-2.glb` | 21.5 x 28.6 x 3.4 | 1434 | CC-BY | SCPTS, SNPS, Decoration
+- Metal beam | `models/miscellaneous/metal-beam.glb` | 200 x 20 x 20 | 108 | Free Art / CC-BY | 
+- Mini stereo | `models/miscellaneous/mini-stereo.glb` | 48.9 x 21 x 21 | 1332 | CC-BY | Electronics, Music, Radio, Speaker, HiFi
+- Mirror | `models/miscellaneous/mirror.glb` | 40 x 0.5 x 40 | 12 | Free Art / CC-BY | 
+- Mobile phone | `models/miscellaneous/mobile-phone.glb` | 4.9 x 11 x 1.3 | 11630 | CC-BY | Blend Swap, Electronics, Telephone
+- Mower | `models/miscellaneous/mower.glb` | 51 x 96.5 x 104.2 | 3718 | CC-BY | Grass, Garden, Lawn
+- MP3 base | `models/miscellaneous/mp3-base.glb` | 26.3 x 16.3 x 13.5 | 1245 | CC-BY | Electronics, Music, Radio, Stereo, Speaker
+- MP3 station | `models/miscellaneous/mp3-station.glb` | 39.8 x 9.8 x 12.1 | 10272 | CC-BY | Blend Swap, Electronics, Music, Radio, Stereo, Speaker
+- Newspaper | `models/miscellaneous/newspaper.glb` | 26.8 x 24.1 x 2 | 120 | CC-BY | Book, Decoration
+- Newspapers pile | `models/miscellaneous/newspapers-pile.glb` | 30.1 x 23.6 x 7.7 | 4544 | CC-BY | SCPTS, SNPS, Decoration
+- Number lock | `models/miscellaneous/number-lock.glb` | 10 x 0.45 x 10.2 | 15338 | CC-0 | Blend Swap, Security
+- Open cardboard box | `models/miscellaneous/open-cardboard-box.glb` | 81.5 x 62.5 x 43.7 | 130 | CC-BY | 
+- Opened comics book | `models/miscellaneous/opened-comics-book.glb` | 42.4 x 29.8 x 2.55 | 542 | Free Art / CC-BY | Book, Decoration
+- Opened magazine | `models/miscellaneous/opened-magazine.glb` | 39.3 x 28.2 x 2.8 | 308 | CC-BY | SCPTS, SNPS, Decoration
+- Opened newspaper | `models/miscellaneous/opened-newspaper.glb` | 58.3 x 40.2 x 0.92 | 472 | CC-BY | SCPTS, SNPS, Decoration
+- Oval mirror | `models/miscellaneous/oval-mirror.glb` | 55 x 1 x 105 | 576 | Free Art / CC-BY | 
+- Pallet | `models/miscellaneous/pallet.glb` | 120 x 120.4 x 12 | 572 | CC-0 | Blend Swap
+- Picture | `models/miscellaneous/picture.glb` | 133.97 x 9.49 x 81.46 | 1370 | Free Art | Photo, Decoration
+- Picture mule | `models/miscellaneous/picture-mule.glb` | 32 x 0.4 x 21.2 | 541 | Free Art | Frame, Decoration
+- Picture portrait | `models/miscellaneous/picture-portrait.glb` | 21.3 x 0.6 x 30 | 127 | Free Art | Frame, Decoration
+- Picture portrait | `models/miscellaneous/picture-portrait-2.glb` | 33.2 x 0.2 x 33.1 | 1548 | Free Art | Frame, Decoration
+- Picture portrait | `models/miscellaneous/picture-portrait-3.glb` | 26.6 x 0.4 x 35 | 899 | Free Art | Frame, Decoration
+- Picture Ying | `models/miscellaneous/picture-ying.glb` | 37 x 0.5 x 42.9 | 301 | Free Art | Frame, Decoration
+- Plastic storage box | `models/miscellaneous/plastic-storage-box.glb` | 58 x 41 x 19.5 | 437 | Free Art / CC-BY | OKH
+- Plug | `models/miscellaneous/plug.glb` | 8 x 1.6 x 8 | 448 | Free Art | Socket, Outlet, Electrical, Electricity
+- Polygonal roof | `models/miscellaneous/polygonal-roof.glb` | 501 x 150 x 150 | 8 | Free Art | 
+- Pool table | `models/miscellaneous/pool-table.glb` | 256 x 139.2 x 82.3 | 57184 | CC-0 | Blend Swap, Billiard, Game
+- Punching ball | `models/miscellaneous/punching-ball.glb` | 45.9 x 45.9 x 152.8 | 3064 | CC-BY | Sport
+- PWD ramp | `models/miscellaneous/pwd-ramp.glb` | 75.6 x 118.7 x 19.5 | 120 | Free Art / CC-BY | Handicapped, Disabled
+- PWD symbol | `models/miscellaneous/pwd-symbol.glb` | 149 x 149 x 0.1 | 2478 | Free Art / CC-BY | Handicapped, Disabled
+- Rabbit cage | `models/miscellaneous/rabbit-cage.glb` | 102.5 x 57.6 x 46.1 | 10108 | CC-BY | SCPTS, SNPS, Animal
+- Radiator | `models/miscellaneous/radiator.glb` | 216.3 x 14.3 x 83.4 | 5196 | CC-0 | Blend Swap, Heating
+- Radiator | `models/miscellaneous/radiator-2.glb` | 132.6 x 41.4 x 45.66 | 6638 | CC-0 | Blend Swap, Heating
+- Radiator | `models/miscellaneous/radiator-3.glb` | 140.3 x 24.7 x 73.1 | 17129 | CC-0 | Blend Swap, Heating
+- Radiator | `models/miscellaneous/radiator-4.glb` | 55.4 x 20.7 x 64.3 | 27963 | CC-0 | Blend Swap, Heating
+- Radiator | `models/miscellaneous/radiator-5.glb` | 50.4 x 11.6 x 60 | 18636 | CC-BY | Blend Swap, Heating
+- Radiator | `models/miscellaneous/radiator-6.glb` | 68.3 x 19 x 91 | 8708 | Free Art | Heating
+- Radio | `models/miscellaneous/radio.glb` | 30.7 x 8.4 x 26.3 | 44592 | CC-BY | Blend Swap, Electronics, Music
+- Railing | `models/miscellaneous/railing.glb` | 162.7 x 11.3 x 62 | 504 | Free Art | Balcony
+- Railing | `models/miscellaneous/railing-2.glb` | 140 x 6 x 107.8 | 832 | Free Art | 
+- Railing glass | `models/miscellaneous/railing-glass.glb` | 155 x 5 x 130 | 68 | Free Art / CC-BY | OKH, Balcony
+- Rectangular mirror | `models/miscellaneous/rectangular-mirror.glb` | 50 x 1 x 70 | 100 | Free Art / CC-BY | 
+- Recycling bin | `models/miscellaneous/recycling-bin.glb` | 36.1 x 27 x 25.4997 | 13760 | CC-BY | Storage
+- Red slate roof | `models/miscellaneous/red-slate-roof.glb` | 200 x 143 x 153 | 5048 | Free Art / CC-BY | 
+- Reflex camera | `models/miscellaneous/reflex-camera.glb` | 12.5 x 14.9 x 9.8 | 1758 | CC-BY | Electronics, Photo, Picture
+- Rigged fan | `models/miscellaneous/rigged-fan.glb` | 32.7 x 20.7 x 32.2 | 49280 | CC-0 | Blend Swap
+- Round chimney | `models/miscellaneous/round-chimney.glb` | 36.6 x 36.5 x 99.7 | 1340 | CC-BY | 
+- Round vent | `models/miscellaneous/round-vent.glb` | 22 x 30 x 24 | 568 | Free Art / CC-BY | OKH, Fan | doorOrWindow
+- Rounded antenna plug | `models/miscellaneous/rounded-antenna-plug.glb` | 8.5 x 0.7 x 8.5 | 934 | CC-BY | Electricity, Socket, TV, Outlet
+- Rounded dimmer switch | `models/miscellaneous/rounded-dimmer-switch.glb` | 8.5 x 1.7 x 8.5 | 698 | CC-BY | Electricity
+- Rounded double switch | `models/miscellaneous/rounded-double-switch.glb` | 8.5 x 1.2 x 8.5 | 910 | CC-BY | Electricity
+- Rounded edges railing | `models/miscellaneous/rounded-edges-railing.glb` | 80 x 9.3 x 62 | 496 | Free Art | Balcony
+- Rounded edges railing | `models/miscellaneous/rounded-edges-railing-2.glb` | 83.7 x 9.7 x 62 | 624 | Free Art | Balcony
+- Rounded RJ45 plug | `models/miscellaneous/rounded-rj45-plug.glb` | 8.5 x 0.7 x 8.5 | 848 | CC-BY | Electricity, Socket, Outlet, Computer
+- Rounded switch | `models/miscellaneous/rounded-switch.glb` | 8.5 x 1.2 x 8.5 | 758 | CC-BY | Electricity
+- Rounded type A plug | `models/miscellaneous/rounded-type-a-plug.glb` | 8.5 x 0.7 x 8.5 | 774 | CC-BY | Electricity, Socket, Outlet
+- Rounded type B plug | `models/miscellaneous/rounded-type-b-plug.glb` | 8.5 x 0.7 x 8.5 | 806 | CC-BY | Electricity, Socket, Outlet
+- Rounded type C plug | `models/miscellaneous/rounded-type-c-plug.glb` | 8.5 x 0.7 x 8.5 | 736 | CC-BY | Electricity, Socket, Outlet
+- Rounded type E plug | `models/miscellaneous/rounded-type-e-plug.glb` | 8.5 x 0.7 x 8.5 | 872 | CC-BY | Electricity, Socket, Outlet
+- Rounded type G plug | `models/miscellaneous/rounded-type-g-plug.glb` | 8.5 x 0.7 x 8.5 | 634 | CC-BY | Electricity, Socket, Outlet
+- Ruffled vase | `models/miscellaneous/ruffled-vase.glb` | 26.7 x 28.7 x 38 | 27096 | Free Art | Decoration
+- Safe on feet | `models/miscellaneous/safe-on-feet.glb` | 46 x 46.1 x 71.7 | 1538 | CC-BY | SCPTS, SNPS, Security, Jewelry, Adjustable
+- Sauna | `models/miscellaneous/sauna.glb` | 120 x 131.6 x 198 | 881 | Free Art / CC-BY | OKH
+- Saw | `models/miscellaneous/saw.glb` | 11.9 x 45 x 1.8 | 3314 | Free Art | Tool
+- Saw | `models/miscellaneous/saw-2.glb` | 61.56 x 17.3 x 2 | 848 | CC-BY | SCPTS, SNPS, Tool
+- Screen | `models/miscellaneous/screen.glb` | 177.99 x 15.8372 x 189 | 672 | CC-BY | Japanese
+- Screwdriver | `models/miscellaneous/screwdriver.glb` | 2.5 x 20 x 2.5 | 1040 | Free Art | Tool
+- Screwdriver | `models/miscellaneous/screwdriver-2.glb` | 25.5 x 3.06 x 3.06 | 254 | CC-BY | SCPTS, SNPS, Tool
+- Semicircle handrail | `models/miscellaneous/semicircle-handrail.glb` | 176.3 x 101.1 x 85.2 | 13324 | Free Art | Railing
+- Sewing machine | `models/miscellaneous/sewing-machine.glb` | 52 x 12 x 44 | 766 | Free Art / CC-BY | OKH, Appliance
+- Shipping container | `models/miscellaneous/shipping-container.glb` | 243 x 606 x 259 | 28960 | CC-0 | Blend Swap, Adjustable
+- Shovel | `models/miscellaneous/shovel.glb` | 22.2 x 99 x 10 | 452 | CC-BY | SCPTS, SNPS, Tool
+- Small step ladder | `models/miscellaneous/small-step-ladder.glb` | 45.5 x 74.5 x 82.7 | 1856 | CC-BY | 
+- Small wrought iron rails | `models/miscellaneous/small-wrought-iron-rails.glb` | 117.9 x 10.6 x 110 | 14994 | Free Art | 
+- Smaller railing | `models/miscellaneous/smaller-railing.glb` | 126 x 11.3 x 62 | 408 | Free Art | Balcony
+- Smoke detector | `models/miscellaneous/smoke-detector.glb` | 10 x 1.8 x 10 | 2114 | CC-BY | 
+- Soccer ball | `models/miscellaneous/soccer-ball.glb` | 22 x 22 x 22 | 8968 | CC-BY | Blend Swap, Game, Sport, Football
+- Speaker | `models/miscellaneous/speaker.glb` | 22.1 x 25.4 x 35.4 | 8874 | CC-0 | Blend Swap, Music, Stereo, HiFi
+- Speaker | `models/miscellaneous/speaker-2.glb` | 22.1 x 25.4 x 55.1 | 9924 | CC-0 | Blend Swap, Music, Stereo, HiFi
+- Speaker | `models/miscellaneous/speaker-3.glb` | 22 x 29.6218 x 91.0023 | 4564 | Free Art | Electronics, Music, Stereo, HiFi
+- Sphere | `models/miscellaneous/sphere.glb` | 100 x 100 x 100 | 1984 | Free Art / CC-BY | 
+- Square antenna plug | `models/miscellaneous/square-antenna-plug.glb` | 8.5 x 0.6 x 8.5 | 900 | CC-BY | Electricity, Socket, TV, Outlet
+- Square dimmer switch | `models/miscellaneous/square-dimmer-switch.glb` | 8.5 x 1.6 x 8.5 | 670 | CC-BY | Electricity
+- Square double switch | `models/miscellaneous/square-double-switch.glb` | 8.5 x 1.1 x 8.5 | 524 | CC-BY | Electricity
+- Square frame | `models/miscellaneous/square-frame.glb` | 100 x 10 x 100 | 60 | Free Art / CC-BY | OKH, Painting, Art, Decoration
+- Square RJ45 plug | `models/miscellaneous/square-rj45-plug.glb` | 8.5 x 0.6 x 8.5 | 770 | CC-BY | Electricity, Socket, Outlet, Computer
+- Square switch | `models/miscellaneous/square-switch.glb` | 8.5 x 1.1 x 8.5 | 426 | CC-BY | Electricity
+- Square type A plug | `models/miscellaneous/square-type-a-plug.glb` | 8.5 x 0.7 x 8.5 | 514 | CC-BY | Electricity, Socket, Outlet
+- Square type B plug | `models/miscellaneous/square-type-b-plug.glb` | 8.5 x 0.7 x 8.5 | 536 | CC-BY | Electricity, Socket, Outlet
+- Square type C plug | `models/miscellaneous/square-type-c-plug.glb` | 8.5 x 0.7 x 8.5 | 462 | CC-BY | Electricity, Socket, Outlet
+- Square type E plug | `models/miscellaneous/square-type-e-plug.glb` | 8.5 x 0.7 x 8.5 | 566 | CC-BY | Electricity, Socket, Outlet
+- Square type G plug | `models/miscellaneous/square-type-g-plug.glb` | 8.5 x 0.6 x 8.5 | 578 | CC-BY | Electricity, Socket, Outlet
+- Step ladder | `models/miscellaneous/step-ladder.glb` | 57.8 x 75.9 x 180 | 1704 | CC-BY | 
+- Stereo amplifier | `models/miscellaneous/stereo-amplifier.glb` | 45.4 x 38.8 x 16.8 | 1596 | CC-BY | Electronics, Music, Stereo, HiFi
+- Stove | `models/miscellaneous/stove.glb` | 60.2 x 56.1 x 117.2 | 1920 | Free Art | Furnace, Heating
+- Stove | `models/miscellaneous/stove-2.glb` | 60.2 x 52.8 x 203.1 | 3968 | Free Art | Furnace, Heating
+- Suitcase | `models/miscellaneous/suitcase.glb` | 99.8 x 31.5 x 72.5 | 6570 | CC-BY | Blend Swap, Luggage
+- Sunglasses | `models/miscellaneous/sunglasses.glb` | 15.1 x 15.7 x 3.5 | 8268 | CC-BY | Blend Swap
+- Surveillance camera | `models/miscellaneous/surveillance-camera.glb` | 22.9 x 39 x 18.3 | 6019 | CC-BY | Blend Swap, Electronics, Security, CCTV, Adjustable
+- Switch | `models/miscellaneous/switch.glb` | 8 x 1.4 x 8 | 48 | Free Art | Electrical, Electricity
+- Switchboard | `models/miscellaneous/switchboard.glb` | 25 x 10.6 x 25 | 928 | Free Art | Electrical, Electricity
+- Table fan | `models/miscellaneous/table-fan.glb` | 27.1 x 21.8 x 40.1 | 35956 | CC-0 | Blend Swap, Appliance
+- Table tennis | `models/miscellaneous/table-tennis.glb` | 274 x 173 x 96 | 12726 | CC-BY | Blend Swap, Game, Sport
+- Table tennis bat | `models/miscellaneous/table-tennis-bat.glb` | 14.7 x 25.4 x 1.3 | 2120 | CC-BY | Blend Swap, Game, Sport
+- Tablet | `models/miscellaneous/tablet.glb` | 17 x 24 x 0.8 | 336 | CC-BY | Electronics, Appliance, iPad, Computer
+- Tape | `models/miscellaneous/tape.glb` | 15.1 x 3.4 x 12.7 | 330 | CC-BY | SCPTS, SNPS
+- Tape measure | `models/miscellaneous/tape-measure.glb` | 14.58 x 1.8 x 5 | 13500 | CC-BY | 
+- Tatami | `models/miscellaneous/tatami.glb` | 100 x 200 x 5.5 | 28 | CC-0 | Blend Swap, Japanese
+- Tatami | `models/miscellaneous/tatami-2.glb` | 100 x 200 x 5.5 | 32 | CC-BY | Japanese
+- Tennis racket | `models/miscellaneous/tennis-racket.glb` | 26 x 68.5 x 2.9 | 12544 | CC-0 | Blend Swap, Sport
+- Thermometer | `models/miscellaneous/thermometer.glb` | 7.7 x 5.9 x 17.1 | 28336 | CC-BY | Blend Swap, Electronics
+- Treadmill | `models/miscellaneous/treadmill.glb` | 88.5 x 195.8 x 152.6 | 19708 | CC-BY | Blend Swap, Sport, Fitness
+- Trunck | `models/miscellaneous/trunck.glb` | 100 x 50.8 x 34.4 | 27610 | CC-BY | Storage
+- Trunk | `models/miscellaneous/trunk.glb` | 118 x 45 x 58 | 156 | Free Art / CC-BY | OKH, Storage
+- Ubuntu clock | `models/miscellaneous/ubuntu-clock.glb` | 38.3 x 7.7 x 38.5 | 3088 | Free Art | Appliance, Decoration
+- Umbrella | `models/miscellaneous/umbrella.glb` | 35.8 x 35.7 x 80 | 23842 | CC-0 | Blend Swap
+- Vase | `models/miscellaneous/vase.glb` | 22.7 x 22.7 x 30 | 1536 | CC-BY | Decoration
+- Vase | `models/miscellaneous/vase-2.glb` | 27.2 x 27.2 x 30 | 11776 | CC-BY | Decoration
+- Vase | `models/miscellaneous/vase-3.glb` | 23.5 x 23.5 x 50.9 | 1560 | CC-BY | Decoration
+- Vase | `models/miscellaneous/vase-4.glb` | 24.4 x 24.4 x 40 | 1968 | CC-BY | Decoration
+- Vase | `models/miscellaneous/vase-5.glb` | 32.6 x 31.2 x 87.4 | 22635 | CC-BY | Flowers, Decoration
+- Venetian blind | `models/miscellaneous/venetian-blind.glb` | 90 x 9 x 60 | 658 | Free Art | Window
+- Vent | `models/miscellaneous/vent.glb` | 21.5 x 2 x 21.5 | 3112 | Free Art | Fan
+- Vertical frame | `models/miscellaneous/vertical-frame.glb` | 127.5 x 7.5 x 155 | 60 | Free Art / CC-BY | OKH, Painting, Art, Decoration
+- Vertical radiator | `models/miscellaneous/vertical-radiator.glb` | 61 x 4.4 x 187 | 728 | Free Art | Heating
+- Vise | `models/miscellaneous/vise.glb` | 12.6 x 20 x 13.3 | 10264 | Free Art | 
+- Walker | `models/miscellaneous/walker.glb` | 66.6 x 44 x 83.4 | 1832 | CC-BY | PWD, Disabled, Handicapped
+- Walker with wheels | `models/miscellaneous/walker-with-wheels.glb` | 60.2 x 72.2 x 93 | 3464 | CC-BY | PWD, Disabled, Handicapped, Seat
+- Wall antenna plug | `models/miscellaneous/wall-antenna-plug.glb` | 8.5 x 0.6 x 8.5 | 864 | CC-BY | Electricity, Socket, Outlet, TV
+- Wall dimmer switch | `models/miscellaneous/wall-dimmer-switch.glb` | 8.5 x 1.7 x 8.5 | 590 | CC-BY | Electricity
+- Wall double socket | `models/miscellaneous/wall-double-socket.glb` | 15.5 x 1 x 7.9 | 1078 | CC-BY | Blend Swap, Outlet, Plug, Electrical, Electricity
+- Wall double switch | `models/miscellaneous/wall-double-switch.glb` | 8.5 x 1.1 x 8.5 | 562 | CC-BY | Electricity
+- Wall handrail | `models/miscellaneous/wall-handrail.glb` | 230 x 9.9 x 9.8 | 290 | Free Art / CC-BY | OKH
+- Wall hanger | `models/miscellaneous/wall-hanger.glb` | 45 x 6.1 x 7.9 | 1196 | CC-BY | 
+- Wall RJ45 plug | `models/miscellaneous/wall-rj45-plug.glb` | 8.5 x 0.6 x 8.5 | 738 | CC-BY | Electricity, Socket, Outlet, Computer
+- Wall socket | `models/miscellaneous/wall-socket.glb` | 7.7 x 0.8 x 7.9 | 728 | CC-BY | Blend Swap, Outlet, Plug, Electrical, Electricity
+- Wall switch | `models/miscellaneous/wall-switch.glb` | 8.5 x 1.1 x 8.5 | 444 | CC-BY | Electricity
+- Wall type A plug | `models/miscellaneous/wall-type-a-plug.glb` | 8.5 x 0.7 x 8.5 | 618 | CC-BY | Electricity, Socket, Outlet
+- Wall type B plug | `models/miscellaneous/wall-type-b-plug.glb` | 8.5 x 0.7 x 8.5 | 650 | CC-BY | Electricity, Socket, Outlet
+- Wall type C plug | `models/miscellaneous/wall-type-c-plug.glb` | 8.5 x 0.7 x 8.5 | 580 | CC-BY | Electricity, Socket, Outlet
+- Wall type E plug | `models/miscellaneous/wall-type-e-plug.glb` | 8.5 x 0.7 x 8.5 | 684 | CC-BY | Electricity, Socket, Outlet
+- Wall type G plug | `models/miscellaneous/wall-type-g-plug.glb` | 8.5 x 0.6 x 8.5 | 644 | CC-BY | Electricity, Socket, Outlet
+- Wheel | `models/miscellaneous/wheel.glb` | 18.1 x 58.6 x 58.6 | 10462 | CC-BY | SCPTS, SNPS, Vehicle, Car
+- Wheelchair | `models/miscellaneous/wheelchair.glb` | 64.4 x 76.9 x 91 | 18501 | CC-BY | Blend Swap, PWD, Disabled, Seat, Handicapped
+- Window blind | `models/miscellaneous/window-blind.glb` | 80 x 8.2 x 94 | 1252 | CC-BY | Venetian
+- Wire coathanger | `models/miscellaneous/wire-coathanger.glb` | 41 x 1.2 x 26.8 | 4888 | CC-BY | Blend Swap, Clothes
+- Wood logs | `models/miscellaneous/wood-logs.glb` | 40.3 x 69.9 x 31.8 | 564 | CC-BY | Fire
+- Workbench | `models/miscellaneous/workbench.glb` | 123.3 x 62.4 x 173.8 | 1944 | CC-BY | Blend Swap, Table
+- Workbench | `models/miscellaneous/workbench-2.glb` | 186 x 85.5 x 80 | 720 | Free Art | Table
+- Wrought iron rails | `models/miscellaneous/wrought-iron-rails.glb` | 186.8 x 10.6 x 110 | 10980 | Free Art | 
+
+## Office (82)
+
+- Angle shelf 160 | `models/office/angle-shelf-160.glb` | 45 x 45 x 160 | 616 | Free Art | Shelves, Bookcase
+- Angle shelf 198 | `models/office/angle-shelf-198.glb` | 45 x 45 x 198 | 692 | Free Art | Shelves, Bookcase
+- Angle shelf 80 | `models/office/angle-shelf-80.glb` | 45 x 45 x 80 | 464 | Free Art | Shelves, Bookcase
+- Apple iBook | `models/office/apple-ibook.glb` | 28.5 x 27.2 x 22.9 | 18257 | CC-BY | Electronics, Computer, Notebook, Laptop, PC, Adjustable
+- Apple iMac 1998 | `models/office/apple-imac-1998.glb` | 42.5 x 50 x 40.1 | 2904 | CC-BY | Electronics, Computer, Desktop, PC
+- Apple iMac 2004 | `models/office/apple-imac-2004.glb` | 44 x 36.2 x 38 | 7224 | CC-BY | Computer, Desktop, PC
+- Armchair | `models/office/armchair.glb` | 59.4 x 62.7 x 105 | 12416 | CC-0 | Blend Swap, Seat
+- Armchair | `models/office/armchair-2.glb` | 97.8 x 82.1 x 88.5 | 5802 | CC-BY | Blend Swap
+- Armchair | `models/office/armchair-3.glb` | 52 x 51 x 87 | 398 | Free Art / CC-BY | OKH, Seat
+- Bookcase | `models/office/bookcase.glb` | 299.5 x 54.5 x 150 | 1098 | CC-BY | Shelves, Bookshelf
+- Bookcase 45x160 | `models/office/bookcase-45x160.glb` | 45 x 48.75 x 160 | 1328 | Free Art | Shelves, Shelf
+- Bookcase 45x198 | `models/office/bookcase-45x198.glb` | 45 x 48.75 x 198 | 2344 | Free Art | Shelves, Shelf
+- Bookcase 45x80 | `models/office/bookcase-45x80.glb` | 45 x 48.75 x 80 | 1328 | Free Art | Shelves, Shelf
+- Bookcase 90x160 | `models/office/bookcase-90x160.glb` | 90 x 48.7456 x 160 | 2344 | Free Art | Shelves, Shelf
+- Bookcase 90x198 | `models/office/bookcase-90x198.glb` | 90 x 48.75 x 198 | 4376 | Free Art | Shelves, Shelf
+- Bookcase 90x80 | `models/office/bookcase-90x80.glb` | 90 x 48.75 x 80 | 2344 | Free Art | Shelves, Shelf
+- Box | `models/office/box.glb` | 212 x 53.5 x 174.9 | 1020 | CC-BY | 
+- Calendar | `models/office/calendar.glb` | 12 x 7.9 x 10.8 | 5024 | CC-0 | Blend Swap
+- Chair | `models/office/chair.glb` | 57.9 x 60.9 x 90.2 | 1068 | Free Art | Seat
+- Chair | `models/office/chair-2.glb` | 48 x 49.5 x 87 | 340 | Free Art / CC-BY | OKH, Seat
+- Chair | `models/office/chair-3.glb` | 64.3 x 64.3 x 91 | 22830 | CC-BY | Seat
+- Chair | `models/office/chair-4.glb` | 63.5 x 63.7 x 100 | 9336 | CC-BY | Seat
+- Chair | `models/office/chair-5.glb` | 53.4 x 51.9 x 88.3 | 35878 | CC-BY | Seat
+- Class seat | `models/office/class-seat.glb` | 62.5 x 67.7 x 80 | 18752 | CC-BY | Blend Swap, Chair, School
+- Computer desk | `models/office/computer-desk.glb` | 117.1 x 60 x 86.7 | 3196 | Free Art | Table
+- Computer desk | `models/office/computer-desk-2.glb` | 136.3 x 93.1 x 144.3 | 2496 | Free Art | Table
+- Corner desk | `models/office/corner-desk.glb` | 199.6 x 167.3 x 140 | 10112 | Free Art | Table
+- Desk | `models/office/desk.glb` | 139.3 x 54.3 x 105.4 | 3013 | CC-0 | Blend Swap, Table
+- Desk | `models/office/desk-2.glb` | 160 x 80 x 72.3 | 10136 | CC-0 | Blend Swap, Table
+- Desk | `models/office/desk-3.glb` | 120.1 x 60.2 x 72 | 17144 | CC-BY | Blend Swap, Table
+- Desk | `models/office/desk-4.glb` | 140.1 x 81.1 x 72 | 140 | CC-BY | Blend Swap, Table
+- Desk | `models/office/desk-5.glb` | 189.2 x 83.4 x 75.1 | 4190 | CC-BY | Blend Swap, Table
+- Desk | `models/office/desk-6.glb` | 163.3 x 69.7 x 124.8 | 648 | Free Art | Table
+- Desk | `models/office/desk-7.glb` | 180 x 163 x 72 | 1040 | Free Art | Table
+- Desk | `models/office/desk-8.glb` | 77.9 x 54.6 x 76.4 | 820 | Free Art | Table
+- Desk | `models/office/desk-9.glb` | 77.9 x 85.9 x 76.4 | 820 | Free Art | Table
+- Desk | `models/office/desk-10.glb` | 120 x 59 x 72.5 | 400 | Free Art | Table
+- Desk | `models/office/desk-11.glb` | 160 x 80 x 72 | 144 | Free Art / CC-BY | OKH, Table
+- Desk | `models/office/desk-12.glb` | 235.1 x 83.8 x 180 | 1316 | CC-BY | Table
+- Desk | `models/office/desk-13.glb` | 160 x 80 x 72 | 64 | Free Art | Table
+- Desk extension | `models/office/desk-extension.glb` | 80 x 80 x 72 | 24 | Free Art | Table
+- Desk table | `models/office/desk-table.glb` | 112 x 60.5 x 74.6 | 7080 | CC-BY | 
+- Drawer unit on casters | `models/office/drawer-unit-on-casters.glb` | 42 x 53.75 x 53.5 | 9488 | Free Art | Cabinet, Filing
+- Dustbin | `models/office/dustbin.glb` | 23.3 x 23.3 x 35 | 3678 | CC-0 | Blend Swap, Trash
+- Filing cabinet | `models/office/filing-cabinet.glb` | 38.6 x 52.6 x 60 | 628 | CC-BY | Drawer
+- Inkjet printer and scanner | `models/office/inkjet-printer-and-scanner.glb` | 44.6 x 33.2 x 18.9 | 738 | CC-BY | Electronics, Computer, PC
+- Invoice | `models/office/invoice.glb` | 21 x 29.7 x 0.49 | 84 | Free Art / CC-BY | 
+- Keyboard | `models/office/keyboard.glb` | 42.5 x 13.9 x 2.1 | 3246 | Free Art | Electronics, Computer
+- Laptop | `models/office/laptop.glb` | 33.9 x 25.3 x 26.6 | 17442 | CC-BY | Blend Swap, Electronics, Computer, Notebook, PC
+- Laptop | `models/office/laptop-2.glb` | 30 x 25.3 x 19.2 | 43722 | Free Art | Electronics, Computer, Notebook, PC
+- Letter tray | `models/office/letter-tray.glb` | 26.9 x 37.8 x 6.5 | 326 | CC-BY | 
+- Monitor LCD | `models/office/monitor-lcd.glb` | 66.4 x 30.7 x 56.8 | 322 | Free Art | Computer, Screen, LED
+- Mouse | `models/office/mouse.glb` | 6 x 10.1 x 2.4 | 574 | Free Art | Electronics, Computer
+- Office chair | `models/office/office-chair.glb` | 62.62 x 59.67 x 87.34 | 1232 | Free Art | Seat
+- Office chair | `models/office/office-chair-2.glb` | 62.88 x 68.8 x 101.5 | 7100 | Free Art | Seat
+- Office chair | `models/office/office-chair-3.glb` | 55.88 x 56.35 x 107 | 3793 | Free Art | Seat
+- PC table | `models/office/pc-table.glb` | 140 x 59.1 x 75.8 | 320 | Free Art | 
+- PC Tower | `models/office/pc-tower.glb` | 12.5 x 23.4 x 25.3 | 876 | Free Art | Electronics, Computer, Desktop
+- Pen | `models/office/pen.glb` | 0.8 x 15 x 0.8 | 192 | Free Art | 
+- Penbox | `models/office/penbox.glb` | 7.3 x 8.3 x 17 | 13876 | CC-BY | 
+- Pencil | `models/office/pencil.glb` | 0.95 x 13.5 x 0.67 | 1186 | CC-BY | 
+- Pencil | `models/office/pencil-2.glb` | 0.8 x 14 x 0.6 | 8912 | CC-BY | 
+- Phone | `models/office/phone.glb` | 19.7 x 21.9 x 7.3 | 1348 | CC-BY | Appliance
+- Photocopier printer | `models/office/photocopier-printer.glb` | 105.8 x 69.5 x 110 | 2080 | Free Art | 
+- Planters desk | `models/office/planters-desk.glb` | 76 x 66 x 160 | 480 | Free Art | Table
+- Ruler | `models/office/ruler.glb` | 31.2 x 3.4 x 0.17 | 8772 | CC-0 | Blend Swap
+- Safe | `models/office/safe.glb` | 50 x 54.7 x 50 | 6708 | CC-BY | Blend Swap
+- School desk | `models/office/school-desk.glb` | 88.5 x 56.1 x 90 | 2512 | Free Art | Table, Class
+- Scissors | `models/office/scissors.glb` | 13.7 x 6.9 x 1.5 | 3172 | CC-0 | Blend Swap
+- Scissors | `models/office/scissors-2.glb` | 4.4 x 12 x 0.6 | 1342 | Free Art | Adjustable
+- Secretary's desk | `models/office/secretary-s-desk.glb` | 106.7 x 79.8 x 150 | 22658 | Free Art | Table
+- Stapler | `models/office/stapler.glb` | 2.9 x 11.6 x 3.5 | 2892 | CC-BY | 
+- Technical table | `models/office/technical-table.glb` | 214.7 x 118.8 x 95 | 1084 | CC-0 | Blend Swap
+- Technical table | `models/office/technical-table-2.glb` | 136.6 x 171.4 x 101.3 | 1014 | CC-0 | Blend Swap
+- Text marker | `models/office/text-marker.glb` | 3.1 x 10.3 x 1.7 | 1112 | CC-0 | Blend Swap
+- Water cooler | `models/office/water-cooler.glb` | 27.4 x 31.8 x 132.2 | 2510 | CC-BY | Appliance
+- White board | `models/office/white-board.glb` | 124.65 x 55.108 x 129 | 2478 | CC-0 | Blend Swap, School, Class
+- Wooden alder table | `models/office/wooden-alder-table.glb` | 161.5 x 94.2 x 75.4 | 3732 | CC-BY | 
+- Wooden desk | `models/office/wooden-desk.glb` | 100.4 x 61.8 x 74.6 | 8384 | CC-BY | Table
+- Wooden table | `models/office/wooden-table.glb` | 160 x 80 x 75.4 | 3460 | CC-BY | 
+- Wooden table | `models/office/wooden-table-2.glb` | 160 x 120 x 75.4 | 3508 | CC-BY | 
+- Wooden teak table | `models/office/wooden-teak-table.glb` | 160 x 120 x 75.4 | 3596 | CC-BY | 
+
+## Staircases (32)
+
+- Bottom winder staircase | `models/staircases/bottom-winder-staircase.glb` | 100 x 330 x 352.2 | 1750 | Free Art / CC-BY | OKH
+- Double winder staircase | `models/staircases/double-winder-staircase.glb` | 100 x 330 x 353.1 | 2674 | Free Art / CC-BY | OKH
+- Escalator | `models/staircases/escalator.glb` | 129.1 x 882.2 x 424.8 | 5448 | CC-BY | 
+- Grand staircase | `models/staircases/grand-staircase.glb` | 507.6 x 288.1 x 400 | 3824 | Free Art | 
+- Half landing staircase | `models/staircases/half-landing-staircase.glb` | 200 x 260 x 349 | 1930 | Free Art / CC-BY | OKH
+- Home lift | `models/staircases/home-lift.glb` | 101.6 x 73.6 x 512 | 1560 | CC-BY | PWD, Disabled, Handicapped, Elevator, Adjustable
+- Outdoor staircase | `models/staircases/outdoor-staircase.glb` | 128 x 282 x 205.5 | 4308 | Free Art | 
+- Quarter landing staircase | `models/staircases/quarter-landing-staircase.glb` | 166 x 300 x 362.8 | 516 | Free Art / CC-BY | OKH
+- Quarter landing staircase | `models/staircases/quarter-landing-staircase-2.glb` | 225 x 228.3 x 347.8 | 3310 | Free Art / CC-BY | OKH
+- Quarter slope | `models/staircases/quarter-slope.glb` | 800 x 800 x 151 | 660 | Free Art / CC-BY | 
+- Rail | `models/staircases/rail.glb` | 329.8 x 6 x 234.5 | 84 | Free Art / CC-BY | OKH, Railing
+- Semicircular staircase | `models/staircases/semicircular-staircase.glb` | 600 x 301 x 355 | 2131 | Free Art / CC-BY | OKH
+- Spiral staircase | `models/staircases/spiral-staircase.glb` | 153.9 x 152.4 x 356.2 | 14656 | CC-0 | Blend Swap
+- Spiral staircase | `models/staircases/spiral-staircase-2.glb` | 148.4 x 133.1 x 271 | 544 | Free Art | 
+- Spiral staircase | `models/staircases/spiral-staircase-3.glb` | 201.3 x 216.4 x 356.5 | 1976 | Free Art | 
+- Spiral staircase | `models/staircases/spiral-staircase-4.glb` | 230 x 230 x 353.4 | 1792 | Free Art / CC-BY | OKH
+- Spiral staircase | `models/staircases/spiral-staircase-5.glb` | 200 x 200 x 358.1 | 2432 | Free Art / CC-BY | OKH
+- Square spiral staircase | `models/staircases/square-spiral-staircase.glb` | 200 x 100 x 355.6 | 521 | Free Art / CC-BY | OKH
+- Stair lift | `models/staircases/stair-lift.glb` | 59.8 x 54.4 x 83.9 | 2408 | CC-BY | PWD, Disabled, Handicapped, Seat, Adjustable, Seat
+- Stair lift rail | `models/staircases/stair-lift-rail.glb` | 539.9 x 11.4 x 20.4 | 132 | CC-BY | PWD, Disabled, Handicapped
+- Staircase | `models/staircases/staircase.glb` | 224.4 x 343.3 x 362 | 27335 | Free Art | 
+- Staircase curved at top | `models/staircases/staircase-curved-at-top.glb` | 200 x 401 x 358.6 | 780 | Free Art / CC-BY | OKH
+- Staircase ladder | `models/staircases/staircase-ladder.glb` | 58 x 114 x 262 | 212 | Free Art / CC-BY | OKH
+- Staircase samba | `models/staircases/staircase-samba.glb` | 85 x 150 x 262 | 946 | Free Art / CC-BY | OKH
+- Staircase with open stringer | `models/staircases/staircase-with-open-stringer.glb` | 80 x 334.3 x 350.2 | 916 | Free Art / CC-BY | OKH
+- Steep staircase | `models/staircases/steep-staircase.glb` | 94.4 x 167.1 x 356.7 | 656 | Free Art / CC-BY | OKH
+- Straight staircase | `models/staircases/straight-staircase.glb` | 90 x 341.7 x 349.8 | 572 | Free Art / CC-BY | OKH
+- Straight staircase | `models/staircases/straight-staircase-2.glb` | 90 x 307.8 x 355.9 | 280 | Free Art / CC-BY | OKH
+- Top winder staircase | `models/staircases/top-winder-staircase.glb` | 100 x 330 x 347.4 | 1834 | Free Art / CC-BY | OKH
+- Triple winder staircase | `models/staircases/triple-winder-staircase.glb` | 225 x 225 x 341.4 | 1070 | Free Art / CC-BY | OKH
+- Triple winder staircase | `models/staircases/triple-winder-staircase-2.glb` | 338 x 176 x 342.5 | 1602 | Free Art / CC-BY | OKH
+- Winder staircase | `models/staircases/winder-staircase.glb` | 179 x 254 x 358.8 | 512 | Free Art / CC-BY | OKH
+
+## Vehicles (45)
+
+- 4x4 | `models/vehicles/4x4.glb` | 186.4 x 381.6 x 194.3 | 6313 | CC-BY | SCPTS, SNPS, Car
+- Bicycle | `models/vehicles/bicycle.glb` | 46 x 149.2 x 84.3 | 3976 | CC-BY | SCPTS, SNPS, Bike
+- Bike | `models/vehicles/bike.glb` | 40.7 x 116.3 x 76.5 | 15120 | CC-BY | Blend Swap, Children, Bicycle
+- Bike | `models/vehicles/bike-2.glb` | 54.5 x 159.1 x 94.2 | 4516 | Free Art | Bicycle
+- Bus | `models/vehicles/bus.glb` | 279.5 x 1404.3 x 366.7 | 4206 | CC-BY | SCPTS, SNPS, Car
+- Caravan | `models/vehicles/caravan.glb` | 211.9 x 547 x 236.3 | 7074 | CC-BY | SCPTS, SNPS, Car
+- Chevrolet | `models/vehicles/chevrolet.glb` | 210.15 x 445.7 x 121.1 | 2870 | CC-BY | SCPTS, SNPS, Car
+- City bus | `models/vehicles/city-bus.glb` | 303.1 x 1219.2 x 302 | 11104 | CC-BY | 
+- City car | `models/vehicles/city-car.glb` | 184.4 x 393.9 x 141.3 | 4130 | CC-BY | SCPTS, SNPS, Car
+- Concept Sedan 01 | `models/vehicles/concept-sedan-01.glb` | 184.9 x 455.9 x 155 | 26356 | CC-BY | Car
+- Concept Sedan 01 | `models/vehicles/concept-sedan-01-2.glb` | 191.1 x 471.1 x 155 | 25428 | CC-BY | Car
+- Concept Sedan 02 | `models/vehicles/concept-sedan-02.glb` | 210.7 x 439.8 x 150 | 124188 | CC-BY | Car
+- Concept Sedan 02 Sport | `models/vehicles/concept-sedan-02-sport.glb` | 210.7 x 424.9 x 150 | 120284 | CC-BY | Car
+- Convertible | `models/vehicles/convertible.glb` | 210.4 x 459.2 x 141.2 | 4288 | CC-BY | SCPTS, SNPS, Car
+- Ford Focus | `models/vehicles/ford-focus.glb` | 204.5 x 435.8 x 155.1 | 65969 | CC-BY | Blend Swap, Car
+- Fork lift | `models/vehicles/fork-lift.glb` | 351.4 x 130.1 x 215.7 | 2828 | CC-0 | Blend Swap
+- Locomotive | `models/vehicles/locomotive.glb` | 2247.3 x 292.2 x 647.2 | 10076 | CC-BY | SCPTS, SNPS, Rail, Train
+- Minivan | `models/vehicles/minivan.glb` | 212.7 x 467.2 x 179 | 4842 | CC-BY | SCPTS, SNPS, Car
+- Peugeot 103 | `models/vehicles/peugeot-103.glb` | 56.7 x 170 x 96.5 | 9498 | Free Art | 
+- Peugeot 308 CC | `models/vehicles/peugeot-308-cc.glb` | 210 x 444 x 138.9 | 3298 | CC-BY | Car
+- Pickup | `models/vehicles/pickup.glb` | 215.2 x 524.3 x 180.8 | 5618 | CC-BY | SCPTS, SNPS, Car
+- Renault Kangoo | `models/vehicles/renault-kangoo.glb` | 203.4 x 403.4 x 177 | 9670 | CC-BY | SCPTS, SNPS, Car
+- Renault Scenic | `models/vehicles/renault-scenic.glb` | 212.7 x 426.2 x 196.2 | 3654 | CC-BY | Car
+- Scooter | `models/vehicles/scooter.glb` | 98.7 x 175 x 125.8 | 35304 | CC-BY | 
+- Scooter | `models/vehicles/scooter-2.glb` | 34 x 86.4 x 88 | 4372 | CC-BY | Bicycle, Bike
+- Scooter | `models/vehicles/scooter-3.glb` | 76.4 x 173.1 x 120.8 | 2413 | CC-BY | SCPTS, SNPS
+- Seat Leon | `models/vehicles/seat-leon.glb` | 192.4 x 419.5 x 146 | 12224 | CC-BY | Car
+- Skateboard | `models/vehicles/skateboard.glb` | 20 x 80.2 x 10.4 | 3456 | CC-BY | 
+- Small car | `models/vehicles/small-car.glb` | 170.8 x 274.2 x 154.6 | 5058 | CC-BY | SCPTS, SNPS, Car
+- Smart car | `models/vehicles/smart-car.glb` | 170.8 x 252.8 x 154.6 | 3730 | CC-BY | SCPTS, SNPS
+- Sports car | `models/vehicles/sports-car.glb` | 210.2 x 447.8 x 128 | 4040 | CC-BY | SCPTS, SNPS, Car
+- Station wagon | `models/vehicles/station-wagon.glb` | 200.4 x 457.3 x 155.4 | 7180 | CC-BY | SCPTS, SNPS, Car
+- Stroller | `models/vehicles/stroller.glb` | 48 x 81.2 x 99.2 | 9056 | CC-BY | Baby, Children
+- SUV | `models/vehicles/suv.glb` | 209.1 x 463.1 x 162.7 | 3142 | CC-BY | SCPTS, SNPS, Car
+- SUV | `models/vehicles/suv-2.glb` | 209.2 x 427.2 x 176.2 | 5934 | CC-BY | SCPTS, SNPS, Car
+- Trailer | `models/vehicles/trailer.glb` | 180.2 x 313.4 x 102.4 | 5280 | CC-BY | SCPTS, SNPS, Car
+- Tramway | `models/vehicles/tramway.glb` | 4223.4 x 244.8 x 481.6 | 21316 | CC-BY | SCPTS, SNPS, Rail, Train
+- Tricycle | `models/vehicles/tricycle.glb` | 37.4 x 60 x 43.4 | 7428 | CC-BY | Children
+- Truck | `models/vehicles/truck.glb` | 287.2 x 2104.9 x 403 | 112271 | CC-0 | Blend Swap, Peterbilt
+- Truck | `models/vehicles/truck-2.glb` | 305.8 x 1653.6 x 400.5 | 5516 | CC-BY | Blend Swap
+- Truck | `models/vehicles/truck-3.glb` | 271.8 x 630 x 340 | 10224 | CC-BY | Car
+- Van | `models/vehicles/van.glb` | 240.5 x 595.8 x 256.5 | 3115 | CC-BY | SCPTS, SNPS, Car, Truck
+- VW new beetle | `models/vehicles/vw-new-beetle.glb` | 193.6 x 409.1 x 154.5 | 34567 | CC-BY | Car
+- Wagon | `models/vehicles/wagon.glb` | 2315.5 x 292 x 412.4 | 17802 | CC-BY | SCPTS, SNPS, Rail, Train
+- Yamaha YZR R6 | `models/vehicles/yamaha-yzr-r6.glb` | 79.6 x 203.1 x 114.8 | 4360 | CC-BY | Motorbike, Motorcycle
+
+# Textures (tileable, for floors/walls/surfaces)
+
+Columns: name | file | tile W x H cm
+
+## Fabric (31)
+
+- Beige fabric | `textures/fabric/beige-fabric.jpg` | 85 x 85
+- Beige fabric | `textures/fabric/beige-fabric-2.jpg` | 40 x 40
+- Beige lines | `textures/fabric/beige-lines.jpg` | 100 x 100
+- Beige pattern | `textures/fabric/beige-pattern.png` | 45 x 45
+- Blue and green plaid | `textures/fabric/blue-and-green-plaid.png` | 100 x 100
+- Blue fibres | `textures/fabric/blue-fibres.jpg` | 20 x 20
+- Blue jean | `textures/fabric/blue-jean.jpg` | 100 x 100
+- Blue lines | `textures/fabric/blue-lines.png` | 240 x 240
+- Brown fibers | `textures/fabric/brown-fibers.jpg` | 50 x 50
+- Brown lines | `textures/fabric/brown-lines.png` | 240 x 240
+- Claret red velvet | `textures/fabric/claret-red-velvet.jpg` | 100 x 100
+- Classic red squares | `textures/fabric/classic-red-squares.jpg` | 50 x 50
+- Curtains | `textures/fabric/curtains.png` | 20 x 20
+- Flowers and yellow | `textures/fabric/flowers-and-yellow.png` | 30 x 30
+- Green fabric | `textures/fabric/green-fabric.jpg` | 100 x 100
+- Green lines | `textures/fabric/green-lines.png` | 240 x 240
+- Irregular circles | `textures/fabric/irregular-circles.png` | 50 x 50
+- Knit | `textures/fabric/knit.jpg` | 2 x 2
+- Light moss yellow | `textures/fabric/light-moss-yellow.jpg` | 100 x 100
+- Orange fabric | `textures/fabric/orange-fabric.jpg` | 100 x 100
+- Orange napkin | `textures/fabric/orange-napkin.png` | 80 x 80
+- Orange pattern | `textures/fabric/orange-pattern.png` | 40 x 40
+- Pansy purple velvet | `textures/fabric/pansy-purple-velvet.jpg` | 100 x 100
+- Peacock blue velvet | `textures/fabric/peacock-blue-velvet.jpg` | 100 x 100
+- Peacock velvet | `textures/fabric/peacock-velvet.jpg` | 50 x 50
+- Pink squares | `textures/fabric/pink-squares.jpg` | 20 x 20
+- Red and black plaid | `textures/fabric/red-and-black-plaid.png` | 100 x 100
+- Square shapes | `textures/fabric/square-shapes.png` | 100 x 100
+- Teira blue velvet | `textures/fabric/teira-blue-velvet.jpg` | 100 x 100
+- Yellow and black plaid | `textures/fabric/yellow-and-black-plaid.png` | 100 x 100
+- Yellow and gray squares | `textures/fabric/yellow-and-gray-squares.jpg` | 20 x 20
+
+## Floor (75)
+
+- Beige and blue tiles | `textures/floor/beige-and-blue-tiles.jpg` | 60 x 60
+- Beige and brown tiles | `textures/floor/beige-and-brown-tiles.jpg` | 40 x 40
+- Beige tiles | `textures/floor/beige-tiles.jpg` | 32 x 32
+- Beige tiles | `textures/floor/beige-tiles-2.jpg` | 40 x 40
+- Big stones | `textures/floor/big-stones.jpg` | 120 x 120
+- Black and white stones | `textures/floor/black-and-white-stones.jpg` | 50 x 50
+- Blue and beige tiles | `textures/floor/blue-and-beige-tiles.jpg` | 40 x 40
+- Blue slates | `textures/floor/blue-slates.jpg` | 100 x 100
+- Brown circles carpeting | `textures/floor/brown-circles-carpeting.jpg` | 90 x 90
+- Brown terrace tiles | `textures/floor/brown-terrace-tiles.jpg` | 120 x 120
+- Chess wooden floor | `textures/floor/chess-wooden-floor.jpg` | 30 x 30
+- Clay small tiles | `textures/floor/clay-small-tiles.jpg` | 200 x 200
+- Colored glass stones | `textures/floor/colored-glass-stones.jpg` | 50 x 50
+- Dark blue carpeting | `textures/floor/dark-blue-carpeting.jpg` | 120 x 120
+- Dark ceramic tiles | `textures/floor/dark-ceramic-tiles.jpg` | 100 x 100
+- Dry soil | `textures/floor/dry-soil.jpg` | 200 x 200
+- Field of daisies | `textures/floor/field-of-daisies.jpg` | 150 x 150
+- Field of poppies | `textures/floor/field-of-poppies.jpg` | 150 x 150
+- Field with floral stripes | `textures/floor/field-with-floral-stripes.jpg` | 200 x 200
+- Field with white and yellow flowers | `textures/floor/field-with-white-and-yellow-flowers.jpg` | 150 x 150
+- Floor stones | `textures/floor/floor-stones.jpg` | 100 x 100
+- Floor stones | `textures/floor/floor-stones-2.jpg` | 100 x 100
+- Grass | `textures/floor/grass.jpg` | 50 x 50
+- Grass | `textures/floor/grass-2.jpg` | 100 x 100
+- Grass | `textures/floor/grass-3.jpg` | 80 x 80
+- Grass darker | `textures/floor/grass-darker.jpg` | 80 x 80
+- Gray and cyan carpeting | `textures/floor/gray-and-cyan-carpeting.jpg` | 100 x 100
+- Gray and green carpeting | `textures/floor/gray-and-green-carpeting.jpg` | 100 x 100
+- Gray and white carpeting | `textures/floor/gray-and-white-carpeting.jpg` | 40 x 40
+- Gray carpeting | `textures/floor/gray-carpeting.jpg` | 150 x 150
+- Gray ceramic tiles | `textures/floor/gray-ceramic-tiles.jpg` | 100 x 100
+- Gray dark wooden floor | `textures/floor/gray-dark-wooden-floor.jpg` | 100 x 100
+- Gray medium thick carpeting | `textures/floor/gray-medium-thick-carpeting.jpg` | 50 x 50
+- Gray metal | `textures/floor/gray-metal.jpg` | 100 x 100
+- Gray pebbles | `textures/floor/gray-pebbles.jpg` | 60 x 60
+- Gray stones tiles | `textures/floor/gray-stones-tiles.jpg` | 80 x 80
+- Gray Tiles | `textures/floor/gray-tiles.jpg` | 80 x 80
+- Gray with squares carpeting | `textures/floor/gray-with-squares-carpeting.jpg` | 50 x 50
+- Hairy gray floor carpeting | `textures/floor/hairy-gray-floor-carpeting.jpg` | 50 x 50
+- Hexagonal tiles | `textures/floor/hexagonal-tiles.jpg` | 100 x 100
+- Hungarian wooden floor | `textures/floor/hungarian-wooden-floor.jpg` | 99.8329 x 70
+- Light beige wooden floor | `textures/floor/light-beige-wooden-floor.jpg` | 100 x 100
+- Light brown tiles | `textures/floor/light-brown-tiles.jpg` | 60 x 60
+- Light gray wooden floor | `textures/floor/light-gray-wooden-floor.jpg` | 100 x 100
+- Marble floor tiles | `textures/floor/marble-floor-tiles.jpg` | 60 x 60
+- Multicolor pebbles | `textures/floor/multicolor-pebbles.jpg` | 60 x 60
+- Oak wooden floor | `textures/floor/oak-wooden-floor.jpg` | 100 x 100
+- Old bricks | `textures/floor/old-bricks.jpg` | 100 x 100
+- Old brown wooden floor | `textures/floor/old-brown-wooden-floor.jpg` | 100 x 100
+- Old gray wooden floor | `textures/floor/old-gray-wooden-floor.jpg` | 100 x 100
+- Pavement | `textures/floor/pavement.png` | 30 x 30
+- Pavement | `textures/floor/pavement.jpg` | 100 x 100
+- Pavement | `textures/floor/pavement-2.jpg` | 120 x 120
+- Paving stone | `textures/floor/paving-stone.jpg` | 250 x 250
+- Pebbles | `textures/floor/pebbles.jpg` | 100 x 100
+- Pink carpeting | `textures/floor/pink-carpeting.jpg` | 40 x 40
+- Red and yellow carpeting | `textures/floor/red-and-yellow-carpeting.jpg` | 100 x 100
+- Red brown wooden floor | `textures/floor/red-brown-wooden-floor.jpg` | 100 x 100
+- Red metal | `textures/floor/red-metal.jpg` | 100 x 100
+- Red tiles | `textures/floor/red-tiles.jpg` | 32 x 32
+- Sandy soil | `textures/floor/sandy-soil.jpg` | 100 x 100
+- Sandy soil | `textures/floor/sandy-soil-2.jpg` | 100 x 100
+- Soil | `textures/floor/soil.jpg` | 100 x 100
+- Soil gravel | `textures/floor/soil-gravel.jpg` | 100 x 100
+- Stained brown tiles | `textures/floor/stained-brown-tiles.jpg` | 80 x 80
+- Stoneway tiles | `textures/floor/stoneway-tiles.jpg` | 100 x 100
+- Thin gray ceramic tiles | `textures/floor/thin-gray-ceramic-tiles.jpg` | 100 x 100
+- Wet soil | `textures/floor/wet-soil.jpg` | 100 x 100
+- Wooden floor | `textures/floor/wooden-floor.jpg` | 120 x 120
+- Wooden floor | `textures/floor/wooden-floor-2.jpg` | 120 x 120
+- Wooden floor | `textures/floor/wooden-floor-3.jpg` | 120 x 120
+- Wooden floor | `textures/floor/wooden-floor-4.jpg` | 120 x 120
+- Wooden floor | `textures/floor/wooden-floor-5.jpg` | 60 x 60
+- Woven sea rush | `textures/floor/woven-sea-rush.jpg` | 80 x 80
+- Yellow medium carpeting | `textures/floor/yellow-medium-carpeting.jpg` | 50 x 50
+
+## Miscellaneous (42)
+
+- Aluminium | `textures/miscellaneous/aluminium.png` | 6.4 x 6.4
+- Animal skin | `textures/miscellaneous/animal-skin.jpg` | 100 x 100
+- Beige granite | `textures/miscellaneous/beige-granite.jpg` | 40 x 40
+- Beige leather | `textures/miscellaneous/beige-leather.jpg` | 40 x 40
+- Beige rattan | `textures/miscellaneous/beige-rattan.jpg` | 12 x 12
+- Brass | `textures/miscellaneous/brass.jpg` | 100 x 100
+- Cheetah skin | `textures/miscellaneous/cheetah-skin.jpg` | 100 x 100
+- Colored glass | `textures/miscellaneous/colored-glass.jpg` | 80 x 80
+- Compact gray marble | `textures/miscellaneous/compact-gray-marble.jpg` | 60 x 60
+- Dark brown leather | `textures/miscellaneous/dark-brown-leather.jpg` | 50 x 50
+- Dark granite | `textures/miscellaneous/dark-granite.jpg` | 40 x 40
+- Dark gray rattan | `textures/miscellaneous/dark-gray-rattan.jpg` | 15 x 15
+- Dark gray rattan | `textures/miscellaneous/dark-gray-rattan-2.jpg` | 12 x 12
+- Dark leather | `textures/miscellaneous/dark-leather.jpg` | 50 x 50
+- Doormat | `textures/miscellaneous/doormat.jpg` | 80 x 80
+- False ceiling | `textures/miscellaneous/false-ceiling.jpg` | 100 x 100
+- False ceiling | `textures/miscellaneous/false-ceiling-2.jpg` | 100 x 100
+- False ceiling with small squares | `textures/miscellaneous/false-ceiling-with-small-squares.png` | 50 x 50
+- Feline skin | `textures/miscellaneous/feline-skin.jpg` | 100 x 100
+- Frosted glass | `textures/miscellaneous/frosted-glass.jpg` | 60 x 60
+- Giraffe skin | `textures/miscellaneous/giraffe-skin.jpg` | 100 x 100
+- Glass geometric tiles | `textures/miscellaneous/glass-geometric-tiles.jpg` | 80 x 80
+- Glass tiles | `textures/miscellaneous/glass-tiles.jpg` | 60 x 60
+- Glass with bubbles | `textures/miscellaneous/glass-with-bubbles.jpg` | 60 x 60
+- Granite | `textures/miscellaneous/granite.jpg` | 60 x 60
+- Gray marble | `textures/miscellaneous/gray-marble.jpg` | 40 x 40
+- Gray rattan | `textures/miscellaneous/gray-rattan.jpg` | 30 x 30
+- Green leather | `textures/miscellaneous/green-leather.jpg` | 50 x 50
+- Leopard skin | `textures/miscellaneous/leopard-skin.jpg` | 100 x 100
+- Metal | `textures/miscellaneous/metal.jpg` | 100 x 100
+- Orange leather | `textures/miscellaneous/orange-leather.jpg` | 40 x 40
+- Rattan | `textures/miscellaneous/rattan.jpg` | 25 x 25
+- Red rattan | `textures/miscellaneous/red-rattan.jpg` | 15 x 15
+- Rusty metal | `textures/miscellaneous/rusty-metal.jpg` | 100 x 100
+- Sea | `textures/miscellaneous/sea.jpg` | 400 x 400
+- Stained glass | `textures/miscellaneous/stained-glass.png` | 40 x 40
+- Stained glass | `textures/miscellaneous/stained-glass-2.png` | 20 x 20
+- Swimming pool water | `textures/miscellaneous/swimming-pool-water.jpg` | 120 x 120
+- Swimming pool water | `textures/miscellaneous/swimming-pool-water-2.jpg` | 120 x 120
+- Tiger skin | `textures/miscellaneous/tiger-skin.jpg` | 100 x 100
+- White marble | `textures/miscellaneous/white-marble.jpg` | 40 x 40
+- Zebra skin | `textures/miscellaneous/zebra-skin.jpg` | 100 x 100
+
+## Roof (12)
+
+- Blue slates | `textures/roof/blue-slates.jpg` | 80 x 80
+- Blue slates | `textures/roof/blue-slates-2.jpg` | 80 x 80
+- Corrugated sheet | `textures/roof/corrugated-sheet.jpg` | 100 x 100
+- Corrugated sheet | `textures/roof/corrugated-sheet-2.jpg` | 100 x 100
+- Hexagon red slates | `textures/roof/hexagon-red-slates.jpg` | 150 x 150
+- Old red roof | `textures/roof/old-red-roof.jpg` | 200 x 200
+- Red roof | `textures/roof/red-roof.jpg` | 260 x 260
+- Red slates | `textures/roof/red-slates.jpg` | 10 x 15
+- Round blue slates | `textures/roof/round-blue-slates.jpg` | 75 x 75
+- Square roof slates | `textures/roof/square-roof-slates.jpg` | 150 x 150
+- Straw roof | `textures/roof/straw-roof.jpg` | 80 x 80
+- Thatched roof | `textures/roof/thatched-roof.jpg` | 80 x 80
+
+## Rug (14)
+
+- Beige carpet | `textures/rug/beige-carpet.jpg` | 100 x 100
+- Carpet with colored tiles | `textures/rug/carpet-with-colored-tiles.jpg` | 205 x 136.6
+- Carpet with geometric shapes | `textures/rug/carpet-with-geometric-shapes.jpg` | 205 x 150
+- Dark carpet | `textures/rug/dark-carpet.jpg` | 187.317 x 120
+- Geometric brown carpet | `textures/rug/geometric-brown-carpet.jpg` | 237.9 x 150
+- Gray carpet | `textures/rug/gray-carpet.jpg` | 265.1 x 150
+- Mexican carpet | `textures/rug/mexican-carpet.jpg` | 288.3 x 150
+- Oriental carpet | `textures/rug/oriental-carpet.jpg` | 254.9 x 150
+- Oriental carpet | `textures/rug/oriental-carpet-2.jpg` | 267.5 x 150
+- Persian carpet | `textures/rug/persian-carpet.jpg` | 300 x 180
+- Red American carpet | `textures/rug/red-american-carpet.jpg` | 200 x 150
+- Red carpet with thick hair | `textures/rug/red-carpet-with-thick-hair.jpg` | 216.8 x 150
+- Round beige carpet | `textures/rug/round-beige-carpet.jpg` | 100 x 100
+- Yellow carpet | `textures/rug/yellow-carpet.jpg` | 187.317 x 120
+
+## Sky (4)
+
+- Big sun | `textures/sky/big-sun.jpg` | 300 x 50
+- Night sky | `textures/sky/night-sky.jpg` | 400 x 100
+- Sky dawn | `textures/sky/sky-dawn.jpg` | 400 x 100
+- Sunset | `textures/sky/sunset.jpg` | 300 x 50
+
+## Wall (121)
+
+- Balanced blue sponge wallpaint | `textures/wall/balanced-blue-sponge-wallpaint.jpg` | 100 x 100
+- Balanced green sponge wallpaint | `textures/wall/balanced-green-sponge-wallpaint.jpg` | 100 x 100
+- Beige bricks | `textures/wall/beige-bricks.jpg` | 100 x 100
+- Beige roughcast with white stones | `textures/wall/beige-roughcast-with-white-stones.jpg` | 60 x 60
+- Beige tadelakt | `textures/wall/beige-tadelakt.jpg` | 100 x 100
+- Beige tiles | `textures/wall/beige-tiles.jpg` | 100 x 100
+- Beige tiles with frieze | `textures/wall/beige-tiles-with-frieze.jpg` | 50 x 250
+- Blue and geometric tiles | `textures/wall/blue-and-geometric-tiles.png` | 100 x 100
+- Blue fiberglass | `textures/wall/blue-fiberglass.jpg` | 5 x 5
+- Blue mosaic | `textures/wall/blue-mosaic.jpg` | 100 x 100
+- Blue mosaic | `textures/wall/blue-mosaic-2.jpg` | 100 x 100
+- Blue rectangles tiles | `textures/wall/blue-rectangles-tiles.png` | 100 x 100
+- Blue small ceramic | `textures/wall/blue-small-ceramic.jpg` | 80 x 80
+- Blue sponge wallpaint | `textures/wall/blue-sponge-wallpaint.jpg` | 100 x 100
+- Blue tiles with frieze | `textures/wall/blue-tiles-with-frieze.png` | 60 x 250
+- Brown and beige tiles | `textures/wall/brown-and-beige-tiles.jpg` | 100 x 100
+- Brown and beige tiles | `textures/wall/brown-and-beige-tiles-2.jpg` | 50 x 50
+- Brown sponge wallpaint | `textures/wall/brown-sponge-wallpaint.jpg` | 100 x 100
+- Brown stones | `textures/wall/brown-stones.jpg` | 100 x 100
+- Brown tiles | `textures/wall/brown-tiles.jpg` | 50 x 50
+- Brown tiles | `textures/wall/brown-tiles-2.jpg` | 100 x 100
+- Brown tiles with frieze | `textures/wall/brown-tiles-with-frieze.jpg` | 31.25 x 250
+- Browns and blue tiles | `textures/wall/browns-and-blue-tiles.jpg` | 100 x 100
+- Cinderblock | `textures/wall/cinderblock.jpg` | 100 x 100
+- Colored stones | `textures/wall/colored-stones.jpg` | 120 x 120
+- Colored stones | `textures/wall/colored-stones-2.jpg` | 100 x 100
+- Concrete | `textures/wall/concrete.jpg` | 100 x 100
+- Concrete | `textures/wall/concrete-2.jpg` | 100 x 100
+- Dark blue small ceramic | `textures/wall/dark-blue-small-ceramic.jpg` | 100 x 100
+- Dark blue sponge wallpaint | `textures/wall/dark-blue-sponge-wallpaint.jpg` | 100 x 100
+- Dark blue tiles | `textures/wall/dark-blue-tiles.jpg` | 15 x 30
+- Dark brown sponge wallpaint | `textures/wall/dark-brown-sponge-wallpaint.jpg` | 100 x 100
+- Dark green sponge wallpaint | `textures/wall/dark-green-sponge-wallpaint.jpg` | 100 x 100
+- Dark wood | `textures/wall/dark-wood.jpg` | 100 x 50
+- Dark wood log | `textures/wall/dark-wood-log.jpg` | 100 x 100
+- Dark wood logs | `textures/wall/dark-wood-logs.jpg` | 200 x 200
+- Detailed mosaic | `textures/wall/detailed-mosaic.jpg` | 100 x 100
+- Fantasy mosaic | `textures/wall/fantasy-mosaic.jpg` | 100 x 100
+- Fruits kitchen tiles | `textures/wall/fruits-kitchen-tiles.jpg` | 25 x 25
+- Fruits multicolor tiles | `textures/wall/fruits-multicolor-tiles.png` | 100 x 100
+- Fruits orange tiles | `textures/wall/fruits-orange-tiles.png` | 100 x 100
+- Geometric tiles | `textures/wall/geometric-tiles.png` | 100 x 100
+- Gray tadelakt | `textures/wall/gray-tadelakt.jpg` | 100 x 100
+- Gray wood | `textures/wall/gray-wood.jpg` | 180 x 180
+- Gray wood | `textures/wall/gray-wood-2.jpg` | 100 x 100
+- Green and black tiles | `textures/wall/green-and-black-tiles.png` | 100 x 100
+- Green and bone tiles | `textures/wall/green-and-bone-tiles.png` | 200 x 200
+- Green and yellow geometry tiles | `textures/wall/green-and-yellow-geometry-tiles.png` | 100 x 100
+- Green apples and white tiles | `textures/wall/green-apples-and-white-tiles.png` | 100 x 100
+- Green apples tiles | `textures/wall/green-apples-tiles.png` | 100 x 100
+- Green fiberglass | `textures/wall/green-fiberglass.jpg` | 5 x 5
+- Green mosaic | `textures/wall/green-mosaic.jpg` | 100 x 100
+- Green mosaic | `textures/wall/green-mosaic-2.jpg` | 100 x 100
+- Green small ceramic | `textures/wall/green-small-ceramic.jpg` | 100 x 100
+- Green sponge wallpaint | `textures/wall/green-sponge-wallpaint.jpg` | 100 x 100
+- Green tadelakt | `textures/wall/green-tadelakt.jpg` | 100 x 100
+- Light brown sponge wallpaint | `textures/wall/light-brown-sponge-wallpaint.jpg` | 100 x 100
+- Little stones | `textures/wall/little-stones.jpg` | 100 x 100
+- Little stones | `textures/wall/little-stones-2.jpg` | 100 x 100
+- Log wall | `textures/wall/log-wall.jpg` | 100 x 100
+- Marble tiles | `textures/wall/marble-tiles.jpg` | 100 x 100
+- Mosaic patchwork | `textures/wall/mosaic-patchwork.jpg` | 100 x 100
+- Multicolor small ceramic | `textures/wall/multicolor-small-ceramic.jpg` | 100 x 100
+- Old bricks | `textures/wall/old-bricks.jpg` | 100 x 100
+- Old gray bricks | `textures/wall/old-gray-bricks.jpg` | 100 x 100
+- Old mosaic | `textures/wall/old-mosaic.jpg` | 100 x 100
+- Old mosaic | `textures/wall/old-mosaic-2.jpg` | 80 x 80
+- Old red bricks wall | `textures/wall/old-red-bricks-wall.jpg` | 100 x 100
+- Old stones | `textures/wall/old-stones.jpg` | 100 x 100
+- Old stones | `textures/wall/old-stones-2.jpg` | 100 x 100
+- Old wood | `textures/wall/old-wood.jpg` | 100 x 100
+- Orange and brown tiles | `textures/wall/orange-and-brown-tiles.png` | 100 x 100
+- Orange line and flowers tiles | `textures/wall/orange-line-and-flowers-tiles.png` | 100 x 100
+- Pastel blue sponge wallpaint | `textures/wall/pastel-blue-sponge-wallpaint.jpg` | 100 x 100
+- Pastel brown sponge wallpaint | `textures/wall/pastel-brown-sponge-wallpaint.jpg` | 100 x 100
+- Pastel cyan sponge wallpaint | `textures/wall/pastel-cyan-sponge-wallpaint.jpg` | 100 x 100
+- Pastel gray sponge wallpaint | `textures/wall/pastel-gray-sponge-wallpaint.jpg` | 100 x 100
+- Pastel lilac sponge wallpaint | `textures/wall/pastel-lilac-sponge-wallpaint.jpg` | 100 x 100
+- Pastel orange sponge wallpaint | `textures/wall/pastel-orange-sponge-wallpaint.jpg` | 100 x 100
+- Pastel yellow sponge wallpaint | `textures/wall/pastel-yellow-sponge-wallpaint.jpg` | 100 x 100
+- Rectangular stones | `textures/wall/rectangular-stones.jpg` | 100 x 100
+- Red bricks | `textures/wall/red-bricks.jpg` | 50 x 50
+- Red bricks | `textures/wall/red-bricks-2.jpg` | 100 x 100
+- Red fiberglass | `textures/wall/red-fiberglass.jpg` | 5 x 5
+- Red raw bricks | `textures/wall/red-raw-bricks.jpg` | 100 x 100
+- Red sponge wallpaint | `textures/wall/red-sponge-wallpaint.jpg` | 100 x 100
+- Red tiles | `textures/wall/red-tiles.jpg` | 30 x 30
+- Red tomatoes and white tiles | `textures/wall/red-tomatoes-and-white-tiles.png` | 100 x 100
+- Red tomatoes tiles | `textures/wall/red-tomatoes-tiles.png` | 100 x 100
+- Rough brown tiles | `textures/wall/rough-brown-tiles.jpg` | 100 x 100
+- Rough concrete | `textures/wall/rough-concrete.jpg` | 100 x 100
+- Roughcast | `textures/wall/roughcast.jpg` | 70 x 70
+- Roughcast | `textures/wall/roughcast.png` | 60 x 60
+- Rustic brown beige tiles | `textures/wall/rustic-brown-beige-tiles.jpg` | 200 x 200
+- Salmon sponge wallpaint | `textures/wall/salmon-sponge-wallpaint.jpg` | 100 x 100
+- Small stones roughcast | `textures/wall/small-stones-roughcast.jpg` | 60 x 60
+- Small tiles | `textures/wall/small-tiles.jpg` | 15 x 15
+- Stone bricks | `textures/wall/stone-bricks.jpg` | 100 x 100
+- Stones | `textures/wall/stones.jpg` | 100 x 100
+- Swimming pool ceramic | `textures/wall/swimming-pool-ceramic.jpg` | 50 x 50
+- Tiled stones | `textures/wall/tiled-stones.jpg` | 100 x 100
+- Travertine tiles | `textures/wall/travertine-tiles.jpg` | 100 x 100
+- Vertical wood | `textures/wall/vertical-wood.jpg` | 250 x 250
+- White fiberglass | `textures/wall/white-fiberglass.jpg` | 5 x 5
+- White roughcast | `textures/wall/white-roughcast.jpg` | 70 x 70
+- White tile | `textures/wall/white-tile.jpg` | 20 x 20
+- White tiles with border | `textures/wall/white-tiles-with-border.png` | 100 x 100
+- White tiles with frieze | `textures/wall/white-tiles-with-frieze.png` | 21 x 250
+- White tiles with gray frieze | `textures/wall/white-tiles-with-gray-frieze.png` | 62.5 x 250
+- White wood | `textures/wall/white-wood.jpg` | 180 x 180
+- Wood log | `textures/wall/wood-log.jpg` | 100 x 100
+- Wood log | `textures/wall/wood-log-2.jpg` | 100 x 100
+- Wood logs | `textures/wall/wood-logs.jpg` | 100 x 25
+- Wood logs | `textures/wall/wood-logs-2.jpg` | 200 x 200
+- Wood paneling | `textures/wall/wood-paneling.jpg` | 100 x 100
+- Wood paneling | `textures/wall/wood-paneling-2.jpg` | 180 x 180
+- Wood paneling | `textures/wall/wood-paneling-3.jpg` | 100 x 100
+- Yellow lemon and white tiles | `textures/wall/yellow-lemon-and-white-tiles.png` | 100 x 100
+- Yellow lemon tiles | `textures/wall/yellow-lemon-tiles.png` | 100 x 100
+- Yellow pears and white tiles | `textures/wall/yellow-pears-and-white-tiles.png` | 100 x 100
+- Yellow pears tiles | `textures/wall/yellow-pears-tiles.png` | 100 x 100
+
+## Wallpaper (75)
+
+- African style | `textures/wallpaper/african-style.jpg` | 100 x 100
+- African style | `textures/wallpaper/african-style-2.jpg` | 100 x 100
+- Beige lines | `textures/wallpaper/beige-lines.png` | 100 x 100
+- Beige waves | `textures/wallpaper/beige-waves.png` | 120 x 120
+- Blue and white wallpaper | `textures/wallpaper/blue-and-white-wallpaper.jpg` | 100 x 100
+- Blue cells | `textures/wallpaper/blue-cells.jpg` | 100 x 100
+- Blue diamonds | `textures/wallpaper/blue-diamonds.png` | 100 x 100
+- Blue duck flowers | `textures/wallpaper/blue-duck-flowers.jpg` | 100 x 100
+- Blue fleur de lis | `textures/wallpaper/blue-fleur-de-lis.png` | 24 x 24
+- Blue flowers | `textures/wallpaper/blue-flowers.jpg` | 100 x 100
+- Blue ink flowers | `textures/wallpaper/blue-ink-flowers.jpg` | 100 x 100
+- Blue lines | `textures/wallpaper/blue-lines.png` | 100 x 100
+- Blue lines | `textures/wallpaper/blue-lines-2.png` | 100 x 100
+- Blue wallpaper | `textures/wallpaper/blue-wallpaper.jpg` | 200 x 200
+- Blue wallpaper with beige dots | `textures/wallpaper/blue-wallpaper-with-beige-dots.jpg` | 50 x 50
+- Blue wallpaper with stars | `textures/wallpaper/blue-wallpaper-with-stars.png` | 100 x 100
+- Brown circles | `textures/wallpaper/brown-circles.png` | 100 x 100
+- Brown circles | `textures/wallpaper/brown-circles-2.png` | 100 x 100
+- Brown lines | `textures/wallpaper/brown-lines.png` | 100 x 100
+- Brown lines | `textures/wallpaper/brown-lines-2.png` | 100 x 100
+- Brown waves | `textures/wallpaper/brown-waves.jpg` | 100 x 100
+- Butterflies | `textures/wallpaper/butterflies.png` | 80 x 80
+- Circles and stars | `textures/wallpaper/circles-and-stars.png` | 100 x 100
+- Classic red | `textures/wallpaper/classic-red.png` | 100 x 100
+- Cranes | `textures/wallpaper/cranes.jpg` | 100 x 100
+- Cranes and pine trees | `textures/wallpaper/cranes-and-pine-trees.jpg` | 100 x 100
+- Dark wallpaper | `textures/wallpaper/dark-wallpaper.png` | 120 x 120
+- Drawing lines | `textures/wallpaper/drawing-lines.png` | 100 x 100
+- Dry flowers | `textures/wallpaper/dry-flowers.jpg` | 100 x 100
+- Fish in the sea | `textures/wallpaper/fish-in-the-sea.jpg` | 100 x 100
+- Flamingos | `textures/wallpaper/flamingos.jpg` | 100 x 100
+- Flowers | `textures/wallpaper/flowers.jpg` | 60 x 60
+- Geometric dark wallpaper | `textures/wallpaper/geometric-dark-wallpaper.png` | 100 x 100
+- Geometric wallpaper | `textures/wallpaper/geometric-wallpaper.png` | 100 x 100
+- Gold circles | `textures/wallpaper/gold-circles.png` | 100 x 100
+- Gold flowers | `textures/wallpaper/gold-flowers.jpg` | 100 x 100
+- Gray circles | `textures/wallpaper/gray-circles.png` | 100 x 100
+- Gray diamonds | `textures/wallpaper/gray-diamonds.jpg` | 100 x 100
+- Gray waves | `textures/wallpaper/gray-waves.jpg` | 100 x 100
+- Green fleur de lis | `textures/wallpaper/green-fleur-de-lis.png` | 24 x 24
+- Green lines | `textures/wallpaper/green-lines.png` | 100 x 100
+- Green lines | `textures/wallpaper/green-lines.jpg` | 100 x 100
+- Green wallpaper with leaves | `textures/wallpaper/green-wallpaper-with-leaves.jpg` | 100 x 100
+- Green waves | `textures/wallpaper/green-waves.png` | 100 x 100
+- Half round geometry | `textures/wallpaper/half-round-geometry.jpg` | 100 x 100
+- Letter O | `textures/wallpaper/letter-o.jpg` | 100 x 100
+- Lilac 70's style | `textures/wallpaper/lilac-70-s-style.png` | 100 x 100
+- Moon and stars | `textures/wallpaper/moon-and-stars.png` | 80 x 80
+- Multicolor flowers | `textures/wallpaper/multicolor-flowers.jpg` | 150 x 150
+- Multicolor leaves | `textures/wallpaper/multicolor-leaves.jpg` | 60 x 60
+- Multicolor pansy | `textures/wallpaper/multicolor-pansy.jpg` | 100 x 100
+- Multicolor wallpaper | `textures/wallpaper/multicolor-wallpaper.jpg` | 100 x 100
+- Natural colors | `textures/wallpaper/natural-colors.png` | 100 x 100
+- Navy blue lines | `textures/wallpaper/navy-blue-lines.png` | 100 x 100
+- Orange 70's style | `textures/wallpaper/orange-70-s-style.jpg` | 100 x 100
+- Pink and lila flowers | `textures/wallpaper/pink-and-lila-flowers.jpg` | 100 x 100
+- Pink clouds | `textures/wallpaper/pink-clouds.jpg` | 100 x 100
+- Pink flowers | `textures/wallpaper/pink-flowers.jpg` | 100 x 100
+- Pink geometry | `textures/wallpaper/pink-geometry.jpg` | 100 x 100
+- Pink pansy | `textures/wallpaper/pink-pansy.jpg` | 100 x 100
+- Pink squares | `textures/wallpaper/pink-squares.jpg` | 100 x 100
+- Pink wallpaper with stars | `textures/wallpaper/pink-wallpaper-with-stars.png` | 100 x 100
+- Red fleur de lis | `textures/wallpaper/red-fleur-de-lis.png` | 24 x 24
+- Red flowers | `textures/wallpaper/red-flowers.jpg` | 100 x 100
+- Red lines | `textures/wallpaper/red-lines.jpg` | 100 x 100
+- Red lines | `textures/wallpaper/red-lines.png` | 100 x 100
+- Red wallpaper with beige dots | `textures/wallpaper/red-wallpaper-with-beige-dots.jpg` | 50 x 50
+- Red wallpaper with stars | `textures/wallpaper/red-wallpaper-with-stars.png` | 100 x 100
+- Tomatoes | `textures/wallpaper/tomatoes.jpg` | 60 x 60
+- White and pink flowers | `textures/wallpaper/white-and-pink-flowers.jpg` | 100 x 100
+- White and yellow flowers | `textures/wallpaper/white-and-yellow-flowers.jpg` | 51.2 x 51.2
+- White wallpaper with red dots | `textures/wallpaper/white-wallpaper-with-red-dots.jpg` | 50 x 50
+- White wallpaper with stars | `textures/wallpaper/white-wallpaper-with-stars.png` | 100 x 100
+- Words of world | `textures/wallpaper/words-of-world.jpg` | 150 x 150
+- Yellow classic | `textures/wallpaper/yellow-classic.jpg` | 100 x 100
+
+## Wood (18)
+
+- Beech | `textures/wood/beech.jpg` | 40 x 80
+- Birch | `textures/wood/birch.jpg` | 40 x 80
+- Bleached wood | `textures/wood/bleached-wood.jpg` | 40 x 80
+- Blue painted wood | `textures/wood/blue-painted-wood.jpg` | 100 x 100
+- Cherry | `textures/wood/cherry.jpg` | 40 x 80
+- Dark brown | `textures/wood/dark-brown.jpg` | 40 x 80
+- Light wood | `textures/wood/light-wood.png` | 20 x 20
+- Oak | `textures/wood/oak.jpg` | 40 x 80
+- Oak | `textures/wood/oak-2.jpg` | 40 x 80
+- Oak | `textures/wood/oak-3.jpg` | 40 x 80
+- Old wood | `textures/wood/old-wood.jpg` | 40 x 80
+- Pine | `textures/wood/pine.jpg` | 40 x 80
+- Pine | `textures/wood/pine-2.jpg` | 60 x 60
+- Poplar | `textures/wood/poplar.jpg` | 40 x 80
+- Raw pine | `textures/wood/raw-pine.jpg` | 40 x 80
+- Red oak | `textures/wood/red-oak.jpg` | 40 x 80
+- Red wood | `textures/wood/red-wood.jpg` | 60 x 120
+- Trunk | `textures/wood/trunk.jpg` | 25 x 100
